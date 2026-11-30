@@ -14,13 +14,14 @@ tags:
   - "Ontologies"
   - "Yoav Shoham"
   - "doi-fix:low-confidence"
+  - "notion"
 collections:
   - "completeLoyer_100126 2026-11-12, 5:14:18 p.m."
 zotero-key: "N4CFMLIN"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/N4CFMLIN"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-11-18 01:33:09"
+date-modified: "2026-11-18 14:01:51"
 ---
 
 # A survey and critical evaluation of yoav shoham's knowledge representation perspective
@@ -39,6 +40,7 @@ Survey Article
 
 ## Attachments
 
+- [Notion](https://app.notion.com/p/Loyer-2025-41c9fa248c5781b2a806cf227f81841c)
 - [orcid](https://orcid.org/0009-0003-9713-7109)
 
 ---

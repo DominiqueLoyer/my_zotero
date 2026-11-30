@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-11-18T14:01:51Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-11-18T14:01:51Z",
+			"dateModified": "2026-11-18T14:01:51Z",
+			"itemType": "attachment",
+			"key": "E7R2PLBW",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-11-18, 9:01:51 a.m.</p>",
+			"parentItem": "N4CFMLIN",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c5781b2a806cf227f81841c"
+		},
+		{
 			"dateAdded": "2026-11-12T22:14:19Z",
 			"dateModified": "2026-11-12T22:14:19Z",
 			"itemType": "note",
@@ -28,6 +44,17 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "E7R2PLBW",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c5781b2a806cf227f81841c"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -74,7 +101,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-11-12T22:14:19Z",
-		"dateModified": "2026-11-18T01:33:09Z",
+		"dateModified": "2026-11-18T14:01:51Z",
 		"extra": "ISBN: 978-1-0699904-6-4",
 		"itemType": "journalArticle",
 		"key": "N4CFMLIN",
@@ -98,6 +125,9 @@
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1
+			},
+			{
+				"tag": "notion"
 			}
 		],
 		"title": "A survey and critical evaluation of yoav shoham's knowledge representation perspective",

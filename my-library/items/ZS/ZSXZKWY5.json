@@ -24,10 +24,37 @@
 			"parentItem": "ZSXZKWY5",
 			"relations": {},
 			"tags": []
+		},
+		{
+			"accessDate": "2026-11-18T14:05:25Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-11-18T14:05:25Z",
+			"dateModified": "2026-11-18T14:05:25Z",
+			"itemType": "attachment",
+			"key": "YRVPEWQL",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-11-18, 9:05:25 a.m.</p>",
+			"parentItem": "ZSXZKWY5",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c57813faeeffa946c9c0380"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "YRVPEWQL",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c57813faeeffa946c9c0380"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -75,7 +102,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-11-12T22:14:19Z",
-		"dateModified": "2026-11-18T01:42:08Z",
+		"dateModified": "2026-11-18T14:05:25Z",
 		"itemType": "conferencePaper",
 		"key": "ZSXZKWY5",
 		"relations": {},
@@ -95,6 +122,9 @@
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1
+			},
+			{
+				"tag": "notion"
 			}
 		],
 		"title": "Enjeux de la confidentialite des donnees",

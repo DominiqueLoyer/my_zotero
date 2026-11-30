@@ -14,13 +14,14 @@ tags:
   - "Protection des Donnees"
   - "RGPD"
   - "doi-fix:low-confidence"
+  - "notion"
 collections:
   - "completeLoyer_100126 2026-11-12, 5:14:18 p.m."
 zotero-key: "ZSXZKWY5"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/ZSXZKWY5"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-11-18 01:42:08"
+date-modified: "2026-11-18 14:05:25"
 ---
 
 # Enjeux de la confidentialite des donnees
@@ -35,6 +36,7 @@ Universite de Sherbrooke
 
 ## Attachments
 
+- [Notion](https://app.notion.com/p/Loyer-2025-41c9fa248c57813faeeffa946c9c0380)
 - [orcid](https://orcid.org/0009-0003-9713-7109)
 
 ---

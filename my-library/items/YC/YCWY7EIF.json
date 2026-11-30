@@ -24,10 +24,37 @@
 			"parentItem": "YCWY7EIF",
 			"relations": {},
 			"tags": []
+		},
+		{
+			"accessDate": "2026-11-18T14:04:52Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-11-18T14:04:52Z",
+			"dateModified": "2026-11-18T14:04:52Z",
+			"itemType": "attachment",
+			"key": "WU2ML2UW",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-11-18, 9:04:52 a.m.</p>",
+			"parentItem": "YCWY7EIF",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c5781ffb40ef50f179e9ff9"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "WU2ML2UW",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c5781ffb40ef50f179e9ff9"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -74,7 +101,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-11-12T22:14:19Z",
-		"dateModified": "2026-11-18T01:40:13Z",
+		"dateModified": "2026-11-18T14:04:52Z",
 		"extra": "ISBN: 978-1-0699945-6-1",
 		"itemType": "journalArticle",
 		"key": "YCWY7EIF",
@@ -99,6 +126,9 @@
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1
+			},
+			{
+				"tag": "notion"
 			}
 		],
 		"title": "Developpement et evaluation d'un systeme de traduction automatique neuronale anglais-russe",

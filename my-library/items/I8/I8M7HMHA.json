@@ -11,6 +11,22 @@
 			"tags": []
 		},
 		{
+			"accessDate": "2026-11-18T14:04:45Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-11-18T14:04:45Z",
+			"dateModified": "2026-11-18T14:04:45Z",
+			"itemType": "attachment",
+			"key": "LXRK392S",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-11-18, 9:04:45 a.m.</p>",
+			"parentItem": "I8M7HMHA",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c5781efa885f0becf17cf6c"
+		},
+		{
 			"accessDate": "2026-11-12T22:14:19Z",
 			"charset": "",
 			"contentType": "",
@@ -28,6 +44,17 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "LXRK392S",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/Loyer-2025-41c9fa248c5781efa885f0becf17cf6c"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -74,7 +101,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-11-12T22:14:19Z",
-		"dateModified": "2026-11-18T01:39:42Z",
+		"dateModified": "2026-11-18T14:04:45Z",
 		"extra": "ISBN: 978-1-0699904-4-0",
 		"itemType": "journalArticle",
 		"key": "I8M7HMHA",
@@ -102,6 +129,9 @@
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1
+			},
+			{
+				"tag": "notion"
 			}
 		],
 		"title": "Development and evaluation of an english-to-russian neural machine translation system",
