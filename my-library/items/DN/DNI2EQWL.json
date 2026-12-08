@@ -24,10 +24,37 @@
 			"parentItem": "DNI2EQWL",
 			"relations": {},
 			"tags": []
+		},
+		{
+			"accessDate": "2026-12-08T21:43:09Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-12-08T21:43:09Z",
+			"dateModified": "2026-12-08T21:43:09Z",
+			"itemType": "attachment",
+			"key": "TC2I9RA5",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-12-08, 4:43:09 p.m.</p>",
+			"parentItem": "DNI2EQWL",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/Loyer-2025-4309fa248c5781ac8b97c24c71f9a9f3"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "TC2I9RA5",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/Loyer-2025-4309fa248c5781ac8b97c24c71f9a9f3"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -75,7 +102,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-11-12T22:14:19Z",
-		"dateModified": "2026-11-18T01:43:36Z",
+		"dateModified": "2026-12-08T21:43:09Z",
 		"itemType": "conferencePaper",
 		"key": "DNI2EQWL",
 		"pages": "20",
@@ -102,6 +129,9 @@
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1
+			},
+			{
+				"tag": "notion"
 			}
 		],
 		"title": "Evaluation de modeles de ponderations pour la recherche d'information sur TREC AP 88-90",

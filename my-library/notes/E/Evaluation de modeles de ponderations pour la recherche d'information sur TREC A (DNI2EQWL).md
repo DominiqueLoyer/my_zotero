@@ -17,13 +17,14 @@ tags:
   - "TF-IDF"
   - "TREC"
   - "doi-fix:low-confidence"
+  - "notion"
 collections:
   - "completeLoyer_100126 2026-11-12, 5:14:18 p.m."
 zotero-key: "DNI2EQWL"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/DNI2EQWL"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-11-18 01:43:36"
+date-modified: "2026-12-08 21:43:09"
 ---
 
 # Evaluation de modeles de ponderations pour la recherche d'information sur TREC AP 88-90
@@ -38,6 +39,7 @@ DIC-9345 TALN - Text REtrieval Conference
 
 ## Attachments
 
+- [Notion](https://app.notion.com/p/Loyer-2025-4309fa248c5781ac8b97c24c71f9a9f3)
 - [orcid](https://orcid.org/0009-0003-9713-7109)
 
 ---
