@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-08T21:44:32Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-12-08T21:44:32Z",
+			"dateModified": "2026-12-08T21:44:32Z",
+			"itemType": "attachment",
+			"key": "48ZUDRIB",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-12-08, 4:44:32 p.m.</p>",
+			"parentItem": "3ED2M4F8",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/Loyer-2025-4309fa248c5781d3b645e10f42e14f66"
+		},
+		{
 			"accessDate": "2026-11-12T22:14:19Z",
 			"charset": "",
 			"contentType": "",
@@ -28,6 +44,17 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "48ZUDRIB",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/Loyer-2025-4309fa248c5781d3b645e10f42e14f66"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -74,7 +101,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-11-12T22:14:19Z",
-		"dateModified": "2026-11-18T01:46:25Z",
+		"dateModified": "2026-12-08T21:44:32Z",
 		"extra": "ISBN: 978-1-0699945-1-6",
 		"itemType": "journalArticle",
 		"key": "3ED2M4F8",
@@ -99,6 +126,9 @@
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1
+			},
+			{
+				"tag": "notion"
 			}
 		],
 		"title": "Hybrid system ontology for information source verification: An OWL-based knowledge representation",
