@@ -24,10 +24,37 @@
 			"tags": [],
 			"title": "orcid",
 			"url": "https://orcid.org/0009-0003-9713-7109"
+		},
+		{
+			"accessDate": "2026-12-08T21:43:17Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-12-08T21:43:17Z",
+			"dateModified": "2026-12-08T21:43:17Z",
+			"itemType": "attachment",
+			"key": "MJLBXDJW",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-12-08, 4:43:17 p.m.</p>",
+			"parentItem": "VP8ZMD9N",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/Loyer-2025-4309fa248c5781d5ba29f07a2ca660a5"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "MJLBXDJW",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/Loyer-2025-4309fa248c5781d5ba29f07a2ca660a5"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -74,7 +101,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-11-12T22:14:19Z",
-		"dateModified": "2026-11-18T01:44:08Z",
+		"dateModified": "2026-12-08T21:43:17Z",
 		"extra": "ISBN: 978-1-0699904-5-7",
 		"itemType": "journalArticle",
 		"key": "VP8ZMD9N",
@@ -107,6 +134,9 @@
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1
+			},
+			{
+				"tag": "notion"
 			}
 		],
 		"title": "Evaluation of information retrieval models and query expansion on the TREC AP 88-90 collection",
