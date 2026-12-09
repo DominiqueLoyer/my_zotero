@@ -16,7 +16,7 @@ zotero-key: "AB9DP3U2"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/AB9DP3U2"
 date-added: "2025-05-30 18:51:57"
-date-modified: "2026-11-18 01:54:20"
+date-modified: "2026-12-09 16:49:00"
 ---
 
 # MÉTRIQUES D'ÉVALUATION EN RI DE LA QUALITÉ DES LIENS DU WEB

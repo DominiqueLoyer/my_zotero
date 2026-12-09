@@ -16,7 +16,7 @@ zotero-key: "GNJB43JW"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/GNJB43JW"
 date-added: "2026-01-08 20:10:57"
-date-modified: "2026-11-18 01:54:27"
+date-modified: "2026-12-09 16:49:10"
 ---
 
 # Microsoft responsible AI standard, v2
