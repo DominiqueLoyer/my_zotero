@@ -15,7 +15,7 @@ zotero-key: "JE48WG4R"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/JE48WG4R"
 date-added: "2026-01-09 18:33:03"
-date-modified: "2026-11-18 01:43:24"
+date-modified: "2026-12-09 16:45:13"
 ---
 
 # Évaluation de modèles de pondération pour la recherche d'information sur TREC AP 88-90 - Cours DIC-9345 TALN Présenté à Ngoc Tan Lê
