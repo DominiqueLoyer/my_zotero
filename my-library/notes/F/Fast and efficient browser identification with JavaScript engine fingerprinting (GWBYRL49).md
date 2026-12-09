@@ -20,7 +20,7 @@ zotero-key: "GWBYRL49"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/GWBYRL49"
 date-added: "2026-01-08 20:14:06"
-date-modified: "2026-11-18 01:44:58"
+date-modified: "2026-12-09 16:46:12"
 ---
 
 # Fast and efficient browser identification with JavaScript engine fingerprinting technical report TR-SBA-research-0512-01

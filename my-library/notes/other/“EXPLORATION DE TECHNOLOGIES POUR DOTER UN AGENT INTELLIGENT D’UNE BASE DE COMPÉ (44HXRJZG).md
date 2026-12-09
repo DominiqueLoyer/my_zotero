@@ -15,7 +15,7 @@ zotero-key: "44HXRJZG"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/44HXRJZG"
 date-added: "2025-03-17 17:30:29"
-date-modified: "2026-11-18 01:44:45"
+date-modified: "2026-12-09 16:46:07"
 ---
 
 # “EXPLORATION DE TECHNOLOGIES POUR DOTER UN AGENT INTELLIGENT D’UNE BASE DE COMPÉTENCES ” : APPLICATION AU DOMAINE FINANCIER

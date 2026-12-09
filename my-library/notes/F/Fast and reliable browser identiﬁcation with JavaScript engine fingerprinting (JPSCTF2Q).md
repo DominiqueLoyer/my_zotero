@@ -21,7 +21,7 @@ zotero-key: "JPSCTF2Q"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/JPSCTF2Q"
 date-added: "2026-01-08 20:14:05"
-date-modified: "2026-11-18 01:45:03"
+date-modified: "2026-12-09 16:46:15"
 ---
 
 # Fast and reliable browser identiﬁcation with JavaScript engine fingerprinting
