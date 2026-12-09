@@ -15,7 +15,7 @@ zotero-key: "W7HR8M57"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/W7HR8M57"
 date-added: "2026-02-26 20:21:12"
-date-modified: "2026-11-18 01:35:30"
+date-modified: "2026-12-09 16:39:39"
 ---
 
 # Bing Search APIs Documentation
