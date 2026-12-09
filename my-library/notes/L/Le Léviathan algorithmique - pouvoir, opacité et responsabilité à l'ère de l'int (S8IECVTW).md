@@ -13,7 +13,7 @@ zotero-key: "S8IECVTW"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/S8IECVTW"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:53:04"
+date-modified: "2026-12-09 16:48:31"
 ---
 
 # Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l'ère de l'intelligence artificielle

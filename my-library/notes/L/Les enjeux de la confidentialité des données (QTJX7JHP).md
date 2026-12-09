@@ -21,7 +21,7 @@ zotero-key: "QTJX7JHP"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/QTJX7JHP"
 date-added: "2024-12-15 15:30:19"
-date-modified: "2026-11-18 01:53:46"
+date-modified: "2026-12-09 16:48:38"
 ---
 
 # Les enjeux de la confidentialité des données

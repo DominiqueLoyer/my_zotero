@@ -13,7 +13,7 @@ zotero-key: "YNUY75ES"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/YNUY75ES"
 date-added: "2025-03-31 18:39:20"
-date-modified: "2026-11-18 01:53:42"
+date-modified: "2026-12-09 16:48:34"
 ---
 
 # Les cas d'utilisations DIC-9251

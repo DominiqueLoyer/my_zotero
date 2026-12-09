@@ -17,7 +17,7 @@ zotero-key: "BNGZX22N"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/BNGZX22N"
 date-added: "2026-01-03 00:11:31"
-date-modified: "2026-11-18 01:53:05"
+date-modified: "2026-12-09 16:48:34"
 ---
 
 # Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l'ère de l'intelligence artificielle
