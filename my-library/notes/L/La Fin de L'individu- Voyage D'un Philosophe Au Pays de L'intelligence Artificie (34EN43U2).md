@@ -17,7 +17,7 @@ zotero-key: "34EN43U2"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/34EN43U2"
 date-added: "2025-10-10 19:01:27"
-date-modified: "2026-11-18 01:51:24"
+date-modified: "2026-12-09 16:48:01"
 ---
 
 # La Fin de L'individu: Voyage D'un Philosophe Au Pays de L'intelligence Artificielle

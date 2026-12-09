@@ -14,7 +14,7 @@ zotero-key: "9QI3FW5V"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/9QI3FW5V"
 date-added: "2026-03-08 21:21:01"
-date-modified: "2026-11-18 01:50:52"
+date-modified: "2026-12-09 16:47:44"
 ---
 
 # L’algorithmisation de l’administration

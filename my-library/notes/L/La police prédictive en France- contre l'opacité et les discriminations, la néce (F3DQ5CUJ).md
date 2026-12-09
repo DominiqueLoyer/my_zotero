@@ -16,7 +16,7 @@ zotero-key: "F3DQ5CUJ"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/F3DQ5CUJ"
 date-added: "2025-10-10 19:01:27"
-date-modified: "2026-11-18 01:51:28"
+date-modified: "2026-12-09 16:48:02"
 ---
 
 # La police prédictive en France: contre l'opacité et les discriminations, la nécessité d'une interdiction

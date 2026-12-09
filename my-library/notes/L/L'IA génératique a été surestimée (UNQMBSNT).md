@@ -21,7 +21,7 @@ zotero-key: "UNQMBSNT"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/UNQMBSNT"
 date-added: "2024-11-02 17:25:53"
-date-modified: "2026-11-18 01:50:55"
+date-modified: "2026-12-09 16:47:44"
 ---
 
 # L'IA génératique a été surestimée

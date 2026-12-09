@@ -18,7 +18,7 @@ zotero-key: "T5IJTS4L"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/T5IJTS4L"
 date-added: "2024-11-02 17:40:17"
-date-modified: "2026-11-18 01:50:59"
+date-modified: "2026-12-09 16:47:48"
 ---
 
 # L’identité numérique: quels enjeux et quels risques?

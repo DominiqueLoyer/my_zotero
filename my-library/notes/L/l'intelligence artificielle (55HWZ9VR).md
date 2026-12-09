@@ -20,7 +20,7 @@ zotero-key: "55HWZ9VR"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/55HWZ9VR"
 date-added: "2024-12-15 16:37:12"
-date-modified: "2026-11-18 01:51:02"
+date-modified: "2026-12-09 16:47:51"
 ---
 
 # l'intelligence artificielle

@@ -16,7 +16,7 @@ zotero-key: "PKRGJ9WK"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/PKRGJ9WK"
 date-added: "2025-10-10 19:01:26"
-date-modified: "2026-11-18 01:51:17"
+date-modified: "2026-12-09 16:47:54"
 ---
 
 # La bureaucratisation du monde à l'ère néolibérale
