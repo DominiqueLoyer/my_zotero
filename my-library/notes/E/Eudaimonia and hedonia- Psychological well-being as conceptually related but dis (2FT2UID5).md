@@ -14,7 +14,7 @@ zotero-key: "2FT2UID5"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/2FT2UID5"
 date-added: "2026-02-25 21:38:36"
-date-modified: "2026-11-18 01:42:37"
+date-modified: "2026-12-09 16:44:45"
 ---
 
 # Eudaimonia and hedonia: Psychological well-being as conceptually related but distinct

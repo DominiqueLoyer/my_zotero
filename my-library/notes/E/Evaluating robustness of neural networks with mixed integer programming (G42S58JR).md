@@ -21,7 +21,7 @@ zotero-key: "G42S58JR"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/G42S58JR"
 date-added: "2025-10-10 19:01:28"
-date-modified: "2026-11-18 01:42:44"
+date-modified: "2026-12-09 16:44:48"
 ---
 
 # Evaluating robustness of neural networks with mixed integer programming
