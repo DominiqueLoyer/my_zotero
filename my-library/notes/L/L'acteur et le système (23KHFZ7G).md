@@ -14,7 +14,7 @@ zotero-key: "23KHFZ7G"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/23KHFZ7G"
 date-added: "2026-02-25 21:35:09"
-date-modified: "2026-11-18 01:50:41"
+date-modified: "2026-12-09 16:47:34"
 ---
 
 # L'acteur et le système

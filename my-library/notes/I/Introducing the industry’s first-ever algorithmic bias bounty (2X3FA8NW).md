@@ -14,7 +14,7 @@ zotero-key: "2X3FA8NW"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/2X3FA8NW"
 date-added: "2026-02-25 21:34:44"
-date-modified: "2026-11-18 01:50:23"
+date-modified: "2026-12-09 16:47:27"
 ---
 
 # Introducing the industry’s first-ever algorithmic bias bounty
