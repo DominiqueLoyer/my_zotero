@@ -14,7 +14,7 @@ zotero-key: "2BEN866T"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/2BEN866T"
 date-added: "2026-03-04 20:00:40"
-date-modified: "2026-11-18 01:44:27"
+date-modified: "2026-12-09 16:45:55"
 ---
 
 # Explainable {AI} based on {Semantic Web} technologies

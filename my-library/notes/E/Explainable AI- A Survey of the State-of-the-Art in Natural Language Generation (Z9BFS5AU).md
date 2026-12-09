@@ -24,7 +24,7 @@ zotero-key: "Z9BFS5AU"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/Z9BFS5AU"
 date-added: "2025-10-10 19:01:27"
-date-modified: "2026-11-18 01:44:38"
+date-modified: "2026-12-09 16:46:03"
 ---
 
 # Explainable AI: A Survey of the State-of-the-Art in Natural Language Generation
