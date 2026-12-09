@@ -14,7 +14,7 @@ zotero-key: "VQJHT53Y"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/VQJHT53Y"
 date-added: "2025-03-17 17:32:28"
-date-modified: "2026-11-18 01:45:28"
+date-modified: "2026-12-09 16:46:30"
 ---
 
 # Gestion d’un centre de formation

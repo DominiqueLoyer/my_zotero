@@ -12,7 +12,7 @@ zotero-key: "MTY65PP6"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/MTY65PP6"
 date-added: "2026-01-07 02:21:49"
-date-modified: "2026-11-18 01:45:25"
+date-modified: "2026-12-09 16:46:30"
 ---
 
 # ‎Gemini : accédez directement à l'IA de Google
