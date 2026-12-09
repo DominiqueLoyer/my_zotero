@@ -17,7 +17,7 @@ zotero-key: "4MBM3WUB"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/4MBM3WUB"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:57:31"
+date-modified: "2026-12-09 16:50:32"
 ---
 
 # Ontologie - système de vérification de la crédibilité de l'Information

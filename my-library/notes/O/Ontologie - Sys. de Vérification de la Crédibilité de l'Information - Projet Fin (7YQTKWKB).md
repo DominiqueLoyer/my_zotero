@@ -19,7 +19,7 @@ zotero-key: "7YQTKWKB"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/7YQTKWKB"
 date-added: "2025-05-30 18:47:29"
-date-modified: "2026-11-18 01:57:23"
+date-modified: "2026-12-09 16:50:29"
 ---
 
 # Ontologie - Sys. de Vérification de la Crédibilité de l'Information - Projet Final présenté à Petko Valchev, DIC-9335 Sciences du Web

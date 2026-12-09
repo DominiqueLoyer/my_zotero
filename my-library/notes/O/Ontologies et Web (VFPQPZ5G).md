@@ -13,7 +13,7 @@ zotero-key: "VFPQPZ5G"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/VFPQPZ5G"
 date-added: "2025-03-31 18:38:11"
-date-modified: "2026-11-18 01:57:33"
+date-modified: "2026-12-09 16:50:33"
 ---
 
 # Ontologies et Web
