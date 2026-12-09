@@ -15,7 +15,7 @@ zotero-key: "XMTLVYZC"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/XMTLVYZC"
 date-added: "2025-04-10 15:02:46"
-date-modified: "2026-11-18 01:46:35"
+date-modified: "2026-12-09 16:47:13"
 ---
 
 # Information retrieval: Implementing and evaluating search engines (online material)

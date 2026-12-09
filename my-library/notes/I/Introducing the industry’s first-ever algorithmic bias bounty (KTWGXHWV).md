@@ -17,7 +17,7 @@ zotero-key: "KTWGXHWV"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/KTWGXHWV"
 date-added: "2025-10-10 19:01:25"
-date-modified: "2026-11-18 01:50:17"
+date-modified: "2026-12-09 16:47:24"
 ---
 
 # Introducing the industry’s first-ever algorithmic bias bounty
