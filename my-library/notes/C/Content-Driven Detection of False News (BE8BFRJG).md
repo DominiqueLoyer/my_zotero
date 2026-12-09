@@ -14,7 +14,7 @@ zotero-key: "BE8BFRJG"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/BE8BFRJG"
 date-added: "2026-02-26 20:21:46"
-date-modified: "2026-11-18 01:38:05"
+date-modified: "2026-12-09 16:41:12"
 ---
 
 # Content-Driven Detection of False News
