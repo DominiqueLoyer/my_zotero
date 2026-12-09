@@ -15,7 +15,7 @@ zotero-key: "A6X4SAPS"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/A6X4SAPS"
 date-added: "2025-10-10 19:01:26"
-date-modified: "2026-11-18 01:51:38"
+date-modified: "2026-12-09 16:48:05"
 ---
 
 # La police prédictive. Enjeux soulevés par l'usage des algorithmes prédictifs en matière de sécurité publique

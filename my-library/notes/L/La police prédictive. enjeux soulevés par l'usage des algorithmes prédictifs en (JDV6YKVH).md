@@ -15,7 +15,7 @@ zotero-key: "JDV6YKVH"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/JDV6YKVH"
 date-added: "2026-01-08 20:10:54"
-date-modified: "2026-11-18 01:51:44"
+date-modified: "2026-12-09 16:48:11"
 ---
 
 # La police prédictive. enjeux soulevés par l'usage des algorithmes prédictifs en matière de sécurité publique

@@ -17,7 +17,7 @@ zotero-key: "BM7A356B"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/BM7A356B"
 date-added: "2026-01-08 20:07:32"
-date-modified: "2026-11-18 01:51:32"
+date-modified: "2026-12-09 16:48:03"
 ---
 
 # La police prédictive en France: contre l'opacité et les discriminations, la nécessité d'une interdiction

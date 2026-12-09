@@ -14,7 +14,7 @@ zotero-key: "NVCX5F4C"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/NVCX5F4C"
 date-added: "2024-12-02 10:42:01"
-date-modified: "2026-11-18 01:51:47"
+date-modified: "2026-12-09 16:48:11"
 ---
 
 # La pragmatique et son rôle dans l’interprétation des énoncés

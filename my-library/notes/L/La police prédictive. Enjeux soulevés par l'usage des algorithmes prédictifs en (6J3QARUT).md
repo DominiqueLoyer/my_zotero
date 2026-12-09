@@ -16,7 +16,7 @@ zotero-key: "6J3QARUT"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/6J3QARUT"
 date-added: "2026-01-08 20:07:32"
-date-modified: "2026-11-18 01:51:43"
+date-modified: "2026-12-09 16:48:07"
 ---
 
 # La police prédictive. Enjeux soulevés par l'usage des algorithmes prédictifs en matière de sécurité publique
