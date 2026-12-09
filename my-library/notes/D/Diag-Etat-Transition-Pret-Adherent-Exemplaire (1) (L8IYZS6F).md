@@ -13,7 +13,7 @@ zotero-key: "L8IYZS6F"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/L8IYZS6F"
 date-added: "2025-03-31 18:36:14"
-date-modified: "2026-11-18 01:40:25"
+date-modified: "2026-12-09 16:43:00"
 ---
 
 # Diag-Etat-Transition-Pret-Adherent-Exemplaire (1)
