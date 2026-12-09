@@ -15,7 +15,7 @@ zotero-key: "7GNRA7DH"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/7GNRA7DH"
 date-added: "2025-10-10 19:01:28"
-date-modified: "2026-11-18 01:42:14"
+date-modified: "2026-12-09 16:44:20"
 ---
 
 # EU AI Act Criticism: Key Risks, Challenges & Industry Concern
