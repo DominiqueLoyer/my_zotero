@@ -15,7 +15,7 @@ zotero-key: "EZX2ULRT"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/EZX2ULRT"
 date-added: "2025-10-10 19:01:26"
-date-modified: "2026-11-18 01:42:24"
+date-modified: "2026-12-09 16:44:32"
 ---
 
 # EU AI Act: first regulation on artificial intelligence

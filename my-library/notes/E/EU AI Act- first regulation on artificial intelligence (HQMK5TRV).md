@@ -16,7 +16,7 @@ zotero-key: "HQMK5TRV"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/HQMK5TRV"
 date-added: "2026-01-08 20:07:31"
-date-modified: "2026-11-18 01:42:28"
+date-modified: "2026-12-09 16:44:38"
 ---
 
 # EU AI Act: first regulation on artificial intelligence

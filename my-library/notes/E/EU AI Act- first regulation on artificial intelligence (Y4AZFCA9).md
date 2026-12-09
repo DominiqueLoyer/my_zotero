@@ -16,7 +16,7 @@ zotero-key: "Y4AZFCA9"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/Y4AZFCA9"
 date-added: "2026-01-08 20:10:57"
-date-modified: "2026-11-18 01:42:31"
+date-modified: "2026-12-09 16:44:38"
 ---
 
 # EU AI Act: first regulation on artificial intelligence
