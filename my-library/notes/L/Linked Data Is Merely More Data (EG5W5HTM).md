@@ -14,7 +14,7 @@ zotero-key: "EG5W5HTM"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/EG5W5HTM"
 date-added: "2026-03-04 19:43:56"
-date-modified: "2026-11-18 01:53:52"
+date-modified: "2026-12-09 16:48:45"
 ---
 
 # Linked Data Is Merely More Data

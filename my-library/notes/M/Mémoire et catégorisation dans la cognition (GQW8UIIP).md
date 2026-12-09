@@ -14,7 +14,7 @@ zotero-key: "GQW8UIIP"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/GQW8UIIP"
 date-added: "2024-12-01 03:38:18"
-date-modified: "2026-11-18 01:54:13"
+date-modified: "2026-12-09 16:48:54"
 ---
 
 # Mémoire et catégorisation dans la cognition

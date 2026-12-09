@@ -16,7 +16,7 @@ zotero-key: "REDYJJWE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/REDYJJWE"
 date-added: "2024-11-22 19:17:23"
-date-modified: "2026-11-18 01:54:05"
+date-modified: "2026-12-09 16:48:50"
 ---
 
 # Loi 25 - Nouvelles dispositions protégeant la vie privée des Québécois - Certaines dispositions entrent en vigueur aujourd'hui

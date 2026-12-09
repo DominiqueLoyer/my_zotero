@@ -16,7 +16,7 @@ zotero-key: "ET7HUSXW"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/ET7HUSXW"
 date-added: "2026-01-08 20:14:06"
-date-modified: "2026-11-18 01:54:13"
+date-modified: "2026-12-09 16:48:51"
 ---
 
 # Measuring and improving security and privacy on the web: Case studies with QR codes, third-party tracking, and archives

@@ -14,7 +14,7 @@ zotero-key: "GC5KYIPK"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/GC5KYIPK"
 date-added: "2024-12-08 17:55:27"
-date-modified: "2026-11-18 01:54:16"
+date-modified: "2026-12-09 16:48:54"
 ---
 
 # Mes notes du cours dic9150
