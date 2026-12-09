@@ -14,7 +14,7 @@ zotero-key: "M2AH5QK9"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/M2AH5QK9"
 date-added: "2026-03-08 21:23:59"
-date-modified: "2026-11-18 01:55:27"
+date-modified: "2026-12-09 16:49:54"
 ---
 
 # Multimodal Fact-Checking: An Agent-based Approach

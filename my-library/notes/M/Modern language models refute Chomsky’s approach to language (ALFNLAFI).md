@@ -14,7 +14,7 @@ zotero-key: "ALFNLAFI"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/ALFNLAFI"
 date-added: "2025-04-02 15:57:02"
-date-modified: "2026-11-18 01:55:15"
+date-modified: "2026-12-09 16:49:54"
 ---
 
 # Modern language models refute Chomsky’s approach to language

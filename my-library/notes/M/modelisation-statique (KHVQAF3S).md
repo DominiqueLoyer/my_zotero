@@ -14,7 +14,7 @@ zotero-key: "KHVQAF3S"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/KHVQAF3S"
 date-added: "2025-03-31 18:45:52"
-date-modified: "2026-11-18 01:55:15"
+date-modified: "2026-12-09 16:49:52"
 ---
 
 # modelisation-statique

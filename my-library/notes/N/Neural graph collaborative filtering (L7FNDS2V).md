@@ -20,7 +20,7 @@ zotero-key: "L7FNDS2V"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/L7FNDS2V"
 date-added: "2026-01-08 20:10:55"
-date-modified: "2026-11-18 01:55:32"
+date-modified: "2026-12-09 16:50:00"
 ---
 
 # Neural graph collaborative filtering
