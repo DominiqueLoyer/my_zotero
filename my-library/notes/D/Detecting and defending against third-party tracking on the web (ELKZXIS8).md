@@ -18,7 +18,7 @@ zotero-key: "ELKZXIS8"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/ELKZXIS8"
 date-added: "2026-01-08 20:14:06"
-date-modified: "2026-11-18 01:39:26"
+date-modified: "2026-12-09 16:42:30"
 ---
 
 # Detecting and defending against third-party tracking on the web

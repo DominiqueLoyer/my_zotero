@@ -13,7 +13,7 @@ zotero-key: "Y89YDERS"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/Y89YDERS"
 date-added: "2026-04-17 21:00:09"
-date-modified: "2026-11-18 01:39:53"
+date-modified: "2026-12-09 16:42:42"
 ---
 
 # Development and evaluation of an english-to-russian neural machine translation system

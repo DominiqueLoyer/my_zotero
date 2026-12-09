@@ -17,7 +17,7 @@ zotero-key: "J2EVI8HS"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/J2EVI8HS"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:40:23"
+date-modified: "2026-12-09 16:42:56"
 ---
 
 # Développement et évaluation d’un système de traduction automatique neuronale anglais–russe

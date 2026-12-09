@@ -18,7 +18,7 @@ zotero-key: "8VZMQUBK"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/8VZMQUBK"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:39:45"
+date-modified: "2026-12-09 16:42:33"
 ---
 
 # Development and evaluation of an english-to-russian neural machine translation system

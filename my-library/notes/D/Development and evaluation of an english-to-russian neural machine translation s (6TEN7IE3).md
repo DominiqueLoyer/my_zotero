@@ -13,7 +13,7 @@ zotero-key: "6TEN7IE3"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/6TEN7IE3"
 date-added: "2026-04-17 21:00:10"
-date-modified: "2026-11-18 01:40:00"
+date-modified: "2026-12-09 16:42:48"
 ---
 
 # Development and evaluation of an english-to-russian neural machine translation system

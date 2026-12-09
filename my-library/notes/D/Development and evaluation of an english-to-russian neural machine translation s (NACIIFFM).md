@@ -13,7 +13,7 @@ zotero-key: "NACIIFFM"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/NACIIFFM"
 date-added: "2026-04-17 21:00:10"
-date-modified: "2026-11-18 01:40:08"
+date-modified: "2026-12-09 16:42:52"
 ---
 
 # Development and evaluation of an english-to-russian neural machine translation system

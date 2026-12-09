@@ -13,7 +13,7 @@ zotero-key: "UXJ3EMZQ"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/UXJ3EMZQ"
 date-added: "2026-04-17 21:00:10"
-date-modified: "2026-11-18 01:40:05"
+date-modified: "2026-12-09 16:42:51"
 ---
 
 # Development and evaluation of an english-to-russian neural machine translation system
