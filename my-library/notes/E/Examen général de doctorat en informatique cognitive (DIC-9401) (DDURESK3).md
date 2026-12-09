@@ -14,7 +14,7 @@ zotero-key: "DDURESK3"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/DDURESK3"
 date-added: "2025-09-18 18:05:51"
-date-modified: "2026-11-18 01:44:12"
+date-modified: "2026-12-09 16:45:42"
 ---
 
 # Examen général de doctorat en informatique cognitive (DIC-9401)

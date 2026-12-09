@@ -13,7 +13,7 @@ zotero-key: "FKA93DFF"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/FKA93DFF"
 date-added: "2026-04-17 21:00:09"
-date-modified: "2026-11-18 01:44:18"
+date-modified: "2026-12-09 16:45:45"
 ---
 
 # Examen général de doctorat en informatique cognitive (dic-9401)
