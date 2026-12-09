@@ -12,7 +12,7 @@ zotero-key: "FG4WKS3Z"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/FG4WKS3Z"
 date-added: "2026-04-17 21:00:09"
-date-modified: "2026-11-18 01:54:50"
+date-modified: "2026-12-09 16:49:33"
 ---
 
 # Modeling an hybrid system (predicate-logic-based+ ML/AI) for verifying the credibility of information sources

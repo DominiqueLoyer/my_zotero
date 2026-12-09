@@ -15,7 +15,7 @@ zotero-key: "U3UK7GB7"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/U3UK7GB7"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:54:44"
+date-modified: "2026-12-09 16:49:29"
 ---
 
 # Modeling an hybrid system (predicate-logic-based+ ML/AI) for verifying the credibility of information sources

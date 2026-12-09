@@ -14,7 +14,7 @@ zotero-key: "9BCAP69P"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/9BCAP69P"
 date-added: "2026-03-08 21:20:04"
-date-modified: "2026-11-18 01:54:48"
+date-modified: "2026-12-09 16:49:32"
 ---
 
 # Modeling an Hybrid System (predicate-logic-based+ ML/AI) for Verifying the Credibility of Information Sources
