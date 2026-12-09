@@ -16,7 +16,7 @@ zotero-key: "ZLDL4MMK"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/ZLDL4MMK"
 date-added: "2026-01-08 20:07:32"
-date-modified: "2026-11-18 01:38:27"
+date-modified: "2026-12-09 16:41:40"
 ---
 
 # Das prinzip verantwortung. Versuch einer ethik für die technologische zivilisation
