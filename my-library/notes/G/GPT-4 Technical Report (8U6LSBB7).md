@@ -29,7 +29,7 @@ zotero-key: "8U6LSBB7"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/8U6LSBB7"
 date-added: "2025-10-10 19:01:25"
-date-modified: "2026-11-18 01:45:38"
+date-modified: "2026-12-09 16:46:43"
 ---
 
 # GPT-4 Technical Report

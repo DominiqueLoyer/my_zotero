@@ -16,7 +16,7 @@ zotero-key: "CP9VSGWU"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/CP9VSGWU"
 date-added: "2025-10-10 19:01:26"
-date-modified: "2026-11-18 01:45:50"
+date-modified: "2026-12-09 16:46:47"
 ---
 
 # Guidelines 02/2019 on the processing of personal data under Article 6(1)(b) GDPR in the context of the provision of online services to data subjects

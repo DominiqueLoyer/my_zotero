@@ -17,7 +17,7 @@ zotero-key: "9KG4Y9Y4"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/9KG4Y9Y4"
 date-added: "2025-10-10 19:01:26"
-date-modified: "2026-11-18 01:46:01"
+date-modified: "2026-12-09 16:46:50"
 ---
 
 # How a Dutch tax scandal showed the world the dangers of AI

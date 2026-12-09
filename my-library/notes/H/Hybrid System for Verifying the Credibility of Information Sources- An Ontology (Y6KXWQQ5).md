@@ -15,7 +15,7 @@ zotero-key: "Y6KXWQQ5"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/Y6KXWQQ5"
 date-added: "2026-01-21 17:49:50"
-date-modified: "2026-11-18 01:46:15"
+date-modified: "2026-12-09 16:46:51"
 ---
 
 # Hybrid System for Verifying the Credibility of Information Sources: An Ontology
