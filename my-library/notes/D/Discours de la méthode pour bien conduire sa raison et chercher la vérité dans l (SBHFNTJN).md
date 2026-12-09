@@ -16,7 +16,7 @@ zotero-key: "SBHFNTJN"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/SBHFNTJN"
 date-added: "2025-10-10 19:01:26"
-date-modified: "2026-11-18 01:41:02"
+date-modified: "2026-12-09 16:43:46"
 ---
 
 # Discours de la méthode pour bien conduire sa raison et chercher la vérité dans les sciences

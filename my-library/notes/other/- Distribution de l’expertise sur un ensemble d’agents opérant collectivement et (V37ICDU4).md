@@ -15,7 +15,7 @@ zotero-key: "V37ICDU4"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/V37ICDU4"
 date-added: "2025-03-10 20:02:53"
-date-modified: "2026-11-18 01:41:11"
+date-modified: "2026-12-09 16:43:50"
 ---
 
 # - Distribution de l’expertise sur un ensemble d’agents opérant collectivement et de façon décentralisée pour atteindre un objectif global ;
