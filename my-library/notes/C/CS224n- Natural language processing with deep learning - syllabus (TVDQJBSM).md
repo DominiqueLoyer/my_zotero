@@ -15,7 +15,7 @@ zotero-key: "TVDQJBSM"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/TVDQJBSM"
 date-added: "2025-04-10 15:02:46"
-date-modified: "2026-11-18 01:38:19"
+date-modified: "2026-12-09 16:41:27"
 ---
 
 # CS224n: Natural language processing with deep learning - syllabus
