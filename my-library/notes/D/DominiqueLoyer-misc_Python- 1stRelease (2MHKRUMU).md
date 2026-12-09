@@ -17,7 +17,7 @@ zotero-key: "2MHKRUMU"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/2MHKRUMU"
 date-added: "2026-04-17 20:25:49"
-date-modified: "2026-11-18 01:41:18"
+date-modified: "2026-12-09 16:43:56"
 ---
 
 # DominiqueLoyer/misc_Python: 1stRelease
