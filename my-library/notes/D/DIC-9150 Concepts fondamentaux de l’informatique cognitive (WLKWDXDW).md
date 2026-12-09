@@ -14,7 +14,7 @@ zotero-key: "WLKWDXDW"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/WLKWDXDW"
 date-added: "2024-12-08 17:49:57"
-date-modified: "2026-11-18 01:40:39"
+date-modified: "2026-12-09 16:43:11"
 ---
 
 # DIC-9150 Concepts fondamentaux de l’informatique cognitive
