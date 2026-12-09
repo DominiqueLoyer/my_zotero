@@ -14,7 +14,7 @@ zotero-key: "7BGXF6N5"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/7BGXF6N5"
 date-added: "2026-01-08 20:14:58"
-date-modified: "2026-11-18 01:43:36"
+date-modified: "2026-12-09 16:45:22"
 ---
 
 # Évaluation de modèles de recherche d’Information et d’Expansion de requêtes sur la collection TREC AP 88-90

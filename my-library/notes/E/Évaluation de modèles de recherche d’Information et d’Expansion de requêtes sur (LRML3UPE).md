@@ -13,7 +13,7 @@ zotero-key: "LRML3UPE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/LRML3UPE"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-11-18 01:43:36"
+date-modified: "2026-12-09 16:45:19"
 ---
 
 # Évaluation de modèles de recherche d’Information et d’Expansion de requêtes sur la collection TREC AP 88-90

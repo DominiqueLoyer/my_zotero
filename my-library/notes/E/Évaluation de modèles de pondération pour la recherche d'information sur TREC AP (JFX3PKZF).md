@@ -15,7 +15,7 @@ zotero-key: "JFX3PKZF"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/JFX3PKZF"
 date-added: "2026-01-09 19:13:29"
-date-modified: "2026-11-18 01:43:27"
+date-modified: "2026-12-09 16:45:19"
 ---
 
 # Évaluation de modèles de pondération pour la recherche d'information sur TREC AP 88-90 - Cours DIC-9345 TALN Présenté à Ngoc Tan Lê

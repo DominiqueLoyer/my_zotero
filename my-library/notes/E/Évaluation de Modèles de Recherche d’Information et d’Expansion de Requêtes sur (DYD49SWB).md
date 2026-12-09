@@ -16,7 +16,7 @@ zotero-key: "DYD49SWB"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/DYD49SWB"
 date-added: "2025-06-15 18:26:05"
-date-modified: "2026-11-18 01:43:43"
+date-modified: "2026-12-09 16:45:29"
 ---
 
 # Évaluation de Modèles de Recherche d’Information et d’Expansion de Requêtes sur la Collection TREC AP 88-90
