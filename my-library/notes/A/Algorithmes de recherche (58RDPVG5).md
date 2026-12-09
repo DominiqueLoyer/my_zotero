@@ -15,7 +15,7 @@ zotero-key: "58RDPVG5"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/58RDPVG5"
 date-added: "2025-03-10 19:00:34"
-date-modified: "2026-11-18 01:34:15"
+date-modified: "2026-12-09 16:38:26"
 ---
 
 # Algorithmes de recherche
