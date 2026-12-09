@@ -9,7 +9,7 @@ zotero-key: "2BBN6UYF"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/2BBN6UYF"
 date-added: "2026-03-09 19:29:51"
-date-modified: "2026-11-18 01:45:25"
+date-modified: "2026-12-09 16:46:26"
 ---
 
 # ‎Gemini - direct access to Google AI

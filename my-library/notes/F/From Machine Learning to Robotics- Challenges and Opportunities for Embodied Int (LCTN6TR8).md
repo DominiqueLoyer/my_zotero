@@ -37,7 +37,7 @@ zotero-key: "LCTN6TR8"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/LCTN6TR8"
 date-added: "2024-11-11 20:23:13"
-date-modified: "2026-11-18 01:45:16"
+date-modified: "2026-12-09 16:46:25"
 ---
 
 # From Machine Learning to Robotics: Challenges and Opportunities for Embodied Intelligence

@@ -19,7 +19,7 @@ zotero-key: "EG6W4ZFI"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/EG6W4ZFI"
 date-added: "2026-01-08 20:14:04"
-date-modified: "2026-11-18 01:45:08"
+date-modified: "2026-12-09 16:46:19"
 ---
 
 # Fingerprinting information in JavaScript implementations

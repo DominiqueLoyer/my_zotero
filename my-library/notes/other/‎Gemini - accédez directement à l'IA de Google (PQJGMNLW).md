@@ -13,7 +13,7 @@ zotero-key: "PQJGMNLW"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/PQJGMNLW"
 date-added: "2025-11-19 18:17:24"
-date-modified: "2026-11-18 01:45:25"
+date-modified: "2026-12-09 16:46:27"
 ---
 
 # ‎Gemini : accédez directement à l'IA de Google
