@@ -23,7 +23,7 @@ zotero-key: "V7ILFVYH"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/V7ILFVYH"
 date-added: "2025-10-10 19:01:25"
-date-modified: "2026-11-18 01:32:26"
+date-modified: "2026-12-09 16:36:58"
 ---
 
 # A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT
