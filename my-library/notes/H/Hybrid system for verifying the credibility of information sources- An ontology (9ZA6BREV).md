@@ -13,7 +13,7 @@ zotero-key: "9ZA6BREV"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/9ZA6BREV"
 date-added: "2026-04-17 21:00:09"
-date-modified: "2026-11-18 01:46:18"
+date-modified: "2026-12-09 16:46:56"
 ---
 
 # Hybrid system for verifying the credibility of information sources: An ontology

@@ -23,7 +23,7 @@ zotero-key: "E74JZXZB"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/E74JZXZB"
 date-added: "2025-10-10 19:01:25"
-date-modified: "2026-11-18 01:46:32"
+date-modified: "2026-12-09 16:47:09"
 ---
 
 # Improving Image Generation with Better Captions

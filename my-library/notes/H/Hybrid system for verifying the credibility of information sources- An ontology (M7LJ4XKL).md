@@ -16,7 +16,7 @@ zotero-key: "M7LJ4XKL"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/M7LJ4XKL"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:46:18"
+date-modified: "2026-12-09 16:46:55"
 ---
 
 # Hybrid system for verifying the credibility of information sources: An ontology
