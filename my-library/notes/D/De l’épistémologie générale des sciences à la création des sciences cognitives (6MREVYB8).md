@@ -14,7 +14,7 @@ zotero-key: "6MREVYB8"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/6MREVYB8"
 date-added: "2024-12-01 03:28:39"
-date-modified: "2026-11-18 01:38:55"
+date-modified: "2026-12-09 16:42:13"
 ---
 
 # De l’épistémologie générale des sciences à la création des sciences cognitives

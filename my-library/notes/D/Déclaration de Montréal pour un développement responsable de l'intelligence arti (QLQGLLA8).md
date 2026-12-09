@@ -16,7 +16,7 @@ zotero-key: "QLQGLLA8"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/QLQGLLA8"
 date-added: "2026-01-08 20:07:32"
-date-modified: "2026-11-18 01:38:59"
+date-modified: "2026-12-09 16:42:22"
 ---
 
 # Déclaration de Montréal pour un développement responsable de l'intelligence artificielle

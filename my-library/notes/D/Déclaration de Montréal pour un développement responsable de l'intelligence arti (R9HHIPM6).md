@@ -15,7 +15,7 @@ zotero-key: "R9HHIPM6"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/R9HHIPM6"
 date-added: "2025-10-10 19:01:27"
-date-modified: "2026-11-18 01:38:56"
+date-modified: "2026-12-09 16:42:17"
 ---
 
 # Déclaration de Montréal pour un développement responsable de l'intelligence artificielle

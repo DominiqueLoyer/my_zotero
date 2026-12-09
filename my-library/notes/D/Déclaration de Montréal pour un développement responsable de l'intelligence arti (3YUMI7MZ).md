@@ -16,7 +16,7 @@ zotero-key: "3YUMI7MZ"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/3YUMI7MZ"
 date-added: "2026-01-08 20:10:54"
-date-modified: "2026-11-18 01:39:02"
+date-modified: "2026-12-09 16:42:26"
 ---
 
 # Déclaration de Montréal pour un développement responsable de l'intelligence artificielle
