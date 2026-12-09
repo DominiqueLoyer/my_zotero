@@ -16,7 +16,7 @@ zotero-key: "P6853S3U"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/P6853S3U"
 date-added: "2025-10-10 19:01:26"
-date-modified: "2026-11-18 01:34:37"
+date-modified: "2026-12-09 16:38:45"
 ---
 
 # Algorithmic Resistance

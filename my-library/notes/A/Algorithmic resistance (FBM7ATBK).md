@@ -16,7 +16,7 @@ zotero-key: "FBM7ATBK"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/FBM7ATBK"
 date-added: "2026-01-08 20:10:57"
-date-modified: "2026-11-18 01:34:37"
+date-modified: "2026-12-09 16:38:50"
 ---
 
 # Algorithmic resistance
