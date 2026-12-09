@@ -13,7 +13,7 @@ zotero-key: "LBTY9LG5"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/LBTY9LG5"
 date-added: "2026-04-17 21:00:08"
-date-modified: "2026-11-18 01:43:59"
+date-modified: "2026-12-09 16:45:38"
 ---
 
 # Évaluation de modèles de recherche d'Information et d'Expansion de requêtes sur la collection TREC AP 88-90

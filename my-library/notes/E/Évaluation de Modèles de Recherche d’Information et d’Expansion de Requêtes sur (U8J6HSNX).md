@@ -19,7 +19,7 @@ zotero-key: "U8J6HSNX"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/U8J6HSNX"
 date-added: "2025-05-30 18:45:25"
-date-modified: "2026-11-18 01:43:44"
+date-modified: "2026-12-09 16:45:35"
 ---
 
 # Évaluation de Modèles de Recherche d’Information et d’Expansion de Requêtes sur la Collection TREC AP 88-90

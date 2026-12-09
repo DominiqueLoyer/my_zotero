@@ -16,7 +16,7 @@ zotero-key: "RVYTNKQ9"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/RVYTNKQ9"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:44:08"
+date-modified: "2026-12-09 16:45:39"
 ---
 
 # Evaluation of information retrieval models and query expansion on the TREC AP 88-90 collection
