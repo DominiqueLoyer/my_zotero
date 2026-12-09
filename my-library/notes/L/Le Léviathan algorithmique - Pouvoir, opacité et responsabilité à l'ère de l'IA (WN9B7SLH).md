@@ -14,7 +14,7 @@ zotero-key: "WN9B7SLH"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/WN9B7SLH"
 date-added: "2026-01-09 20:59:03"
-date-modified: "2026-11-18 01:52:35"
+date-modified: "2026-12-09 16:48:21"
 ---
 
 # Le Léviathan algorithmique - Pouvoir, opacité et responsabilité à l'ère de l'IA

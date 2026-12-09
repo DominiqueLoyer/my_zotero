@@ -14,7 +14,7 @@ zotero-key: "LXYRGSFR"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/LXYRGSFR"
 date-added: "2026-01-09 20:59:15"
-date-modified: "2026-11-18 01:52:35"
+date-modified: "2026-12-09 16:48:24"
 ---
 
 # Le Léviathan algorithmique - Pouvoir, opacité et responsabilité à l'ère de l'IA

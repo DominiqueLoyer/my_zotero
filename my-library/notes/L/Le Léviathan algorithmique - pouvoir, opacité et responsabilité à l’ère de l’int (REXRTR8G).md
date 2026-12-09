@@ -31,7 +31,7 @@ zotero-key: "REXRTR8G"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/REXRTR8G"
 date-added: "2025-09-18 18:06:26"
-date-modified: "2026-11-18 01:52:46"
+date-modified: "2026-12-09 16:48:27"
 ---
 
 # Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l’ère  de l’intelligence artificielle

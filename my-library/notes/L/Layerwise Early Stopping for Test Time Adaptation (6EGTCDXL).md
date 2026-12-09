@@ -25,7 +25,7 @@ zotero-key: "6EGTCDXL"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/6EGTCDXL"
 date-added: "2024-11-02 17:29:21"
-date-modified: "2026-11-18 01:51:56"
+date-modified: "2026-12-09 16:48:18"
 ---
 
 # Layerwise Early Stopping for Test Time Adaptation
