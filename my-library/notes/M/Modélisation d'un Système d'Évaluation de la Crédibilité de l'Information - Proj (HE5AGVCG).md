@@ -14,7 +14,7 @@ zotero-key: "HE5AGVCG"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/HE5AGVCG"
 date-added: "2026-01-09 21:12:36"
-date-modified: "2026-11-18 01:54:54"
+date-modified: "2026-12-09 16:49:40"
 ---
 
 # Modélisation d'un Système d'Évaluation de la Crédibilité de l'Information - Projet 1 de modélisation, DIC-9251

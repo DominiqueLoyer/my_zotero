@@ -17,7 +17,7 @@ zotero-key: "V4872D6D"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/V4872D6D"
 date-added: "2026-01-03 00:11:30"
-date-modified: "2026-11-18 01:55:12"
+date-modified: "2026-12-09 16:49:46"
 ---
 
 # Modélisation d'un Système hybride d'Évaluation de la Crédibilité de l'Information (basé sur des règles de prédicats et neuro-symbolique IA). UQAM

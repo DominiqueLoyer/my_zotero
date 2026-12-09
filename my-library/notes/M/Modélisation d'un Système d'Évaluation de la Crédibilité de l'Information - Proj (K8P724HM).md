@@ -14,7 +14,7 @@ zotero-key: "K8P724HM"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/K8P724HM"
 date-added: "2026-01-09 20:59:13"
-date-modified: "2026-11-18 01:54:51"
+date-modified: "2026-12-09 16:49:36"
 ---
 
 # Modélisation d'un Système d'Évaluation de la Crédibilité de l'Information - Projet 1 de modélisation, DIC-9251

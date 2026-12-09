@@ -15,7 +15,7 @@ zotero-key: "GSAZIRCX"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/GSAZIRCX"
 date-added: "2025-03-31 16:16:58"
-date-modified: "2026-11-18 01:55:14"
+date-modified: "2026-12-09 16:49:49"
 ---
 
 # Modélisation objet avec UML

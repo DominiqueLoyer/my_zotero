@@ -19,7 +19,7 @@ zotero-key: "N9MSVNK6"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/N9MSVNK6"
 date-added: "2025-05-30 19:01:00"
-date-modified: "2026-11-18 01:54:58"
+date-modified: "2026-12-09 16:49:45"
 ---
 
 # Modélisation d'un Système d'Évaluation de la Crédibilité de l'Information - Projet 1 de modélisation, DIC-9251
