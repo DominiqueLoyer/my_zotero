@@ -17,6 +17,7 @@ tags:
   - "Recherche d'Information"
   - "TF-IDF"
   - "TREC"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "completeLoyer_100126"
@@ -24,7 +25,7 @@ zotero-key: "S2ZVUEAR"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/S2ZVUEAR"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:12:07"
 ---
 
 # Evaluation de modeles de ponderations pour la recherche d'information sur TREC AP 88-90

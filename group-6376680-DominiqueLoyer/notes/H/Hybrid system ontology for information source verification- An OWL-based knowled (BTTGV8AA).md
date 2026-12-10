@@ -33,7 +33,7 @@ zotero-key: "BTTGV8AA"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/BTTGV8AA"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-11-17 14:48:35"
+date-modified: "2026-12-10 22:11:59"
 ---
 
 # Hybrid system ontology for information source verification: An OWL-based knowledge representation

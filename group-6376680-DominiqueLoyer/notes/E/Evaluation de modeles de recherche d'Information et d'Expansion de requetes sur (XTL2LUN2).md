@@ -20,6 +20,7 @@ tags:
   - "RechercheInformation"
   - "TF-IDF"
   - "TREC"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "completeLoyer_100126"
@@ -27,7 +28,7 @@ zotero-key: "XTL2LUN2"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/XTL2LUN2"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:12:00"
 ---
 
 # Evaluation de modeles de recherche d'Information et d'Expansion de requetes sur la collection TREC AP 88-90

@@ -116,7 +116,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-02-26T21:01:07Z",
-		"dateModified": "2026-02-26T21:01:07Z",
+		"dateModified": "2026-12-10T22:12:07Z",
 		"extra": "titleTranslation: Evaluation of Weighting Models for Information Retrieval on TREC AP 88-90",
 		"itemType": "conferencePaper",
 		"key": "S2ZVUEAR",
@@ -141,6 +141,10 @@
 			},
 			{
 				"tag": "TREC"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"
