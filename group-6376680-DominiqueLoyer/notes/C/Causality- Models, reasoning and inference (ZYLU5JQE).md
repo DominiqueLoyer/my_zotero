@@ -6,6 +6,7 @@ authors:
 date: "2009"
 year: "2009"
 publisher: "Cambridge University Press"
+doi: "10.2307/3182612"
 isbn: "9781100179329"
 language: "fr-CA"
 tags:
@@ -16,7 +17,7 @@ zotero-key: "ZYLU5JQE"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ZYLU5JQE"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:08:29"
 ---
 
 # Causality: Models, reasoning and inference
