@@ -19,7 +19,7 @@ zotero-key: "5KKUEREN"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/5KKUEREN"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-12-10 21:44:55"
+date-modified: "2026-12-10 21:53:52"
 ---
 
 # Gouvernance algorithmique, intelligence artificielle, enjeux, éthique: esquisse d’une analyse critique.«D’après vous en tant que chercheur en IA, quels sont les enjeux d’une gouvernance algorithmique? L’éthique a-t-elle un rôle à jouer?»

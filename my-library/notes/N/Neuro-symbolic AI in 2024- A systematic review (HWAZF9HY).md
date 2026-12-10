@@ -17,7 +17,7 @@ zotero-key: "HWAZF9HY"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/HWAZF9HY"
 date-added: "2025-12-30 21:49:11"
-date-modified: "2026-12-10 21:45:10"
+date-modified: "2026-12-10 21:54:00"
 ---
 
 # Neuro-symbolic AI in 2024: A systematic review

@@ -17,7 +17,7 @@ zotero-key: "L68B9J28"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/L68B9J28"
 date-added: "2025-12-30 21:49:11"
-date-modified: "2026-12-10 21:45:13"
+date-modified: "2026-12-10 21:54:03"
 ---
 
 # Neuro-symbolic artificial intelligence: The state of the art
