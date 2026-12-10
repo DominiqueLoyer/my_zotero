@@ -78,7 +78,7 @@
 		],
 		"date": "2023",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:07:42Z",
 		"itemType": "conferencePaper",
 		"key": "CRB2RHFV",
 		"language": "fr-CA",
@@ -86,6 +86,10 @@
 		"proceedingsTitle": "Proceedings of the 17th ACM conference on recommender systems",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

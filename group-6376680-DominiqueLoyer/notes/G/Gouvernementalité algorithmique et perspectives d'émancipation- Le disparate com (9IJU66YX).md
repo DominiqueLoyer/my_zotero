@@ -25,7 +25,7 @@ zotero-key: "9IJU66YX"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/9IJU66YX"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:07:50"
 ---
 
 # Gouvernementalité algorithmique et perspectives d'émancipation: Le disparate comme condition d'individuation par la relation ?

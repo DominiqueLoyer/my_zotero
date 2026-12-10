@@ -16,6 +16,7 @@ tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Computer Vision and Pattern Recognition"
   - "Computer Science - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "Ma thèse"
@@ -24,7 +25,7 @@ zotero-key: "WAFYK4HL"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/WAFYK4HL"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:07:45"
 ---
 
 # Layerwise Early Stopping for Test Time Adaptation

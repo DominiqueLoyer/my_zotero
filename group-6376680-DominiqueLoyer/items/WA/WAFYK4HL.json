@@ -109,7 +109,7 @@
 		],
 		"date": "2024-04-04",
 		"dateAdded": "2026-04-17T21:21:41Z",
-		"dateModified": "2026-04-17T21:21:41Z",
+		"dateModified": "2026-12-10T22:07:45Z",
 		"extra": "arXiv:2404.03784 [cs]",
 		"itemType": "preprint",
 		"key": "WAFYK4HL",
@@ -128,6 +128,10 @@
 			},
 			{
 				"tag": "Computer Science - Machine Learning",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{

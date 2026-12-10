@@ -11,6 +11,7 @@ tags:
   - "Dominique Loyer"
   - "confidentialité"
   - "conférences"
+  - "doi-fix:low-confidence"
   - "notion"
   - "privacy"
 collections:
@@ -20,7 +21,7 @@ zotero-key: "KVYE2E8V"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/KVYE2E8V"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:07:47"
 ---
 
 # Les enjeux de la confidentialité des données

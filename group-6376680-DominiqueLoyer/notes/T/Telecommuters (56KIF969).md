@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 language: "fr-CA"
 tags:
+  - "doi-fix:no-doi-found"
   - "notion"
 collections:
   - "references_dic9401"
@@ -14,7 +15,7 @@ zotero-key: "56KIF969"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/56KIF969"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:07:48"
 ---
 
 # Telecommuters

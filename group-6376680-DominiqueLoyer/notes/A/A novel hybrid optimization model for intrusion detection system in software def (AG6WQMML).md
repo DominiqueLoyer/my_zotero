@@ -14,7 +14,7 @@ zotero-key: "AG6WQMML"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/AG6WQMML"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:34"
+date-modified: "2026-12-10 22:07:42"
 ---
 
 # A novel hybrid optimization model for intrusion detection system in software defined networks

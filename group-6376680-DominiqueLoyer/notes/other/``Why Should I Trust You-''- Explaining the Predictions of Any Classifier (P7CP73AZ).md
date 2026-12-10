@@ -7,6 +7,7 @@ authors:
   - "Guestrin, Carlos"
 language: "en"
 tags:
+  - "doi-fix:multiple-candidates"
   - "notion"
   - "❓ Multiple DOI"
 collections:
@@ -15,7 +16,7 @@ zotero-key: "P7CP73AZ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/P7CP73AZ"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:07:52"
 ---
 
 # ``Why Should I Trust You?'': Explaining the Predictions of Any Classifier

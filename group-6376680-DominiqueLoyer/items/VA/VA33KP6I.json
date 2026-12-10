@@ -46,7 +46,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/VA33KP6I"
 	},
 	"zotero": {
-		"citationKey": "rybn2021telecommuters",
+		"citationKey": "rybn.orgTelecommuters2021f",
 		"collections": [
 			"KRMD3KDT"
 		],
@@ -58,12 +58,16 @@
 		],
 		"date": "2021",
 		"dateAdded": "2026-03-08T21:46:46Z",
-		"dateModified": "2026-03-08T21:46:46Z",
+		"dateModified": "2026-12-10T22:07:49Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "VA33KP6I",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:no-doi-found",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

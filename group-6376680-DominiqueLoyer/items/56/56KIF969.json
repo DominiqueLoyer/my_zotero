@@ -87,7 +87,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/56KIF969"
 	},
 	"zotero": {
-		"citationKey": "rybn.orgTelecommuters2021b",
+		"citationKey": "rybn.orgTelecommuters2021e",
 		"collections": [
 			"QWNSFW73"
 		],
@@ -99,12 +99,16 @@
 		],
 		"date": "2021",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:07:48Z",
 		"itemType": "document",
 		"key": "56KIF969",
 		"language": "fr-CA",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:no-doi-found",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
