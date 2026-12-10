@@ -1,0 +1,79 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-01-08T20:36:51Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:19:41Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "ULWDT6M7",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-09, 4:52:30 p.m.</p>",
+			"parentItem": "PJN7DXYG",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Rudin2019-2e29fa248c5781a089c6d387f457a6cb"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "ULWDT6M7",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Rudin2019-2e29fa248c5781a089c6d387f457a6cb"
+			}
+		],
+		"collections": [
+			"references_dic9401"
+		],
+		"creators": [
+			"Rudin, Cynthia"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
+		"year": "2019",
+		"zoteroURI": "zotero://select/groups/6376680/items/PJN7DXYG"
+	},
+	"zotero": {
+		"DOI": "10.1038/s42256-019-0048-x",
+		"citationKey": "rudinStopExplainingBlack2019a",
+		"collections": [
+			"QWNSFW73"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Cynthia",
+				"lastName": "Rudin"
+			}
+		],
+		"date": "2019",
+		"dateAdded": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"issue": "5",
+		"itemType": "journalArticle",
+		"key": "PJN7DXYG",
+		"language": "fr-CA",
+		"pages": "206–215",
+		"publicationTitle": "Nature Machine Intelligence",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
+		"volume": "1"
+	}
+}

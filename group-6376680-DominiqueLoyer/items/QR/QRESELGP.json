@@ -1,0 +1,74 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-02-25T22:15:24Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-02-26T21:03:22Z",
+			"itemType": "attachment",
+			"key": "2K8QAR9X",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:15:24 p.m.</p>",
+			"parentItem": "QRESELGP",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Wu2023Graph-3129fa248c5781edbdf9fcd3b7e94014"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "2K8QAR9X",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Wu2023Graph-3129fa248c5781edbdf9fcd3b7e94014"
+			}
+		],
+		"collections": [
+			"9401_bibtex_all_250226"
+		],
+		"creators": [
+			"Wu, Shiwen and Sun, Fei and Zhang, Wentao and Xu, Xin and Cui, Bin"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Graph neural networks for recommender systems: a survey",
+		"year": "2023",
+		"zoteroURI": "zotero://select/groups/6376680/items/QRESELGP"
+	},
+	"zotero": {
+		"DOI": "10.1145/3535101",
+		"citationKey": "wushiwenandsunfeiandzhangwentaoandxuxinandcuibinGraphNeuralNetworks2023a",
+		"collections": [
+			"KRMD3KDT"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"name": "Wu, Shiwen and Sun, Fei and Zhang, Wentao and Xu, Xin and Cui, Bin"
+			}
+		],
+		"date": "2023",
+		"dateAdded": "2026-02-26T21:03:22Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "Importé via SysCRED.",
+		"itemType": "journalArticle",
+		"key": "QRESELGP",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Graph neural networks for recommender systems: a survey"
+	}
+}

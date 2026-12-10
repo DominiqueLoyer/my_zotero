@@ -1,0 +1,86 @@
+{
+	"children": [],
+	"meta": {
+		"attachments": [],
+		"collections": [
+			"_ALL_CIT_140326/Revue_de_litterature"
+		],
+		"creators": [
+			"Hakim, Safayat Bin",
+			"Adil, Muhammad",
+			"Velasquez, Alvaro",
+			"Xu, Shouhuai",
+			"Song, Houbing Herbert"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Neuro-Symbolic AI for Cybersecurity: State of the Art, Challenges, and Opportunities",
+		"year": "2025",
+		"zoteroURI": "zotero://select/groups/6376680/items/UKJBGVCN"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.2509.06921",
+		"abstractNote": "Traditional Artificial Intelligence (AI) approaches in cybersecurity exhibit fundamental limitations: inadequate conceptual grounding leading to non-robustness against novel attacks; limited instructibility impeding analyst-guided adaptation; and misalignment with cybersecurity objectives. Neuro-Symbolic (NeSy) AI has emerged with the potential to revolutionize cybersecurity AI. However, there is no systematic understanding of this emerging approach. These hybrid systems address critical cybersecurity challenges by synergistically combining neural pattern recognition with symbolic reasoning, enabling enhanced threat understanding while introducing concerning autonomous offensive capabilities that fundamentally reshape threat landscapes.",
+		"accessDate": "2026-03-14T17:41:12Z",
+		"archiveID": "arXiv:2509.06921",
+		"citationKey": "hakimNeuroSymbolicAICybersecurity2025c",
+		"collections": [
+			"7NU35ACK"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Safayat Bin",
+				"lastName": "Hakim"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Muhammad",
+				"lastName": "Adil"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Alvaro",
+				"lastName": "Velasquez"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Shouhuai",
+				"lastName": "Xu"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Houbing Herbert",
+				"lastName": "Song"
+			}
+		],
+		"date": "2025-09-08",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:2509.06921 [cs]",
+		"itemType": "preprint",
+		"key": "UKJBGVCN",
+		"language": "en",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "Neuro-Symbolic AI for Cybersecurity",
+		"tags": [
+			{
+				"tag": "Computer Science - Artificial Intelligence",
+				"type": 1
+			},
+			{
+				"tag": "Computer Science - Cryptography and Security",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Neuro-Symbolic AI for Cybersecurity: State of the Art, Challenges, and Opportunities",
+		"url": "http://arxiv.org/abs/2509.06921"
+	}
+}

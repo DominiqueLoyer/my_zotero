@@ -1,0 +1,69 @@
+{
+	"children": [],
+	"meta": {
+		"attachments": [],
+		"collections": [
+			"_ALL_CIT_140326/4questions_dic9401_040326/PDFs"
+		],
+		"creators": [
+			"Doran, Derek",
+			"Schulz, Sarah",
+			"Besold, Tarek R."
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "What Does Explainable AI Really Mean? A New Conceptualization of Perspectives",
+		"year": "2017",
+		"zoteroURI": "zotero://select/groups/6376680/items/S4TTYTY2"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.1710.00794",
+		"abstractNote": "We characterize three notions of explainable AI that cut across research fields: opaque systems that offer no insight into its algo- rithmic mechanisms; interpretable systems where users can mathemat- ically analyze its algorithmic mechanisms; and comprehensible systems that emit symbols enabling user-driven explanations of how a conclusion is reached. The paper is motivated by a corpus analysis of NIPS, ACL, COGSCI, and ICCV/ECCV paper titles showing differences in how work on explainable AI is positioned in various fields. We close by introducing a fourth notion: truly explainable systems, where automated reasoning is central to output crafted explanations without requiring human post processing as final step of the generative process.",
+		"accessDate": "2026-03-14T17:35:50Z",
+		"archiveID": "arXiv:1710.00794",
+		"citationKey": "doranWhatDoesExplainable2017n",
+		"collections": [
+			"LPKD8QIU"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Derek",
+				"lastName": "Doran"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Sarah",
+				"lastName": "Schulz"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Tarek R.",
+				"lastName": "Besold"
+			}
+		],
+		"date": "2017-10-02",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:1710.00794 [cs]",
+		"itemType": "preprint",
+		"key": "S4TTYTY2",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "What Does Explainable AI Really Mean?",
+		"tags": [
+			{
+				"tag": "Computer Science - Artificial Intelligence",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "What Does Explainable AI Really Mean? A New Conceptualization of Perspectives",
+		"url": "http://arxiv.org/abs/1710.00794"
+	}
+}

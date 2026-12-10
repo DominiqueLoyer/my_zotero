@@ -1,0 +1,25 @@
+---
+title: "Modélisation d'un Système d'Évaluation de la Crédibilité de l'Information - Projet 1 de modélisation, DIC-9251"
+item-type: "journalArticle"
+authors:
+  - "Loyer, Dominique S"
+language: "fr"
+tags:
+  - "notion"
+  - "⛔ No DOI found"
+collections:
+  - "mes papiers et beamers"
+zotero-key: "53V5P3ZT"
+zotero-library: 2
+zotero-uri: "zotero://select/groups/6376680/items/53V5P3ZT"
+date-added: "2026-04-17 21:21:17"
+date-modified: "2026-12-10 21:58:06"
+---
+
+# Modélisation d'un Système d'Évaluation de la Crédibilité de l'Information - Projet 1 de modélisation, DIC-9251
+
+**Loyer, Dominique S**
+
+---
+
+[Open in Zotero](zotero://select/groups/6376680/items/53V5P3ZT)

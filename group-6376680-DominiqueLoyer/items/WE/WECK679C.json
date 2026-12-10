@@ -1,0 +1,62 @@
+{
+	"children": [],
+	"meta": {
+		"attachments": [],
+		"collections": [
+			"_ALL_CIT_140326/ontoCRED_030326/PDFs"
+		],
+		"creators": [
+			"Hagag, Ben",
+			"Tsarfaty, Reut"
+		],
+		"itemType": "conferencePaper",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "The Truth, The Whole Truth, and Nothing but the Truth: A New Benchmark Dataset for Hebrew Text Credibility Assessment",
+		"year": "2023",
+		"zoteroURI": "zotero://select/groups/6376680/items/WECK679C"
+	},
+	"zotero": {
+		"DOI": "10.18653/v1/2023.findings-emnlp.251",
+		"abstractNote": "In the age of information overload, it is more important than ever to discern fact from fiction. From the internet to traditional media, we are constantly confronted with a deluge of information, much of which comes from politicians and other public figures who wield significant influence. In this paper, we introduce HeTrue: a new, publicly available dataset for evaluating the credibility of statements made by Israeli public figures and politicians. This dataset consists of 1021 statements, manually annotated by Israeli professional journalists, for their credibility status. Using this corpus, we set out to assess whether the credibility of statements can be predicted based on the text alone. To establish a baseline, we compare text-only methods with others using additional data like metadata, context, and evidence. Furthermore, we develop several credibility assessment models, including a feature-based model that utilizes linguistic features, and state-of-theart transformer-based models with contextualized embeddings from a pre-trained encoder. Empirical results demonstrate improved performance when models integrate statement and context, outperforming those relying on the statement text alone. Our best model, which also integrates evidence, achieves a 48.3 F1 Score, suggesting that HeTrue is a challenging benchmark, calling for further work on this task.",
+		"accessDate": "2026-03-14T17:38:35Z",
+		"citationKey": "hagagTruthWholeTruth2023e",
+		"collections": [
+			"XF9R8VJ6"
+		],
+		"conferenceName": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Ben",
+				"lastName": "Hagag"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Reut",
+				"lastName": "Tsarfaty"
+			}
+		],
+		"date": "2023",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"itemType": "conferencePaper",
+		"key": "WECK679C",
+		"language": "en",
+		"libraryCatalog": "DOI.org (Crossref)",
+		"pages": "3850-3865",
+		"place": "Singapore",
+		"proceedingsTitle": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+		"publisher": "Association for Computational Linguistics",
+		"relations": {},
+		"shortTitle": "The Truth, The Whole Truth, and Nothing but the Truth",
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "The Truth, The Whole Truth, and Nothing but the Truth: A New Benchmark Dataset for Hebrew Text Credibility Assessment",
+		"url": "https://aclanthology.org/2023.findings-emnlp.251"
+	}
+}

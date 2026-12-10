@@ -1,0 +1,92 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-03-14T18:19:29Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:22:52Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "ZJ73WWTK",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:27:24 p.m.</p>\n<pre id=\"notero-synced-notes\">{\"containerBlockID\":\"3239fa24-8c57-8177-beba-f63a29054d32\",\"notes\":{\"SG6ESXV8\":{\"blockID\":\"3239fa24-8c57-810f-b89b-d75de824835b\",\"syncedAt\":\"2026-03-14T18:27:24.297Z\"}}}</pre>",
+			"parentItem": "2CV7YFDW",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/chenCombatingMisinformationAge2023a-3239fa248c5781c5afcac3a8a8bdcd0e"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "ZJ73WWTK",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/chenCombatingMisinformationAge2023a-3239fa248c5781c5afcac3a8a8bdcd0e"
+			}
+		],
+		"collections": [
+			"_ALL_CIT_140326/ontoCRED_250226/PDFs"
+		],
+		"creators": [
+			"Chen, Canyu",
+			"Shu, Kai"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Combating Misinformation in the Age of LLMs: Opportunities and Challenges",
+		"year": "2023",
+		"zoteroURI": "zotero://select/groups/6376680/items/2CV7YFDW"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.2311.05656",
+		"abstractNote": "Misinformation such as fake news and rumors is a serious threat on information ecosystems and public trust. The emergence of Large Language Models (LLMs) has great potential to reshape the landscape of combating misinformation. Generally, LLMs can be a double-edged sword in the fight. On the one hand, LLMs bring promising opportunities for combating misinformation due to their profound world knowledge and strong reasoning abilities. Thus, one emergent question is: how to utilize LLMs to combat misinformation? On the other hand, the critical challenge is that LLMs can be easily leveraged to generate deceptive misinformation at scale. Then, another important question is: how to combat LLM-generated misinformation? In this paper, we first systematically review the history of combating misinformation before the advent of LLMs. Then we illustrate the current efforts and present an outlook for these two fundamental questions respectively. The goal of this survey paper is to facilitate the progress of utilizing LLMs for fighting misinformation and call for interdisciplinary efforts from different stakeholders for combating LLM-generated misinformation.",
+		"accessDate": "2026-03-14T17:36:45Z",
+		"archiveID": "arXiv:2311.05656",
+		"citationKey": "chenCombatingMisinformationAge2023a",
+		"collections": [
+			"Q9WGFC6X"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Canyu",
+				"lastName": "Chen"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Kai",
+				"lastName": "Shu"
+			}
+		],
+		"date": "2023-11-09",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:2311.05656 [cs]",
+		"itemType": "preprint",
+		"key": "2CV7YFDW",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "Combating Misinformation in the Age of LLMs",
+		"tags": [
+			{
+				"tag": "Computer Science - Computers and Society",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Combating Misinformation in the Age of LLMs: Opportunities and Challenges",
+		"url": "http://arxiv.org/abs/2311.05656"
+	}
+}

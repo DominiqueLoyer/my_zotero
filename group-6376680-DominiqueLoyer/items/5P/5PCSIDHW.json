@@ -1,0 +1,91 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-03-14T18:17:48Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:22:52Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "5JYFF2LG",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:17:48 p.m.</p>",
+			"parentItem": "5PCSIDHW",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/gozalo-brizuelaSurveyGenerativeAI2024-3239fa248c5781f5a01ff1cee35a1948"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "5JYFF2LG",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/gozalo-brizuelaSurveyGenerativeAI2024-3239fa248c5781f5a01ff1cee35a1948"
+			}
+		],
+		"collections": [
+			"_ALL_CIT_140326/9401_ic_/PDFs"
+		],
+		"creators": [
+			"Gozalo-Brizuela, Roberto",
+			"Merchan, Eduardo Eduardo Garrido"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "A Survey of Generative AI Applications",
+		"year": "2024",
+		"zoteroURI": "zotero://select/groups/6376680/items/5PCSIDHW"
+	},
+	"zotero": {
+		"DOI": "10.3844/jcssp.2024.801.818",
+		"ISSN": "1549-3636",
+		"abstractNote": "Generative AI has experienced remarkable growth in recent years, leading to a wide array of applications across diverse domains. In this study, we present a comprehensive survey of more than 350 generative AI applications, providing a structured taxonomy and concise descriptions of various unimodal and even multimodal generative AIs. The survey is organized into sections, covering a wide range of unimodal generative AI applications such as text (ChatGPT or Bard), images (DALL-E 3 or Midjourney), video (Colossyan AI and Synthesia AI), gaming (CSM and ConvAI) and brain (Meta’s speech from brain) information. Our survey provides an updated outlook of the generative AGI landscape, giving several examples of each technology, something not achieved in a paper before to our knowledge. Other surveys have focused on reviewing the impact of generative on different industries while not diving deep into which technologies or models to use. A thorough web and industry analysis was conducted to get examples for each of the sections. Ethical considerations were followed for the composition of this study.",
+		"accessDate": "2026-03-14T17:39:31Z",
+		"citationKey": "gozalo-brizuelaSurveyGenerativeAI2024",
+		"collections": [
+			"HXLA8A4T"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Roberto",
+				"lastName": "Gozalo-Brizuela"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Eduardo Eduardo Garrido",
+				"lastName": "Merchan"
+			}
+		],
+		"date": "2024-08-01",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"issue": "8",
+		"itemType": "journalArticle",
+		"journalAbbreviation": "Journal of Computer Science",
+		"key": "5PCSIDHW",
+		"language": "en",
+		"libraryCatalog": "DOI.org (Crossref)",
+		"pages": "801-818",
+		"publicationTitle": "Journal of Computer Science",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "A Survey of Generative AI Applications",
+		"url": "https://thescipub.com/abstract/10.3844/jcssp.2024.801.818",
+		"volume": "20"
+	}
+}

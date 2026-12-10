@@ -1,0 +1,75 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-02-25T22:15:20Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-02-26T21:03:22Z",
+			"itemType": "attachment",
+			"key": "SXXV8EH3",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:15:20 p.m.</p>",
+			"parentItem": "BQTACQHJ",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Zhang2024A-3129fa248c5781f8b060c3d022a03f4b"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "SXXV8EH3",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Zhang2024A-3129fa248c5781f8b060c3d022a03f4b"
+			}
+		],
+		"collections": [
+			"9401_bibtex_all_250226"
+		],
+		"creators": [
+			"Zhang, Zhaocheng and Liu, Jiongnan and Wu, Likang and Wang, Zhaopeng and Geng, Xingcan and Yuan, Fajie and Ren, Zhaochun"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "A Survey on Large Language Models for Recommendation",
+		"year": "2024",
+		"zoteroURI": "zotero://select/groups/6376680/items/BQTACQHJ"
+	},
+	"zotero": {
+		"DOI": "10.1007/s11280-024-01291-2",
+		"citationKey": "zhangzhaochengandliujiongnanandwulikangandwangzhaopengandgengxingcanandyuanfajieandrenzhaochunSurveyLargeLanguage2024a",
+		"collections": [
+			"KRMD3KDT"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"name": "Zhang, Zhaocheng and Liu, Jiongnan and Wu, Likang and Wang, Zhaopeng and Geng, Xingcan and Yuan, Fajie and Ren, Zhaochun"
+			}
+		],
+		"date": "2024",
+		"dateAdded": "2026-02-26T21:03:22Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "Importé via SysCRED.",
+		"itemType": "journalArticle",
+		"key": "BQTACQHJ",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "A Survey on Large Language Models for Recommendation",
+		"url": "https://arxiv.org/abs/2305.19860"
+	}
+}

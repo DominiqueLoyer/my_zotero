@@ -15,7 +15,7 @@ zotero-key: "TQDZYSRB"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/TQDZYSRB"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-12-10 21:45:16"
+date-modified: "2026-12-10 21:54:05"
 ---
 
 # The black box society: The secret algorithms that control money and information

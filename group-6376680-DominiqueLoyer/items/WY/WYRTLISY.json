@@ -1,0 +1,104 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-03-14T18:19:32Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:22:52Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "CBWLIA9H",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:27:34 p.m.</p>\n<pre id=\"notero-synced-notes\">{\"containerBlockID\":\"3239fa24-8c57-81e3-8d43-ca077806e969\",\"notes\":{\"6RAGRMRN\":{\"blockID\":\"3239fa24-8c57-8172-adb7-c24d770dcf88\",\"syncedAt\":\"2026-03-14T18:27:34.675Z\"}}}</pre>",
+			"parentItem": "WYRTLISY",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/balyWeCanDetect2020b-3239fa248c5781e8bb2aed3c0657f4f0"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "CBWLIA9H",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/balyWeCanDetect2020b-3239fa248c5781e8bb2aed3c0657f4f0"
+			}
+		],
+		"collections": [
+			"_ALL_CIT_140326/ontoCRED_250226/PDFs"
+		],
+		"creators": [
+			"Baly, Ramy",
+			"Martino, Giovanni Da San",
+			"Glass, James",
+			"Nakov, Preslav"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "We Can Detect Your Bias: Predicting the Political Ideology of News Articles",
+		"year": "2020",
+		"zoteroURI": "zotero://select/groups/6376680/items/WYRTLISY"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.2010.05338",
+		"abstractNote": "We explore the task of predicting the leading political ideology or bias of news articles. First, we collect and release a large dataset of 34,737 articles that were manually annotated for political ideology -left, center, or right-, which is well-balanced across both topics and media. We further use a challenging experimental setup where the test examples come from media that were not seen during training, which prevents the model from learning to detect the source of the target news article instead of predicting its political ideology. From a modeling perspective, we propose an adversarial media adaptation, as well as a specially adapted triplet loss. We further add background information about the source, and we show that it is quite helpful for improving article-level prediction. Our experimental results show very sizable improvements over using state-of-the-art pre-trained Transformers in this challenging setup.",
+		"accessDate": "2026-03-14T17:36:37Z",
+		"archiveID": "arXiv:2010.05338",
+		"citationKey": "balyWeCanDetect2020c",
+		"collections": [
+			"Q9WGFC6X"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Ramy",
+				"lastName": "Baly"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Giovanni Da San",
+				"lastName": "Martino"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "James",
+				"lastName": "Glass"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Preslav",
+				"lastName": "Nakov"
+			}
+		],
+		"date": "2020-10-11",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:2010.05338 [cs]",
+		"itemType": "preprint",
+		"key": "WYRTLISY",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "We Can Detect Your Bias",
+		"tags": [
+			{
+				"tag": "Computer Science - Computation and Language",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "We Can Detect Your Bias: Predicting the Political Ideology of News Articles",
+		"url": "http://arxiv.org/abs/2010.05338"
+	}
+}

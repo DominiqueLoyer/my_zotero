@@ -1,0 +1,97 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-03-14T18:19:24Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:22:52Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "Y66FB3ZU",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:27:09 p.m.</p>\n<pre id=\"notero-synced-notes\">{\"containerBlockID\":\"3239fa24-8c57-8100-ac88-e6659056c977\",\"notes\":{\"4LDDX3D5\":{\"blockID\":\"3239fa24-8c57-8175-a129-fbde1806cc99\",\"syncedAt\":\"2026-03-14T18:27:09.981Z\"}}}</pre>",
+			"parentItem": "754JYCVV",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/prabhakaranPerturbationSensitivityAnalysis2019b-3239fa248c5781ffb274de1cfb832444"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "Y66FB3ZU",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/prabhakaranPerturbationSensitivityAnalysis2019b-3239fa248c5781ffb274de1cfb832444"
+			}
+		],
+		"collections": [
+			"_ALL_CIT_140326/ontoCRED_250226/PDFs"
+		],
+		"creators": [
+			"Prabhakaran, Vinodkumar",
+			"Hutchinson, Ben",
+			"Mitchell, Margaret"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Perturbation Sensitivity Analysis to Detect Unintended Model Biases",
+		"year": "2019",
+		"zoteroURI": "zotero://select/groups/6376680/items/754JYCVV"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.1910.04210",
+		"abstractNote": "Data-driven statistical Natural Language Processing (NLP) techniques leverage large amounts of language data to build models that can understand language. However, most language data reflect the public discourse at the time the data was produced, and hence NLP models are susceptible to learning incidental associations around named referents at a particular point in time, in addition to general linguistic meaning. An NLP system designed to model notions such as sentiment and toxicity should ideally produce scores that are independent of the identity of such entities mentioned in text and their social associations. For example, in a general purpose sentiment analysis system, a phrase such as I hate Katy Perry should be interpreted as having the same sentiment as I hate Taylor Swift. Based on this idea, we propose a generic evaluation framework, Perturbation Sensitivity Analysis, which detects unintended model biases related to named entities, and requires no new annotations or corpora. We demonstrate the utility of this analysis by employing it on two different NLP models --- a sentiment model and a toxicity model --- applied on online comments in English language from four different genres.",
+		"accessDate": "2026-03-14T17:37:05Z",
+		"archiveID": "arXiv:1910.04210",
+		"citationKey": "prabhakaranPerturbationSensitivityAnalysis2019c",
+		"collections": [
+			"Q9WGFC6X"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Vinodkumar",
+				"lastName": "Prabhakaran"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Ben",
+				"lastName": "Hutchinson"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Margaret",
+				"lastName": "Mitchell"
+			}
+		],
+		"date": "2019-10-09",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:1910.04210 [cs]",
+		"itemType": "preprint",
+		"key": "754JYCVV",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"tags": [
+			{
+				"tag": "Computer Science - Computation and Language",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Perturbation Sensitivity Analysis to Detect Unintended Model Biases",
+		"url": "http://arxiv.org/abs/1910.04210"
+	}
+}

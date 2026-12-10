@@ -1,0 +1,82 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-02-25T22:15:59Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T21:58:16Z",
+			"itemType": "attachment",
+			"key": "C6F2S5JR",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:15:59 p.m.</p>",
+			"parentItem": "39D9D8DK",
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/XTNHNMYA"
+				]
+			},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Sunstein2018republic-3129fa248c5781c4b37de3e7e7e20baf"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "C6F2S5JR",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Sunstein2018republic-3129fa248c5781c4b37de3e7e7e20baf"
+			}
+		],
+		"collections": [
+			"9401_bibtex_all_250226"
+		],
+		"creators": [
+			"Sunstein, Cass R."
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "\\#Republic: Divided democracy in the age of social media",
+		"year": "2018",
+		"zoteroURI": "zotero://select/groups/6376680/items/39D9D8DK"
+	},
+	"zotero": {
+		"DOI": "10.1080/10848770.2018.1449394",
+		"citationKey": "sunsteincassr.RepublicDividedDemocracy2018a",
+		"collections": [
+			"KRMD3KDT"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"name": "Sunstein, Cass R."
+			}
+		],
+		"date": "2018",
+		"dateAdded": "2026-02-26T21:03:22Z",
+		"dateModified": "2026-12-10T21:58:16Z",
+		"extra": "Importé via SysCRED.",
+		"itemType": "journalArticle",
+		"key": "39D9D8DK",
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/63ILJG6S"
+			]
+		},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "\\#Republic: Divided democracy in the age of social media"
+	}
+}

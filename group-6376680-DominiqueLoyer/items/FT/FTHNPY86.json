@@ -1,0 +1,98 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-03-14T18:20:20Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:22:52Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "KRGDDMAA",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:20:20 p.m.</p>",
+			"parentItem": "FTHNPY86",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/doranWhatDoesExplainable2017a-3239fa248c5781a89c6dec73d6b715d6"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "KRGDDMAA",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/doranWhatDoesExplainable2017a-3239fa248c5781a89c6dec73d6b715d6"
+			}
+		],
+		"collections": [
+			"_ALL_CIT_140326/dic9401/PDFs"
+		],
+		"creators": [
+			"Doran, Derek",
+			"Schulz, Sarah",
+			"Besold, Tarek R."
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "What Does Explainable AI Really Mean? A New Conceptualization of Perspectives",
+		"year": "2017",
+		"zoteroURI": "zotero://select/groups/6376680/items/FTHNPY86"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.1710.00794",
+		"abstractNote": "We characterize three notions of explainable AI that cut across research fields: opaque systems that offer no insight into its algo- rithmic mechanisms; interpretable systems where users can mathemat- ically analyze its algorithmic mechanisms; and comprehensible systems that emit symbols enabling user-driven explanations of how a conclusion is reached. The paper is motivated by a corpus analysis of NIPS, ACL, COGSCI, and ICCV/ECCV paper titles showing differences in how work on explainable AI is positioned in various fields. We close by introducing a fourth notion: truly explainable systems, where automated reasoning is central to output crafted explanations without requiring human post processing as final step of the generative process.",
+		"accessDate": "2026-03-14T17:35:18Z",
+		"archiveID": "arXiv:1710.00794",
+		"citationKey": "doranWhatDoesExplainable2017i",
+		"collections": [
+			"NY3HGKS9"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Derek",
+				"lastName": "Doran"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Sarah",
+				"lastName": "Schulz"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Tarek R.",
+				"lastName": "Besold"
+			}
+		],
+		"date": "2017-10-02",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:1710.00794 [cs]",
+		"itemType": "preprint",
+		"key": "FTHNPY86",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "What Does Explainable AI Really Mean?",
+		"tags": [
+			{
+				"tag": "Computer Science - Artificial Intelligence",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "What Does Explainable AI Really Mean? A New Conceptualization of Perspectives",
+		"url": "http://arxiv.org/abs/1710.00794"
+	}
+}

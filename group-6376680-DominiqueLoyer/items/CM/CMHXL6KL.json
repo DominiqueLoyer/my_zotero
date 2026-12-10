@@ -1,0 +1,63 @@
+{
+	"children": [],
+	"meta": {
+		"attachments": [],
+		"collections": [
+			"_ALL_CIT_140326/240226_v2130/PDFs"
+		],
+		"creators": [
+			"Colelough, Brandon C.",
+			"Regli, William"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Neuro-Symbolic AI in 2024: A Systematic Review",
+		"year": "2025",
+		"zoteroURI": "zotero://select/groups/6376680/items/CMHXL6KL"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.2501.05435",
+		"abstractNote": "Background: The field of Artificial Intelligence has undergone cyclical periods of growth and decline, known as AI summers and winters. Currently, we are in the third AI summer, characterized by significant advancements and commercialization, particularly in the integration of Symbolic AI and Sub-Symbolic AI, leading to the emergence of Neuro-Symbolic AI. Methods: The review followed the PRISMA methodology, utilizing databases such as IEEE Explore, Google Scholar, arXiv, ACM, and SpringerLink. The inclusion criteria targeted peer-reviewed papers published between 2020 and 2024. Papers were screened for relevance to Neuro-Symbolic AI, with further inclusion based on the availability of associated codebases to ensure reproducibility. Results: From an initial pool of 1,428 papers, 167 met the inclusion criteria and were analyzed in detail. The majority of research efforts are concentrated in the areas of learning and inference (63%), logic and reasoning (35%), and knowledge representation (44%). Explainability and trustworthiness are less represented (28%), with Meta-Cognition being the least explored area (5%). The review identifies significant interdisciplinary opportunities, particularly in integrating explainability and trustworthiness with other research areas. Conclusion: Neuro-Symbolic AI research has seen rapid growth since 2020, with concentrated efforts in learning and inference. Significant gaps remain in explainability, trustworthiness, and Meta-Cognition. Addressing these gaps through interdisciplinary research will be crucial for advancing the field towards more intelligent, reliable, and context-aware AI systems.",
+		"accessDate": "2026-03-14T17:37:55Z",
+		"archiveID": "arXiv:2501.05435",
+		"citationKey": "coleloughNeuroSymbolicAI20242025l",
+		"collections": [
+			"9IXQQWAM"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Brandon C.",
+				"lastName": "Colelough"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "William",
+				"lastName": "Regli"
+			}
+		],
+		"date": "2025-04-05",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:2501.05435 [cs]",
+		"itemType": "preprint",
+		"key": "CMHXL6KL",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "Neuro-Symbolic AI in 2024",
+		"tags": [
+			{
+				"tag": "Computer Science - Artificial Intelligence",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Neuro-Symbolic AI in 2024: A Systematic Review",
+		"url": "http://arxiv.org/abs/2501.05435"
+	}
+}

@@ -1,0 +1,56 @@
+{
+	"children": [],
+	"meta": {
+		"attachments": [],
+		"collections": [
+			"_ALL_CIT_140326/Revue_de_litterature"
+		],
+		"creators": [
+			"Michel, Cyprien",
+			"Sarker, Kamruzzaman"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Neuro-Symbolic methods for Trustworthy AI: a systematic review",
+		"year": "",
+		"zoteroURI": "zotero://select/groups/6376680/items/FEMVEE5E"
+	},
+	"zotero": {
+		"abstractNote": "Recent advances in Artificial Intelligence (AI) especially in deep learning have manifested an increasing concern in trustworthiness, and its subparts such as interpretability, safety, fairness, and privacy. Neuro-symbolic methods, which mix some elements of neural networks with some elements of symbolic reasoning, have shown great potential for some aspects of trustworthiness. In this paper, we provide an overview of the various ways Neuro-Symbolic methods have been used to increase the trustworthiness, in the latest literature of the leading conferences. In particular, we focus on the contributions and limitations of the recent articles that discuss the interpretability, safety, fairness, and privacy of using the NeSy systems. We also did a categorization of the existing contributions along several key dimensions.",
+		"citationKey": "michelNeuroSymbolicMethodsTrustworthyc",
+		"collections": [
+			"7NU35ACK"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Cyprien",
+				"lastName": "Michel"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Kamruzzaman",
+				"lastName": "Sarker"
+			}
+		],
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"itemType": "journalArticle",
+		"key": "FEMVEE5E",
+		"language": "en",
+		"libraryCatalog": "Zotero",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			},
+			{
+				"tag": "⛔ No DOI found",
+				"type": 1
+			}
+		],
+		"title": "Neuro-Symbolic methods for Trustworthy AI: a systematic review"
+	}
+}

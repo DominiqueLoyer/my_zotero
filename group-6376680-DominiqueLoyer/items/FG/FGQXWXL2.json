@@ -1,0 +1,94 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-01-08T20:35:55Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:19:41Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "F7T6ZSUY",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-09, 4:51:41 p.m.</p>",
+			"parentItem": "FGQXWXL2",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Wachter2017-2e29fa248c578196af6bed372d144d04"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "F7T6ZSUY",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Wachter2017-2e29fa248c578196af6bed372d144d04"
+			}
+		],
+		"collections": [
+			"references_dic9401"
+		],
+		"creators": [
+			"Wachter, Sandra",
+			"Mittelstadt, Brent",
+			"Russell, Chris"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Counterfactual explanations without opening the black box: Automated decisions and the GDPR",
+		"year": "2017",
+		"zoteroURI": "zotero://select/groups/6376680/items/FGQXWXL2"
+	},
+	"zotero": {
+		"citationKey": "wachterCounterfactualExplanationsOpening2017a",
+		"collections": [
+			"QWNSFW73"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Sandra",
+				"lastName": "Wachter"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Brent",
+				"lastName": "Mittelstadt"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Chris",
+				"lastName": "Russell"
+			}
+		],
+		"date": "2017",
+		"dateAdded": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"issue": "2",
+		"itemType": "journalArticle",
+		"key": "FGQXWXL2",
+		"language": "fr-CA",
+		"pages": "841–887",
+		"publicationTitle": "Harvard Journal of Law & Technology",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			},
+			{
+				"tag": "⛔ No DOI found",
+				"type": 1
+			}
+		],
+		"title": "Counterfactual explanations without opening the black box: Automated decisions and the GDPR",
+		"volume": "31"
+	}
+}

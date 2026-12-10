@@ -1,0 +1,108 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-03-14T18:19:02Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:22:52Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "NTJWJHVU",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:26:55 p.m.</p>\n<pre id=\"notero-synced-notes\">{\"containerBlockID\":\"3239fa24-8c57-8156-b8e0-ebe4de48f95e\",\"notes\":{\"SKI2NSVI\":{\"blockID\":\"3239fa24-8c57-81fc-869b-d541e556ad5b\",\"syncedAt\":\"2026-03-14T18:26:55.668Z\"}}}</pre>",
+			"parentItem": "XGDN3D3A",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/sarkerNeuroSymbolicArtificialIntelligence2021a-3239fa248c5781e49ea2e846998531d9"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "NTJWJHVU",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/sarkerNeuroSymbolicArtificialIntelligence2021a-3239fa248c5781e49ea2e846998531d9"
+			}
+		],
+		"collections": [
+			"_ALL_CIT_140326/sysCRED_240226/PDFs"
+		],
+		"creators": [
+			"Sarker, Md Kamruzzaman",
+			"Zhou, Lu",
+			"Eberhart, Aaron",
+			"Hitzler, Pascal"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Neuro-Symbolic Artificial Intelligence: Current Trends",
+		"year": "2021",
+		"zoteroURI": "zotero://select/groups/6376680/items/XGDN3D3A"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.2105.05330",
+		"abstractNote": "Neuro-Symbolic Artificial Intelligence -- the combination of symbolic methods with methods that are based on artificial neural networks -- has a long-standing history. In this article, we provide a structured overview of current trends, by means of categorizing recent publications from key conferences. The article is meant to serve as a convenient starting point for research on the general topic.",
+		"accessDate": "2026-03-14T17:37:27Z",
+		"archiveID": "arXiv:2105.05330",
+		"citationKey": "sarkerNeuroSymbolicArtificialIntelligence2021a",
+		"collections": [
+			"J5JBI8ZS"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Md Kamruzzaman",
+				"lastName": "Sarker"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Lu",
+				"lastName": "Zhou"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Aaron",
+				"lastName": "Eberhart"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Pascal",
+				"lastName": "Hitzler"
+			}
+		],
+		"date": "2021-05-14",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:2105.05330 [cs]",
+		"itemType": "preprint",
+		"key": "XGDN3D3A",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "Neuro-Symbolic Artificial Intelligence",
+		"tags": [
+			{
+				"tag": "Computer Science - Artificial Intelligence",
+				"type": 1
+			},
+			{
+				"tag": "Computer Science - Machine Learning",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Neuro-Symbolic Artificial Intelligence: Current Trends",
+		"url": "http://arxiv.org/abs/2105.05330"
+	}
+}

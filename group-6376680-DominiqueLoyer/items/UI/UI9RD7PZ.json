@@ -1,0 +1,74 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-02-25T22:17:22Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-02-26T21:03:22Z",
+			"itemType": "attachment",
+			"key": "F652NHRJ",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:17:22 p.m.</p>",
+			"parentItem": "UI9RD7PZ",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Lipton2018-3129fa248c5781658585fb6e6b820666"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "F652NHRJ",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Lipton2018-3129fa248c5781658585fb6e6b820666"
+			}
+		],
+		"collections": [
+			"9401_bibtex_all_250226"
+		],
+		"creators": [
+			"Lipton, Zachary C."
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "The Mythos of Model Interpretability",
+		"year": "2018",
+		"zoteroURI": "zotero://select/groups/6376680/items/UI9RD7PZ"
+	},
+	"zotero": {
+		"DOI": "10.1145/3236386.3241340",
+		"citationKey": "liptonzacharyc.MythosModelInterpretability2018b",
+		"collections": [
+			"KRMD3KDT"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"name": "Lipton, Zachary C."
+			}
+		],
+		"date": "2018",
+		"dateAdded": "2026-02-26T21:03:22Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "Importé via SysCRED.",
+		"itemType": "journalArticle",
+		"key": "UI9RD7PZ",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "The Mythos of Model Interpretability"
+	}
+}

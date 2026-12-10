@@ -1,0 +1,74 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-02-25T22:18:28Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-02-26T21:03:22Z",
+			"itemType": "attachment",
+			"key": "U9V9N3LI",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:18:28 p.m.</p>",
+			"parentItem": "RH7NFJMD",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Chen2023Bias-3129fa248c578165a046ce73d33de1fd"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "U9V9N3LI",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Chen2023Bias-3129fa248c578165a046ce73d33de1fd"
+			}
+		],
+		"collections": [
+			"9401_bibtex_all_250226"
+		],
+		"creators": [
+			"Chen, Jiancan and Dong, Haoru and Wang, Xiang and Feng, Fuli and Wang, Meng and He, Xiangnan"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Bias and Debias in Recommender System: A Survey and Future Directions",
+		"year": "2023",
+		"zoteroURI": "zotero://select/groups/6376680/items/RH7NFJMD"
+	},
+	"zotero": {
+		"DOI": "10.1145/3564284",
+		"citationKey": "chenjiancananddonghaoruandwangxiangandfengfuliandwangmengandhexiangnanBiasDebiasRecommender2023a",
+		"collections": [
+			"KRMD3KDT"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"name": "Chen, Jiancan and Dong, Haoru and Wang, Xiang and Feng, Fuli and Wang, Meng and He, Xiangnan"
+			}
+		],
+		"date": "2023",
+		"dateAdded": "2026-02-26T21:03:22Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "Importé via SysCRED.",
+		"itemType": "journalArticle",
+		"key": "RH7NFJMD",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Bias and Debias in Recommender System: A Survey and Future Directions"
+	}
+}

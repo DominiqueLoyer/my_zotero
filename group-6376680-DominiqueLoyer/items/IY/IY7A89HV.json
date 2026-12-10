@@ -1,0 +1,93 @@
+{
+	"children": [],
+	"meta": {
+		"attachments": [],
+		"collections": [
+			"_ALL_CIT_140326/240226_v2130/PDFs"
+		],
+		"creators": [
+			"Mao, Jiayuan",
+			"Gan, Chuang",
+			"Kohli, Pushmeet",
+			"Tenenbaum, Joshua B.",
+			"Wu, Jiajun"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision",
+		"year": "2019",
+		"zoteroURI": "zotero://select/groups/6376680/items/IY7A89HV"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.1904.12584",
+		"abstractNote": "We propose the Neuro-Symbolic Concept Learner (NS-CL), a model that learns visual concepts, words, and semantic parsing of sentences without explicit supervision on any of them; instead, our model learns by simply looking at images and reading paired questions and answers. Our model builds an object-based scene representation and translates sentences into executable, symbolic programs. To bridge the learning of two modules, we use a neuro-symbolic reasoning module that executes these programs on the latent scene representation. Analogical to human concept learning, the perception module learns visual concepts based on the language description of the object being referred to. Meanwhile, the learned visual concepts facilitate learning new words and parsing new sentences. We use curriculum learning to guide the searching over the large compositional space of images and language. Extensive experiments demonstrate the accuracy and efficiency of our model on learning visual concepts, word representations, and semantic parsing of sentences. Further, our method allows easy generalization to new object attributes, compositions, language concepts, scenes and questions, and even new program domains. It also empowers applications including visual question answering and bidirectional image-text retrieval.",
+		"accessDate": "2026-03-14T17:37:56Z",
+		"archiveID": "arXiv:1904.12584",
+		"citationKey": "maoNeuroSymbolicConceptLearner2019h",
+		"collections": [
+			"9IXQQWAM"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Jiayuan",
+				"lastName": "Mao"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Chuang",
+				"lastName": "Gan"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Pushmeet",
+				"lastName": "Kohli"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Joshua B.",
+				"lastName": "Tenenbaum"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Jiajun",
+				"lastName": "Wu"
+			}
+		],
+		"date": "2019-04-26",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:1904.12584 [cs]",
+		"itemType": "preprint",
+		"key": "IY7A89HV",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "The Neuro-Symbolic Concept Learner",
+		"tags": [
+			{
+				"tag": "Computer Science - Artificial Intelligence",
+				"type": 1
+			},
+			{
+				"tag": "Computer Science - Computation and Language",
+				"type": 1
+			},
+			{
+				"tag": "Computer Science - Computer Vision and Pattern Recognition",
+				"type": 1
+			},
+			{
+				"tag": "Computer Science - Machine Learning",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision",
+		"url": "http://arxiv.org/abs/1904.12584"
+	}
+}

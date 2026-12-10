@@ -5,13 +5,17 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-04-17T21:23:32Z",
-			"dateModified": "2026-11-17T14:46:26Z",
+			"dateModified": "2026-12-10T21:58:48Z",
 			"itemType": "attachment",
 			"key": "B85KZ4ND",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-09, 4:35:56 p.m.</p>",
 			"parentItem": "QZS7JJIA",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/DCEJRHYJ"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Hitzler2021A-31e9fa248c57812ca245f3d4abddfd21"
@@ -27,11 +31,7 @@
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:18:25 p.m.</p>",
 			"parentItem": "QZS7JJIA",
-			"relations": {
-				"dc:replaces": [
-					"http://zotero.org/groups/6376680/items/DCEJRHYJ"
-				]
-			},
+			"relations": {},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/hitzlerReviewSemanticWeb2021a-3239fa248c5781809e02f46ce30f9eb8"
@@ -82,7 +82,7 @@
 		"ISSN": "0001-0782, 1557-7317",
 		"abstractNote": "Tracing the triumphs and challenges of two decades of Semantic Web research and applications.",
 		"accessDate": "2026-03-14T17:38:23Z",
-		"citationKey": "hitzlerReviewSemanticWeb2021",
+		"citationKey": "hitzlerReviewSemanticWeb2021a",
 		"collections": [
 			"JVLZZMAC",
 			"ZUF52BR8"
@@ -96,7 +96,7 @@
 		],
 		"date": "2021-01-25",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-11-17T14:46:26Z",
+		"dateModified": "2026-12-10T21:58:48Z",
 		"issue": "2",
 		"itemType": "journalArticle",
 		"journalAbbreviation": "Commun. ACM",

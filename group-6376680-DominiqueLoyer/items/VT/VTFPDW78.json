@@ -11,11 +11,7 @@
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:18:50 p.m.</p>",
 			"parentItem": "VTFPDW78",
-			"relations": {
-				"dc:replaces": [
-					"http://zotero.org/groups/6376680/items/KRGDDMAA"
-				]
-			},
+			"relations": {},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/doranWhatDoesExplainable2017d-3239fa248c5781f48c03eeeda29917c6"
@@ -169,7 +165,7 @@
 		"abstractNote": "We characterize three notions of explainable AI that cut across research fields: opaque systems that offer no insight into its algo- rithmic mechanisms; interpretable systems where users can mathemat- ically analyze its algorithmic mechanisms; and comprehensible systems that emit symbols enabling user-driven explanations of how a conclusion is reached. The paper is motivated by a corpus analysis of NIPS, ACL, COGSCI, and ICCV/ECCV paper titles showing differences in how work on explainable AI is positioned in various fields. We close by introducing a fourth notion: truly explainable systems, where automated reasoning is central to output crafted explanations without requiring human post processing as final step of the generative process.",
 		"accessDate": "2026-03-14T17:37:47Z",
 		"archiveID": "arXiv:1710.00794",
-		"citationKey": "doranWhatDoesExplainable2017b",
+		"citationKey": "doranWhatDoesExplainable2017j",
 		"collections": [
 			"7LBVYV2K",
 			"HXLA8A4T",
@@ -202,15 +198,7 @@
 		"itemType": "preprint",
 		"key": "VTFPDW78",
 		"libraryCatalog": "arXiv.org",
-		"relations": {
-			"dc:replaces": [
-				"http://zotero.org/groups/6376680/items/7AJWK4K5",
-				"http://zotero.org/groups/6376680/items/FTHNPY86",
-				"http://zotero.org/groups/6376680/items/S4TTYTY2",
-				"http://zotero.org/groups/6376680/items/TC6EC9VR",
-				"http://zotero.org/groups/6376680/items/XMH9QKFX"
-			]
-		},
+		"relations": {},
 		"repository": "arXiv",
 		"shortTitle": "What Does Explainable AI Really Mean?",
 		"tags": [

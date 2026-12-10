@@ -1,0 +1,53 @@
+---
+title: "Large Language Models and Knowledge Graphs: Opportunities and Challenges"
+item-type: "preprint"
+authors:
+  - "Pan, Jeff Z."
+  - "Razniewski, Simon"
+  - "Kalo, Jan-Christoph"
+  - "Singhania, Sneha"
+  - "Chen, Jiaoyan"
+  - "Dietze, Stefan"
+  - "Jabeen, Hajira"
+  - "Omeliyanenko, Janna"
+  - "Zhang, Wen"
+  - "Lissandrini, Matteo"
+  - "Biswas, Russa"
+  - "Melo, Gerard de"
+  - "Bonifati, Angela"
+  - "Vakaj, Edlira"
+  - "Dragoni, Mauro"
+  - "Graux, Damien"
+date: "2023-08-11"
+year: "2023"
+doi: "10.48550/arXiv.2308.06374"
+url: "http://arxiv.org/abs/2308.06374"
+language: "en"
+tags:
+  - "Computer Science - Artificial Intelligence"
+  - "Computer Science - Computation and Language"
+  - "notion"
+collections:
+  - "_ALL_CIT_140326/240226_v2130/PDFs"
+zotero-key: "GMLQKNIM"
+zotero-library: 2
+zotero-uri: "zotero://select/groups/6376680/items/GMLQKNIM"
+date-added: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 21:58:06"
+---
+
+# Large Language Models and Knowledge Graphs: Opportunities and Challenges
+
+**Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph; Singhania, Sneha; Chen, Jiaoyan; Dietze, Stefan; Jabeen, Hajira; Omeliyanenko, Janna; Zhang, Wen; Lissandrini, Matteo; Biswas, Russa; Melo, Gerard de; Bonifati, Angela; Vakaj, Edlira; Dragoni, Mauro; Graux, Damien**
+
+## Abstract
+
+Large Language Models (LLMs) have taken Knowledge Representation -- and the world -- by storm. This inflection point marks a shift from explicit knowledge representation to a renewed focus on the hybrid representation of both explicit knowledge and parametric knowledge. In this position paper, we will discuss some of the common debate points within the community on LLMs (parametric knowledge) and Knowledge Graphs (explicit knowledge) and speculate on opportunities and visions that the renewed focus brings, as well as related research topics and challenges.
+
+## Extra
+
+arXiv:2308.06374 [cs]
+
+---
+
+[Open in Zotero](zotero://select/groups/6376680/items/GMLQKNIM)

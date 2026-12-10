@@ -19,7 +19,7 @@ zotero-key: "X57IZUL5"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/X57IZUL5"
 date-added: "2026-02-26 21:04:13"
-date-modified: "2026-11-17 14:47:01"
+date-modified: "2026-12-10 21:59:14"
 ---
 
 # Active Annotation in Evaluating the Credibility of Web-Based Medical Information: Guidelines for Creating Training Data Sets for Machine Learning

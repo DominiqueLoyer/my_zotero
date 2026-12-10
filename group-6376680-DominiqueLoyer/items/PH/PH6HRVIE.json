@@ -1,0 +1,74 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-02-25T22:19:04Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-02-26T21:03:22Z",
+			"itemType": "attachment",
+			"key": "3XKDN3VZ",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:19:05 p.m.</p>",
+			"parentItem": "PH6HRVIE",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Adomavicius2005Toward-3129fa248c5781b18d0bc1e5705c31d0"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "3XKDN3VZ",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Adomavicius2005Toward-3129fa248c5781b18d0bc1e5705c31d0"
+			}
+		],
+		"collections": [
+			"9401_bibtex_all_250226"
+		],
+		"creators": [
+			"Adomavicius, Gediminas and Tuzhilin, Alexander"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions",
+		"year": "2005",
+		"zoteroURI": "zotero://select/groups/6376680/items/PH6HRVIE"
+	},
+	"zotero": {
+		"DOI": "10.1109/tkde.2005.99",
+		"citationKey": "adomaviciusgediminasandtuzhilinalexanderNextGenerationRecommender2005a",
+		"collections": [
+			"KRMD3KDT"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"name": "Adomavicius, Gediminas and Tuzhilin, Alexander"
+			}
+		],
+		"date": "2005",
+		"dateAdded": "2026-02-26T21:03:22Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "Importé via SysCRED.",
+		"itemType": "journalArticle",
+		"key": "PH6HRVIE",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions"
+	}
+}

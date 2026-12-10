@@ -1,0 +1,34 @@
+---
+title: "The Algorithmic Bureaucracy: The new material basis of the state"
+item-type: "journalArticle"
+authors:
+  - "Vogl, T. M. and Rieder, G. and Schendl, T."
+date: "2020"
+year: "2020"
+doi: "10.1080/1369118X.2020.1726493"
+tags:
+  - "notion"
+collections:
+  - "9401_bibtex_all_250226"
+zotero-key: "TF3HPT7M"
+zotero-library: 2
+zotero-uri: "zotero://select/groups/6376680/items/TF3HPT7M"
+date-added: "2026-02-26 21:03:22"
+date-modified: "2026-12-10 21:58:06"
+---
+
+# The Algorithmic Bureaucracy: The new material basis of the state
+
+**Vogl, T. M. and Rieder, G. and Schendl, T.**
+
+## Extra
+
+Importé via SysCRED.
+
+## Attachments
+
+- [Notion](notion://www.notion.so/Vogl2020-3129fa248c5781b2b6aed34f98b44c78)
+
+---
+
+[Open in Zotero](zotero://select/groups/6376680/items/TF3HPT7M)

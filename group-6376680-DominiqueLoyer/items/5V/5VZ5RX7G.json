@@ -1,0 +1,63 @@
+{
+	"children": [],
+	"meta": {
+		"attachments": [],
+		"collections": [
+			"_ALL_CIT_140326/beamer_modelisation_030326/PDFs"
+		],
+		"creators": [
+			"Chen, Canyu",
+			"Shu, Kai"
+		],
+		"itemType": "preprint",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Combating Misinformation in the Age of LLMs: Opportunities and Challenges",
+		"year": "2023",
+		"zoteroURI": "zotero://select/groups/6376680/items/5VZ5RX7G"
+	},
+	"zotero": {
+		"DOI": "10.48550/arXiv.2311.05656",
+		"abstractNote": "Misinformation such as fake news and rumors is a serious threat on information ecosystems and public trust. The emergence of Large Language Models (LLMs) has great potential to reshape the landscape of combating misinformation. Generally, LLMs can be a double-edged sword in the fight. On the one hand, LLMs bring promising opportunities for combating misinformation due to their profound world knowledge and strong reasoning abilities. Thus, one emergent question is: how to utilize LLMs to combat misinformation? On the other hand, the critical challenge is that LLMs can be easily leveraged to generate deceptive misinformation at scale. Then, another important question is: how to combat LLM-generated misinformation? In this paper, we first systematically review the history of combating misinformation before the advent of LLMs. Then we illustrate the current efforts and present an outlook for these two fundamental questions respectively. The goal of this survey paper is to facilitate the progress of utilizing LLMs for fighting misinformation and call for interdisciplinary efforts from different stakeholders for combating LLM-generated misinformation.",
+		"accessDate": "2026-03-14T17:34:46Z",
+		"archiveID": "arXiv:2311.05656",
+		"citationKey": "chenCombatingMisinformationAge2023e",
+		"collections": [
+			"4RRISJKY"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Canyu",
+				"lastName": "Chen"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Kai",
+				"lastName": "Shu"
+			}
+		],
+		"date": "2023-11-09",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:2311.05656 [cs]",
+		"itemType": "preprint",
+		"key": "5VZ5RX7G",
+		"libraryCatalog": "arXiv.org",
+		"relations": {},
+		"repository": "arXiv",
+		"shortTitle": "Combating Misinformation in the Age of LLMs",
+		"tags": [
+			{
+				"tag": "Computer Science - Computers and Society",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Combating Misinformation in the Age of LLMs: Opportunities and Challenges",
+		"url": "http://arxiv.org/abs/2311.05656"
+	}
+}

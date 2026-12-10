@@ -1,0 +1,75 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-02-25T22:16:14Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-02-26T21:03:22Z",
+			"itemType": "attachment",
+			"key": "W5I6AS5P",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:16:14 p.m.</p>",
+			"parentItem": "RJ6WGBJS",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Schneider2024Explainable-3129fa248c5781e89875cb0ea422bfe9"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "W5I6AS5P",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Schneider2024Explainable-3129fa248c5781e89875cb0ea422bfe9"
+			}
+		],
+		"collections": [
+			"9401_bibtex_all_250226"
+		],
+		"creators": [
+			"Schneider, Jan and Vlachos, Michalis"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Explainable Generative AI (GenXAI): A Survey, Conceptualization, and Research Agenda",
+		"year": "2024",
+		"zoteroURI": "zotero://select/groups/6376680/items/RJ6WGBJS"
+	},
+	"zotero": {
+		"DOI": "10.1007/s10462-024-10916-x",
+		"citationKey": "schneiderjanandvlachosmichalisExplainableGenerativeAI2024a",
+		"collections": [
+			"KRMD3KDT"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"name": "Schneider, Jan and Vlachos, Michalis"
+			}
+		],
+		"date": "2024",
+		"dateAdded": "2026-02-26T21:03:22Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "Importé via SysCRED.",
+		"itemType": "journalArticle",
+		"key": "RJ6WGBJS",
+		"relations": {},
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Explainable Generative AI (GenXAI): A Survey, Conceptualization, and Research Agenda",
+		"url": "https://arxiv.org/abs/2404.09554"
+	}
+}

@@ -27,11 +27,7 @@
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:19:29 p.m.</p>",
 			"parentItem": "NU2IQ432",
-			"relations": {
-				"dc:replaces": [
-					"http://zotero.org/groups/6376680/items/LCPZEYXV"
-				]
-			},
+			"relations": {},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/gargCounterfactualFairnessText2019a-3239fa248c578111bc3ced220f3ed251"
@@ -88,7 +84,7 @@
 		"abstractNote": "In this paper, we study counterfactual fairness in text classification, which asks the question: How would the prediction change if the sensitive attribute referenced in the example were different? Toxicity classifiers demonstrate a counterfactual fairness issue by predicting that \"Some people are gay\" is toxic while \"Some people are straight\" is nontoxic. We offer a metric, counterfactual token fairness (CTF), for measuring this particular form of fairness in text classifiers, and describe its relationship with group fairness. Further, we offer three approaches, blindness, counterfactual augmentation, and counterfactual logit pairing (CLP), for optimizing counterfactual token fairness during training, bridging the robustness and fairness literature. Empirically, we find that blindness and CLP address counterfactual token fairness. The methods do not harm classifier performance, and have varying tradeoffs with group fairness. These approaches, both for measurement and optimization, provide a new path forward for addressing fairness concerns in text classification.",
 		"accessDate": "2026-03-14T17:36:47Z",
 		"archiveID": "arXiv:1809.10610",
-		"citationKey": "gargCounterfactualFairnessText2019a",
+		"citationKey": "gargCounterfactualFairnessText2019c",
 		"collections": [
 			"4RRISJKY",
 			"Q9WGFC6X",
@@ -133,12 +129,7 @@
 		"itemType": "preprint",
 		"key": "NU2IQ432",
 		"libraryCatalog": "arXiv.org",
-		"relations": {
-			"dc:replaces": [
-				"http://zotero.org/groups/6376680/items/BIRYPYUT",
-				"http://zotero.org/groups/6376680/items/N2FIRT9U"
-			]
-		},
+		"relations": {},
 		"repository": "arXiv",
 		"tags": [
 			{

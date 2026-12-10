@@ -1,0 +1,109 @@
+{
+	"children": [
+		{
+			"accessDate": "2026-03-14T18:17:32Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:22:52Z",
+			"dateModified": "2026-12-10T21:58:06Z",
+			"itemType": "attachment",
+			"key": "CWFVZQN2",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-14, 2:22:22 p.m.</p>\n<pre id=\"notero-synced-notes\">{\"containerBlockID\":\"3239fa24-8c57-81fb-8769-db49cb3a3dda\",\"notes\":{\"G3XF6ZU8\":{\"blockID\":\"3239fa24-8c57-8127-af4e-ff1770a2e23b\",\"syncedAt\":\"2026-03-14T18:22:22.681Z\"}}}</pre>",
+			"parentItem": "UU22YQQ4",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/zhangDeepLearningBased2020-3239fa248c5781979749f450d252a40b"
+		}
+	],
+	"meta": {
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "CWFVZQN2",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/zhangDeepLearningBased2020-3239fa248c5781979749f450d252a40b"
+			}
+		],
+		"collections": [
+			"_ALL_CIT_140326/9401_ic_/PDFs"
+		],
+		"creators": [
+			"Zhang, Shuai",
+			"Yao, Lina",
+			"Sun, Aixin",
+			"Tay, Yi"
+		],
+		"itemType": "journalArticle",
+		"libraryID": 2,
+		"libraryName": "DominiqueLoyer",
+		"notes": [],
+		"title": "Deep Learning based Recommender System: A Survey and New Perspectives",
+		"year": "2020",
+		"zoteroURI": "zotero://select/groups/6376680/items/UU22YQQ4"
+	},
+	"zotero": {
+		"DOI": "10.1145/3285029",
+		"ISSN": "0360-0300, 1557-7341",
+		"abstractNote": "With the ever-growing volume of online information, recommender systems have been an effective strategy to overcome such information overload. The utility of recommender systems cannot be overstated, given its widespread adoption in many web applications, along with its potential impact to ameliorate many problems related to over-choice. In recent years, deep learning has garnered considerable interest in many research fields such as computer vision and natural language processing, owing not only to stellar performance but also the attractive property of learning feature representations from scratch. The influence of deep learning is also pervasive, recently demonstrating its effectiveness when applied to information retrieval and recommender systems research. Evidently, the field of deep learning in recommender system is flourishing. This article aims to provide a comprehensive review of recent research efforts on deep learning based recommender systems. More concretely, we provide and devise a taxonomy of deep learning based recommendation models, along with providing a comprehensive summary of the state-of-the-art. Finally, we expand on current trends and provide new perspectives pertaining to this new exciting development of the field.",
+		"accessDate": "2026-03-14T17:40:13Z",
+		"citationKey": "zhangDeepLearningBased2020a",
+		"collections": [
+			"HXLA8A4T"
+		],
+		"creators": [
+			{
+				"creatorType": "author",
+				"firstName": "Shuai",
+				"lastName": "Zhang"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Lina",
+				"lastName": "Yao"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Aixin",
+				"lastName": "Sun"
+			},
+			{
+				"creatorType": "author",
+				"firstName": "Yi",
+				"lastName": "Tay"
+			}
+		],
+		"date": "2020-01-31",
+		"dateAdded": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T21:58:06Z",
+		"extra": "arXiv:1707.07435 [cs]",
+		"issue": "1",
+		"itemType": "journalArticle",
+		"journalAbbreviation": "ACM Comput. Surv.",
+		"key": "UU22YQQ4",
+		"language": "en",
+		"libraryCatalog": "arXiv.org",
+		"pages": "1-38",
+		"publicationTitle": "ACM Computing Surveys",
+		"relations": {},
+		"shortTitle": "Deep Learning based Recommender System",
+		"tags": [
+			{
+				"tag": "Computer Science - Information Retrieval",
+				"type": 1
+			},
+			{
+				"tag": "notion"
+			}
+		],
+		"title": "Deep Learning based Recommender System: A Survey and New Perspectives",
+		"url": "http://arxiv.org/abs/1707.07435",
+		"volume": "52"
+	}
+}
