@@ -57,7 +57,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-01-09T20:19:09Z",
-		"dateModified": "2026-02-26T21:06:55Z",
+		"dateModified": "2026-12-10T22:11:39Z",
 		"itemType": "conferencePaper",
 		"key": "P2MJ6E73",
 		"language": "Français",
@@ -68,6 +68,10 @@
 		"tags": [
 			{
 				"tag": "Modélisation, Système hybride, Crédibilité de l'information,  intelligence artificielle explicable"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

@@ -20,6 +20,7 @@ tags:
   - "Machine Learning"
   - "Neuro-Symbolic AI"
   - "Predicate Logic"
+  - "doi-fix:low-confidence"
   - "notion"
   - "verificationSystem"
   - "xAI"
@@ -33,7 +34,7 @@ zotero-key: "2649BCN7"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/2649BCN7"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-11-17 14:50:56"
+date-modified: "2026-12-10 22:11:41"
 ---
 
 # Modeling a hybrid system (predicate-logic-based + ML/AI) for verifying the credibility of information sources

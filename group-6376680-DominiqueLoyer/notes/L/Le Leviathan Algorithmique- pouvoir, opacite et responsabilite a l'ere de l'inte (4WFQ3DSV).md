@@ -9,6 +9,7 @@ doi: "10.13140/RG.2.2.28011.20002"
 url: "https://www.researchgate.net/doi/10.13140/RG.2.2.28011.20002"
 language: "fr-CA"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "completeLoyer_100126"
@@ -16,7 +17,7 @@ zotero-key: "4WFQ3DSV"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/4WFQ3DSV"
 date-added: "2026-04-17 21:22:07"
-date-modified: "2026-04-17 21:22:07"
+date-modified: "2026-12-10 22:11:45"
 ---
 
 # Le Leviathan Algorithmique: pouvoir, opacite et responsabilite a l'ere de l'intelligence artificielle

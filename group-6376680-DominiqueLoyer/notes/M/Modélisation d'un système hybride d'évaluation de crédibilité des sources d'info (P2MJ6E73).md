@@ -12,13 +12,14 @@ url: "https://www.researchgate.net/publication/392330408_Modelisation_d%27un_sys
 language: "Français"
 tags:
   - "Modélisation, Système hybride, Crédibilité de l'information,  intelligence artificielle explicable"
+  - "doi-fix:low-confidence"
   - "notion"
   - "vérification des faits"
 zotero-key: "P2MJ6E73"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/P2MJ6E73"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:11:39"
 ---
 
 # Modélisation d'un système hybride d'évaluation de crédibilité des sources d'information (système AI/NLP et système à base de règles logiques)

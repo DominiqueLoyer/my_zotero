@@ -88,7 +88,7 @@
 	},
 	"zotero": {
 		"DOI": "10.13140/RG.2.2.28011.20002",
-		"citationKey": "loyerLeviathanAlgorithmiquePouvoir2025",
+		"citationKey": "loyerLeviathanAlgorithmiquePouvoir2025t",
 		"collections": [
 			"RJVJKNN2"
 		],
@@ -101,13 +101,17 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-04-17T21:22:07Z",
-		"dateModified": "2026-04-17T21:22:07Z",
+		"dateModified": "2026-12-10T22:11:45Z",
 		"extra": "ISBN: 978-1-0699904-0-2\nPages: 64\ntitleTranslation: The Algorithmic Leviathan: Power, Opacity, and Responsibility in the Age of Artificial Intelligence",
 		"itemType": "document",
 		"key": "4WFQ3DSV",
 		"language": "fr-CA",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
