@@ -8,6 +8,7 @@ year: "2025"
 doi: "10.13140/RG.2.2.22926.47680"
 url: "https://www.researchgate.net/doi/10.13140/RG.2.2.22926.47680"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_9335_all"
@@ -15,7 +16,7 @@ zotero-key: "KDAZBZU6"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/KDAZBZU6"
 date-added: "2026-04-17 21:23:32"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:10:58"
 ---
 
 # Hybrid System for Verifying the Credibility of Information Sources:
