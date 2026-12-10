@@ -15,12 +15,14 @@
 		"libraryID": 1,
 		"libraryName": "My Library",
 		"notes": [],
-		"title": "Logic-based technologies for intelligent systems: State of the art and perspectives",
+		"title": "Logic-Based Technologies for Intelligent Systems: State of the Art and Perspectives",
 		"year": "2020",
 		"zoteroURI": "zotero://select/library/items/UDUIH38M"
 	},
 	"zotero": {
-		"citationKey": "calegariLogicbasedTechnologiesIntelligent2020a",
+		"DOI": "10.3390/info11030167",
+		"abstractNote": "Together with the disruptive development of modern sub-symbolic approaches to artificial intelligence (AI), symbolic approaches to classical AI are re-gaining momentum, as more and more researchers exploit their potential to make AI more comprehensible, explainable, and therefore trustworthy. Since logic-based approaches lay at the core of symbolic AI, summarizing their state of the art is of paramount importance now more than ever, in order to identify trends, benefits, key features, gaps, and limitations of the techniques proposed so far, as well as to identify promising research perspectives. Along this line, this paper provides an overview of logic-based approaches and technologies by sketching their evolution and pointing out their main application areas. Future perspectives for exploitation of logic-based technologies are discussed as well, in order to identify those research fields that deserve more attention, considering the areas that already exploit logic-based approaches as well as those that are more likely to adopt logic-based approaches in the future.",
+		"citationKey": "calegariLogicBasedTechnologiesIntelligent2020",
 		"collections": [
 			"5C2D8M9X"
 		],
@@ -46,19 +48,29 @@
 				"lastName": "Omicini"
 			}
 		],
-		"date": "2020",
+		"date": "2020-03-22",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-10T21:34:22Z",
 		"issue": "3",
 		"itemType": "journalArticle",
 		"journalAbbreviation": "Information",
 		"key": "UDUIH38M",
 		"pages": "167",
-		"publicationTitle": "Information-an International Interdisciplinary Journal",
+		"publicationTitle": "Information",
 		"publisher": "MDPI",
 		"relations": {},
-		"tags": [],
-		"title": "Logic-based technologies for intelligent systems: State of the art and perspectives",
+		"tags": [
+			{
+				"tag": "Metadata Updated",
+				"type": 1
+			},
+			{
+				"tag": "Via Zotero Translator",
+				"type": 1
+			}
+		],
+		"title": "Logic-Based Technologies for Intelligent Systems: State of the Art and Perspectives",
+		"url": "https://www.mdpi.com/2078-2489/11/3/167",
 		"volume": "11"
 	}
 }
