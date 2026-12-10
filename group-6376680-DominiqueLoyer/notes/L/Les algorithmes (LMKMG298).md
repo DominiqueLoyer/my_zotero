@@ -6,6 +6,7 @@ authors:
   - "Loyer, Dominique"
 date: "2021"
 year: "2021"
+doi: "10.3917/sh.hs22.0036"
 language: "fr-CA"
 tags:
   - "AI"
@@ -22,7 +23,7 @@ zotero-key: "LMKMG298"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/LMKMG298"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:11:11"
 ---
 
 # Les algorithmes

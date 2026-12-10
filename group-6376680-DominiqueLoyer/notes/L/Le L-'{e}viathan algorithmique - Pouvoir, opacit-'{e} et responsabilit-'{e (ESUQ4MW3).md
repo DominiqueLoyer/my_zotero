@@ -8,6 +8,7 @@ year: "2025"
 doi: "10.13140/RG.2.2.19196.60806"
 url: "https://www.researchgate.net/doi/10.13140/RG.2.2.19196.60806"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_9335_all"
@@ -15,7 +16,7 @@ zotero-key: "ESUQ4MW3"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ESUQ4MW3"
 date-added: "2026-04-17 21:23:32"
-date-modified: "2026-04-17 21:23:32"
+date-modified: "2026-12-10 22:11:07"
 ---
 
 # Le L\'{e}viathan algorithmique : Pouvoir, opacit\'{e} et responsabilit\'{e

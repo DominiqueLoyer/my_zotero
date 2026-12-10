@@ -15,7 +15,7 @@ zotero-key: "6773D54J"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/6773D54J"
 date-added: "2026-04-17 21:23:32"
-date-modified: "2026-04-17 21:23:32"
+date-modified: "2026-12-10 22:11:04"
 ---
 
 # Ontologie - Sys. de V\'{e}rification de la Cr\'{e}dibilit\'{e

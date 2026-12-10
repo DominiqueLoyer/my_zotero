@@ -15,7 +15,7 @@ zotero-key: "XY87DLMQ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/XY87DLMQ"
 date-added: "2026-04-17 21:23:32"
-date-modified: "2026-04-17 21:23:32"
+date-modified: "2026-12-10 22:11:07"
 ---
 
 # \'E}valuation de Mod\`{e}les de Recherche d'Information et

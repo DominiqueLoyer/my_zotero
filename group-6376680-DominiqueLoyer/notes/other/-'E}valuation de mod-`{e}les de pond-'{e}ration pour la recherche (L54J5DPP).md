@@ -15,7 +15,7 @@ zotero-key: "L54J5DPP"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/L54J5DPP"
 date-added: "2026-04-17 21:23:32"
-date-modified: "2026-04-17 21:23:32"
+date-modified: "2026-12-10 22:11:04"
 ---
 
 # \'E}valuation de mod\`{e}les de pond\'{e}ration pour la recherche

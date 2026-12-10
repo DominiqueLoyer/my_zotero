@@ -59,12 +59,16 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-04-17T21:23:32Z",
-		"dateModified": "2026-04-17T21:23:32Z",
+		"dateModified": "2026-12-10T22:11:07Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "ESUQ4MW3",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
