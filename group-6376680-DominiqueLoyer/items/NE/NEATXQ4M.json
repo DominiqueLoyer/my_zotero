@@ -97,13 +97,17 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-02-26T21:01:07Z",
-		"dateModified": "2026-02-26T21:06:54Z",
+		"dateModified": "2026-12-10T22:11:55Z",
 		"extra": "ISBN: 978-1-0699904-0-2\nPages: 64",
 		"itemType": "document",
 		"key": "NEATXQ4M",
 		"language": "fr-CA",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

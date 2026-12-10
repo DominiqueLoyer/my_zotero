@@ -15,6 +15,7 @@ tags:
   - "Ethique IA"
   - "Intelligence Artificielle"
   - "Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "completeLoyer_100126"
@@ -22,7 +23,7 @@ zotero-key: "PCKBBJEA"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/PCKBBJEA"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:11:58"
 ---
 
 # L'intelligence artificielle. Qu'est-ce que c'est?

@@ -116,7 +116,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-02-26T21:01:07Z",
-		"dateModified": "2026-02-26T21:01:07Z",
+		"dateModified": "2026-12-10T22:11:58Z",
 		"extra": "titleTranslation: Artificial Intelligence. What is it?",
 		"itemType": "conferencePaper",
 		"key": "PCKBBJEA",
@@ -137,6 +137,10 @@
 			},
 			{
 				"tag": "Machine Learning"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"
