@@ -216,7 +216,7 @@
 		],
 		"date": "2023-10-10",
 		"dateAdded": "2026-04-17T21:21:41Z",
-		"dateModified": "2026-04-17T21:21:41Z",
+		"dateModified": "2026-12-10T22:04:23Z",
 		"extra": "arXiv:2310.01405 [cs]",
 		"itemType": "preprint",
 		"key": "Y3L6BIFQ",
@@ -268,6 +268,10 @@
 			},
 			{
 				"tag": "Machine Learning (cs.LG)",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{

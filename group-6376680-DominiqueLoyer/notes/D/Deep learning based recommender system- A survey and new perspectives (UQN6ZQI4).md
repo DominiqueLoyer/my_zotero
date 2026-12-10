@@ -5,7 +5,7 @@ authors:
   - "Zhang, Shuai and Yao, Lina and Sun, Aixin and Tay, Yi"
 date: "2020"
 year: "2020"
-doi: "10.1504/ijiids.2020.109457"
+doi: "10.1504/IJIIDS.2020.109457"
 tags:
   - "notion"
 collections:
@@ -14,7 +14,7 @@ zotero-key: "UQN6ZQI4"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/UQN6ZQI4"
 date-added: "2026-03-08 21:46:46"
-date-modified: "2026-03-08 21:46:46"
+date-modified: "2026-12-10 22:04:25"
 ---
 
 # Deep learning based recommender system: A survey and new perspectives
@@ -24,6 +24,7 @@ date-modified: "2026-03-08 21:46:46"
 ## Extra
 
 Importé via SysCRED.
+DOI Fix previous DOI: 10.1504/ijiids.2020.109457
 
 ## Attachments
 

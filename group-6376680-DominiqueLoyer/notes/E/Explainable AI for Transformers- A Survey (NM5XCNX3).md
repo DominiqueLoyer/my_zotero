@@ -5,7 +5,7 @@ authors:
   - "Zhao, Yilong and Zhang, Ziqi and Liu, Yang and Liu, Zhaoning and Zhang, Yifei and Zhang, Jian"
 date: "2024"
 year: "2024"
-doi: "10.1109/iccp63557.2024.10793046"
+doi: "10.1109/ICCP63557.2024.10793046"
 url: "https://arxiv.org/abs/2302.14543"
 tags:
   - "notion"
@@ -15,7 +15,7 @@ zotero-key: "NM5XCNX3"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/NM5XCNX3"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:04:24"
 ---
 
 # Explainable AI for Transformers: A Survey
@@ -25,6 +25,7 @@ date-modified: "2026-12-10 21:58:06"
 ## Extra
 
 Importé via SysCRED.
+DOI Fix previous DOI: 10.1109/iccp63557.2024.10793046
 
 ## Attachments
 

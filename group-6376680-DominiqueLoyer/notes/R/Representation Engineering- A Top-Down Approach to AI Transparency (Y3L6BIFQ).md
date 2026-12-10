@@ -40,6 +40,7 @@ tags:
   - "Computers and Society (cs.CY)"
   - "FOS: Computer and information sciences"
   - "Machine Learning (cs.LG)"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "Ma thèse"
@@ -49,7 +50,7 @@ zotero-key: "Y3L6BIFQ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/Y3L6BIFQ"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:04:23"
 ---
 
 # Representation Engineering: A Top-Down Approach to AI Transparency

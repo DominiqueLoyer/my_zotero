@@ -12,7 +12,7 @@ zotero-key: "T25RW7W2"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/T25RW7W2"
 date-added: "2026-02-26 21:04:13"
-date-modified: "2026-02-26 21:06:51"
+date-modified: "2026-12-10 22:04:23"
 ---
 
 # A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities

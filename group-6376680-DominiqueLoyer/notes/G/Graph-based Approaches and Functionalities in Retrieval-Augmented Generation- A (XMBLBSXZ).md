@@ -10,7 +10,7 @@ authors:
   - "Luo, Siqiang"
 date: "2026-01-21"
 year: "2026"
-doi: "10.48550/arXiv.2504.10499"
+doi: "10.1145/3795880"
 url: "http://arxiv.org/abs/2504.10499"
 language: "en"
 tags:
@@ -23,7 +23,7 @@ zotero-key: "XMBLBSXZ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/XMBLBSXZ"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:04:23"
 ---
 
 # Graph-based Approaches and Functionalities in Retrieval-Augmented Generation: A Comprehensive Survey
@@ -37,6 +37,7 @@ Large language models (LLMs) struggle with the factual error during inference du
 ## Extra
 
 arXiv:2504.10499 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2504.10499
 
 ## Attachments
 

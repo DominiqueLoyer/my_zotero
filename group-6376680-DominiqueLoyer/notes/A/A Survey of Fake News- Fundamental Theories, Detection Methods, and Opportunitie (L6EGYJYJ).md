@@ -27,7 +27,7 @@ zotero-key: "L6EGYJYJ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/L6EGYJYJ"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:59:03"
+date-modified: "2026-12-10 22:04:24"
 ---
 
 # A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities

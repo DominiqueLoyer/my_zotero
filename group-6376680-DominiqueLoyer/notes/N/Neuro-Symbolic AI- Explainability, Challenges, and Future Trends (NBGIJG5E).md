@@ -11,6 +11,7 @@ url: "http://arxiv.org/abs/2411.04383"
 tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/gs_080326/PDFs"
@@ -18,7 +19,7 @@ zotero-key: "NBGIJG5E"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/NBGIJG5E"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:04:29"
 ---
 
 # Neuro-Symbolic AI: Explainability, Challenges, and Future Trends
