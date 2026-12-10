@@ -65,7 +65,7 @@
 		],
 		"date": "2017",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:20:12Z",
+		"dateModified": "2026-12-10T22:10:51Z",
 		"itemType": "conferencePaper",
 		"key": "GW9JFKHY",
 		"language": "fr-CA",
@@ -74,6 +74,10 @@
 		"publisher": "Curran Associates, Inc.",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},
