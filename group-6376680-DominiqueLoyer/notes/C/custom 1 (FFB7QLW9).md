@@ -1,6 +1,7 @@
 ---
 title: "custom 1"
 item-type: "document"
+doi: "10.5040/9781623562953.01927"
 tags:
   - "notion"
 collections:
@@ -9,7 +10,7 @@ zotero-key: "FFB7QLW9"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/FFB7QLW9"
 date-added: "2026-04-17 21:21:00"
-date-modified: "2026-04-17 21:21:00"
+date-modified: "2026-12-10 22:04:01"
 ---
 
 # custom 1

@@ -1,6 +1,7 @@
 ---
 title: "custom"
 item-type: "document"
+doi: "10.5040/9781623562953.01927"
 tags:
   - "notion"
 collections:
@@ -9,7 +10,7 @@ zotero-key: "L6775TUU"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/L6775TUU"
 date-added: "2026-04-17 21:21:00"
-date-modified: "2026-04-17 21:21:00"
+date-modified: "2026-12-10 22:04:01"
 ---
 
 # custom
