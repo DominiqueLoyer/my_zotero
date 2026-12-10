@@ -1,6 +1,6 @@
 # DominiqueLoyer
 
-919 item(s) in 52 collection(s).
+910 item(s) in 52 collection(s).
 
 ## (No collection)
 
@@ -108,7 +108,6 @@
 - [Algorithmic Resistance](notes/A/Algorithmic%20Resistance%20(MCKSNESV).md) — HIIG, 2024
 - [Algorithmic bureaucracy and its paradoxes: A case study of the German public employment service](notes/A/Algorithmic%20bureaucracy%20and%20its%20paradoxes-%20A%20case%20study%20of%20the%20German%20public%20emp%20(FEZ5TY4J).md) — Roehl, Tobias and Conrad, Lilli, 1999
 - [Algorithmic decision-making and the discretion of street-level bureaucrats: A systematic review](notes/A/Algorithmic%20decision-making%20and%20the%20discretion%20of%20street-level%20bureaucrats-%20A%20sy%20(PU9DJPLI).md) — Giest, Sarah and Grimmelikhuijsen, Stephan, 2022
-- [Algorithmic discretion: The case of predictive policing](notes/A/Algorithmic%20discretion-%20The%20case%20of%20predictive%20policing%20(D6VKQZNI).md) — Aviram, Hadar and Cohen, N., 2023
 - [Algorithmic discretion: The case of predictive policing](notes/A/Algorithmic%20discretion-%20The%20case%20of%20predictive%20policing%20(HL6529KL).md) — Aviram, Hadar and Cohen, N., 2023
 - [Algorithms on Strings, Trees and Sequences](notes/A/Algorithms%20on%20Strings%2C%20Trees%20and%20Sequences%20(FUB8RAKL).md) — Dan Gusfield, 2000
 - [Algorithms on Strings, Trees and Sequences](notes/A/Algorithms%20on%20Strings%2C%20Trees%20and%20Sequences%20(UU4VDCSX).md) — Dan Gusfield, 2000
@@ -165,7 +164,6 @@
 - [DeepFM: a factorization-machine based neural network for CTR prediction](notes/D/DeepFM-%20a%20factorization-machine%20based%20neural%20network%20for%20CTR%20prediction%20(LH9PC2TN).md) — Guo, Huifeng and Tang, Ruiming and Ye, Yunming and Li, Zhenguo and He, Xiuqiang, 2017
 - [DeepFM: a factorization-machine based neural network for CTR prediction](notes/D/DeepFM-%20a%20factorization-machine%20based%20neural%20network%20for%20CTR%20prediction%20(LVFWGCAF).md) — Guo, Huifeng and Tang, Ruiming and Ye, Yunming and Li, Zhenguo and He, Xiuqiang, 2017
 - [Des crimes et des séismes. La police prédictive entre science, technique et divination](notes/D/Des%20crimes%20et%20des%20s%C3%A9ismes.%20La%20police%20pr%C3%A9dictive%20entre%20science%2C%20technique%20et%20divi%20(S4XNHIY6).md) — Benbouzid, Bilel, 2017
-- [Des crimes et des séismes. La police prédictive entre science, technique et divination](notes/D/Des%20crimes%20et%20des%20s%C3%A9ismes.%20La%20police%20pr%C3%A9dictive%20entre%20science%2C%20technique%20et%20divi%20(VAV6DN6N).md) — Benbouzid, Bilel, 2017
 - [Digital Weberianism: Bureaucracy, Information, and the Techno-rationality of Neoliberal Capitalism](notes/D/Digital%20Weberianism-%20Bureaucracy%2C%20Information%2C%20and%20the%20Techno-rationality%20of%20Neo%20(4XYVB4K6).md) — Muellerleile, Chris and Robertson, Susan L., 2018
 - [Digital Weberianism: Bureaucracy, Information, and the Techno-rationality of Neoliberal Capitalism](notes/D/Digital%20Weberianism-%20Bureaucracy%2C%20Information%2C%20and%20the%20Techno-rationality%20of%20Neo%20(XV68YP6S).md) — Muellerleile, Chris and Robertson, Susan L., 2018
 - [Discours de la méthode pour bien conduire sa raison et chercher la vérité dans les sciences](notes/D/Discours%20de%20la%20m%C3%A9thode%20pour%20bien%20conduire%20sa%20raison%20et%20chercher%20la%20v%C3%A9rit%C3%A9%20dans%20l%20(G4CMF954).md) — Descartes, René, 2020
@@ -292,7 +290,6 @@
 - [Publications Manual](notes/P/Publications%20Manual%20(6TGBYIKT).md) — American Psychological Association, 1983
 - [Publications Manual](notes/P/Publications%20Manual%20(T7427JUZ).md) — American Psychological Association, 1983
 - [Quand prédire, c'est gérer. La police prédictive aux États-Unis](notes/Q/Quand%20pr%C3%A9dire%2C%20c'est%20g%C3%A9rer.%20La%20police%20pr%C3%A9dictive%20aux%20%C3%89tats-Unis%20(DQN7R6HE).md) — Benbouzid, Bilel, 2018
-- [Quand prédire, c'est gérer. La police prédictive aux États-Unis](notes/Q/Quand%20pr%C3%A9dire%2C%20c'est%20g%C3%A9rer.%20La%20police%20pr%C3%A9dictive%20aux%20%C3%89tats-Unis%20(NJSMMADA).md) — Benbouzid, Bilel, 2018
 - [Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt \& Predict Paradigm (P5)](notes/R/Recommendation%20as%20Language%20Processing%20(RLP)-%20A%20Unified%20Pretrain%2C%20Personalized%20Pr%20(GD7X4PRA).md) — Geng, Xingcan and Chen, Yihong and Yuan, Fajie and He, Xiang-Nan and Zhang, Kun-He and Ren, Zhaochun and Chua, Tat-Seng, 2022
 - [Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt \& Predict Paradigm (P5)](notes/R/Recommendation%20as%20Language%20Processing%20(RLP)-%20A%20Unified%20Pretrain%2C%20Personalized%20Pr%20(IJ5VRK3J).md) — Geng, Xingcan and Chen, Yihong and Yuan, Fajie and He, Xiang-Nan and Zhang, Kun-He and Ren, Zhaochun and Chua, Tat-Seng, 2022
 - [Recommendation on the Ethics of Artificial Intelligence](notes/R/Recommendation%20on%20the%20Ethics%20of%20Artificial%20Intelligence%20(4NRZ4UWA).md) — UNESCO, 2025
@@ -306,7 +303,6 @@
 - [Responsible AI dashboard](notes/R/Responsible%20AI%20dashboard%20(FSAW66DL).md) — Microsoft, 2024
 - [Responsible AI dashboard](notes/R/Responsible%20AI%20dashboard%20(M5YBBGTI).md) — Microsoft, 2024
 - [Responsible AI in practice](notes/R/Responsible%20AI%20in%20practice%20(TMEK6INR).md) — Microsoft, 2025
-- [Scalable training of {L1}-regularized log-linear models](notes/S/Scalable%20training%20of%20%7BL1%7D-regularized%20log-linear%20models%20(PMCXZ8L3).md) — Andrew, Galen and Gao, Jianfeng, 2009
 - [Scalable training of {L1}-regularized log-linear models](notes/S/Scalable%20training%20of%20%7BL1%7D-regularized%20log-linear%20models%20(W2GZ7C5B).md) — Andrew, Galen and Gao, Jianfeng, 2009
 - [Session-based recommendation with recurrent neural networks](notes/S/Session-based%20recommendation%20with%20recurrent%20neural%20networks%20(7E88KLB9).md) — Wang, Xiang and He, Xia and Cao, Tao and Liu, Meng and Chua, Tat-Seng, 2022
 - [Session-based recommendation with recurrent neural networks](notes/S/Session-based%20recommendation%20with%20recurrent%20neural%20networks%20(FE99SSRC).md) — Wang, Xiang and He, Xia and Cao, Tao and Liu, Meng and Chua, Tat-Seng, 2022
@@ -860,7 +856,6 @@
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(7UUPQSCK).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(C8255ZXY).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [The Truth, The Whole Truth, and Nothing but the Truth: A New Benchmark Dataset for Hebrew Text Credibility Assessment](notes/T/The%20Truth%2C%20The%20Whole%20Truth%2C%20and%20Nothing%20but%20the%20Truth-%20A%20New%20Benchmark%20Dataset%20f%20(WREIRFTE).md) — Hagag, Ben; Tsarfaty, Reut, 2023
-- [We Can Detect Your Bias: Predicting the Political Ideology of News Articles](notes/W/We%20Can%20Detect%20Your%20Bias-%20Predicting%20the%20Political%20Ideology%20of%20News%20Articles%20(7NJ355TW).md) — Baly, Ramy; Martino, Giovanni Da San; Glass, James, 2020
 - [We Can Detect Your Bias: Predicting the Political Ideology of News Articles](notes/W/We%20Can%20Detect%20Your%20Bias-%20Predicting%20the%20Political%20Ideology%20of%20News%20Articles%20(GHQQWGX6).md) — Baly, Ramy; Martino, Giovanni Da San; Glass, James, 2020
 
 ## _ALL_CIT_140326/dic9401/PDFs
@@ -958,14 +953,12 @@
 - [Major Life Event Extraction from Twitter based on Congratulations/Condolences Speech Acts](notes/M/Major%20Life%20Event%20Extraction%20from%20Twitter%20based%20on%20Congratulations-Condolences%20Sp%20(8Y6JJ2FR).md) — Li, Jiwei; Ritter, Alan; Cardie, Claire, 2014
 - [Measuring behavioral trust in social networks](notes/M/Measuring%20behavioral%20trust%20in%20social%20networks%20(QJNQIRRC).md) — Adali, Sibel; Escriva, Robert; Goldberg, Mark K., 2010
 - [Modeling Local Coherence: An Entity-Based Approach](notes/M/Modeling%20Local%20Coherence-%20An%20Entity-Based%20Approach%20(G75KJL8Q).md) — Barzilay, Regina and Lapata, Mirella, 2008
-- [Modeling Local Coherence: An Entity-Based Approach](notes/M/Modeling%20Local%20Coherence-%20An%20Entity-Based%20Approach%20(PWJLE4XF).md) — Barzilay, Regina; Lapata, Mirella, 2008
 - [Ontology-Based Modelling and Analysis of Sustainable Polymer Systems: PVC Comparative Polymer and Implementation Perspectives](notes/O/Ontology-Based%20Modelling%20and%20Analysis%20of%20Sustainable%20Polymer%20Systems-%20PVC%20Compar%20(J6NK4QEZ).md) — Chidara, Alexander; Cheng, Kai; Gallear, David, 2025
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(754JYCVV).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(C8255ZXY).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [The Truth, The Whole Truth, and Nothing but the Truth: A New Benchmark Dataset for Hebrew Text Credibility Assessment](notes/T/The%20Truth%2C%20The%20Whole%20Truth%2C%20and%20Nothing%20but%20the%20Truth-%20A%20New%20Benchmark%20Dataset%20f%20(AZLB8328).md) — Hagag, Ben; Tsarfaty, Reut, 2023
 - [The Truth, The Whole Truth, and Nothing but the Truth: A New Benchmark Dataset for Hebrew Text Credibility Assessment](notes/T/The%20Truth%2C%20The%20Whole%20Truth%2C%20and%20Nothing%20but%20the%20Truth-%20A%20New%20Benchmark%20Dataset%20f%20(WREIRFTE).md) — Hagag, Ben; Tsarfaty, Reut, 2023
 - [We Can Detect Your Bias: Predicting the Political Ideology of News Articles](notes/W/We%20Can%20Detect%20Your%20Bias-%20Predicting%20the%20Political%20Ideology%20of%20News%20Articles%20(GHQQWGX6).md) — Baly, Ramy; Martino, Giovanni Da San; Glass, James, 2020
-- [We Can Detect Your Bias: Predicting the Political Ideology of News Articles](notes/W/We%20Can%20Detect%20Your%20Bias-%20Predicting%20the%20Political%20Ideology%20of%20News%20Articles%20(WYRTLISY).md) — Baly, Ramy; Martino, Giovanni Da San; Glass, James, 2020
 - [Weakly Supervised Veracity Classification with LLM-Predicted Credibility Signals](notes/W/Weakly%20Supervised%20Veracity%20Classification%20with%20LLM-Predicted%20Credibility%20Signals%20(H6ZK7YQW).md) — Leite, João A.; Razuvayevskaya, Olesya; Bontcheva, Kalina, 2024
 
 ## _ALL_CIT_140326/sysCRED_240226/PDFs
@@ -1161,7 +1154,7 @@
 - [Deep learning based recommender system: A survey and new perspectives](notes/D/Deep%20learning%20based%20recommender%20system-%20A%20survey%20and%20new%20perspectives%20(NBEC7JSN).md) — Zhang, Shuai; Yao, Lina; Sun, Aixin, 2019
 - [Deep neural networks for YouTube recommendations](notes/D/Deep%20neural%20networks%20for%20YouTube%20recommendations%20(9HM2VE69).md) — Covington, Paul; Adams, Jay; Sargin, Emre, 2016
 - [DeepFM: a factorization-machine based neural network for CTR prediction](notes/D/DeepFM-%20a%20factorization-machine%20based%20neural%20network%20for%20CTR%20prediction%20(TVA8SMP7).md) — Guo, Huifeng; Tang, Ruiming; Ye, Yunming, 2017
-- [Des crimes et des séismes. La police prédictive entre science, technique et divination](notes/D/Des%20crimes%20et%20des%20s%C3%A9ismes.%20La%20police%20pr%C3%A9dictive%20entre%20science%2C%20technique%20et%20divi%20(4XPIVQEM).md) — Benbouzid, Bilel, 2017
+- [Des crimes et des séismes. La police prédictive entre science, technique et divination](notes/D/Des%20crimes%20et%20des%20s%C3%A9ismes.%20La%20police%20pr%C3%A9dictive%20entre%20science%2C%20technique%20et%20divi%20(S4XNHIY6).md) — Benbouzid, Bilel, 2017
 - [Digital weberianism: Bureaucracy, information, and the techno-rationality of neoliberal capitalism](notes/D/Digital%20weberianism-%20Bureaucracy%2C%20information%2C%20and%20the%20techno-rationality%20of%20neo%20(IY8CQKCR).md) — Muellerleile, Chris; Robertson, Susan L., 2018
 - [Discours de la méthode pour bien conduire sa raison et chercher la vérité dans les sciences](notes/D/Discours%20de%20la%20m%C3%A9thode%20pour%20bien%20conduire%20sa%20raison%20et%20chercher%20la%20v%C3%A9rit%C3%A9%20dans%20l%20(QY2WMIER).md) — Descartes, René, 1637
 - [Discrimination, artificial intelligence, and algorithmic decision-making](notes/D/Discrimination%2C%20artificial%20intelligence%2C%20and%20algorithmic%20decision-making%20(MDDVZJ2S).md) — Zuiderveen Borgesius, Frederik and others, 2016
@@ -1225,8 +1218,7 @@
 - [Personalized explanations for machine learning: a conceptualization](notes/P/Personalized%20explanations%20for%20machine%20learning-%20a%20conceptualization%20(JKBCBCW5).md) — Schneider, Jan; Vlachos, Michalis, 2019
 - [Police prédictive: un cadre et une nécessaire transparence](notes/P/Police%20pr%C3%A9dictive-%20un%20cadre%20et%20une%20n%C3%A9cessaire%20transparence%20(IKRGJCTJ).md) — Pons, Camille, 2019
 - [Predictive policing: The role of crime forecasting in law enforcement operations](notes/P/Predictive%20policing-%20The%20role%20of%20crime%20forecasting%20in%20law%20enforcement%20operations%20(ZBQA2XW4).md) — Perry, Walter L.; McInnis, Brian; Price, Carter C., 2013
-- [Quand prédire, c'est gérer. La police prédictive aux États-Unis](notes/Q/Quand%20pr%C3%A9dire%2C%20c'est%20g%C3%A9rer.%20La%20police%20pr%C3%A9dictive%20aux%20%C3%89tats-Unis%20(H94UI22G).md) — Benbouzid, Bilel, 2018
-- [Quand prédire, c'est gérer. La police prédictive aux États-Unis](notes/Q/Quand%20pr%C3%A9dire%2C%20c'est%20g%C3%A9rer.%20La%20police%20pr%C3%A9dictive%20aux%20%C3%89tats-Unis%20(NJSMMADA).md) — Benbouzid, Bilel, 2018
+- [Quand prédire, c'est gérer. La police prédictive aux États-Unis](notes/Q/Quand%20pr%C3%A9dire%2C%20c'est%20g%C3%A9rer.%20La%20police%20pr%C3%A9dictive%20aux%20%C3%89tats-Unis%20(DQN7R6HE).md) — Benbouzid, Bilel, 2018
 - [Recommendation as language processing (RLP): a unified pretrain, personalized prompt & predict paradigm (P5)](notes/R/Recommendation%20as%20language%20processing%20(RLP)-%20a%20unified%20pretrain%2C%20personalized%20pr%20(PJNABCB4).md) — Geng, Xingcan; Chen, Yihong; Yuan, Fajie, 2022
 - [Recommendation on the ethics of artificial intelligence](notes/R/Recommendation%20on%20the%20ethics%20of%20artificial%20intelligence%20(UXFI4QMF).md) — UNESCO, 2021
 - [Recommendation systems: Principles, methods and evaluation](notes/R/Recommendation%20systems-%20Principles%2C%20methods%20and%20evaluation%20(UKAG7I65).md) — Isinkaye, F. O.; Folajimi, Y. O.; Ojokoh, B. A., 2015

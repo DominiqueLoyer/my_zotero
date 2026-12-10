@@ -61,11 +61,15 @@
 		],
 		"date": "2008",
 		"dateAdded": "2026-02-26T21:04:13Z",
-		"dateModified": "2026-11-17T14:50:50Z",
+		"dateModified": "2026-12-10T22:01:18Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "G75KJL8Q",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/PWJLE4XF"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

@@ -5,13 +5,17 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T22:01:11Z",
 			"itemType": "attachment",
 			"key": "TFXY9ASM",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:19:08 p.m.</p>",
 			"parentItem": "W2GZ7C5B",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/Q5BY569Y"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Andrew2009Scalable-3129fa248c5781e49223ccaacf4a509e"
@@ -59,11 +63,15 @@
 		],
 		"date": "2009",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:01:11Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "W2GZ7C5B",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/PMCXZ8L3"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

@@ -21,7 +21,7 @@ zotero-key: "GHQQWGX6"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/GHQQWGX6"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-11-17 14:49:05"
+date-modified: "2026-12-10 22:01:09"
 ---
 
 # We Can Detect Your Bias: Predicting the Political Ideology of News Articles

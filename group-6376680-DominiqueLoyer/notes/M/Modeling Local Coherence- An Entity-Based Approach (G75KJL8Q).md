@@ -15,7 +15,7 @@ zotero-key: "G75KJL8Q"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/G75KJL8Q"
 date-added: "2026-02-26 21:04:13"
-date-modified: "2026-11-17 14:50:50"
+date-modified: "2026-12-10 22:01:18"
 ---
 
 # Modeling Local Coherence: An Entity-Based Approach
