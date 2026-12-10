@@ -46,7 +46,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/UMZSIGLK"
 	},
 	"zotero": {
-		"citationKey": "Microsoft2024",
+		"citationKey": "microsoftMicrosoftResponsibleAI2024f",
 		"collections": [
 			"KRMD3KDT"
 		],
@@ -58,12 +58,16 @@
 		],
 		"date": "2024",
 		"dateAdded": "2026-03-08T21:46:46Z",
-		"dateModified": "2026-03-08T21:46:46Z",
+		"dateModified": "2026-12-10T22:09:46Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "UMZSIGLK",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
