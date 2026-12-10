@@ -5,20 +5,51 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T21:59:34Z",
 			"itemType": "attachment",
 			"key": "IVJ3IAHC",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:18:05 p.m.</p>",
 			"parentItem": "PU9DJPLI",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/CT7G9EVJ"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Giest2022-3129fa248c578113aacafe663f776010"
+		},
+		{
+			"accessDate": "2026-01-08T20:39:28Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:19:41Z",
+			"dateModified": "2026-12-10T21:59:34Z",
+			"itemType": "attachment",
+			"key": "LNQVKAXY",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-09, 4:54:00 p.m.</p>",
+			"parentItem": "PU9DJPLI",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Giest2022-2e29fa248c5781d58fbbf431968a6bda"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "LNQVKAXY",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Giest2022-2e29fa248c5781d58fbbf431968a6bda"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -32,7 +63,8 @@
 			}
 		],
 		"collections": [
-			"9401_bibtex_all_250226"
+			"9401_bibtex_all_250226",
+			"references_dic9401"
 		],
 		"creators": [
 			"Giest, Sarah and Grimmelikhuijsen, Stephan"
@@ -49,7 +81,8 @@
 		"DOI": "10.1111/padm.12745",
 		"citationKey": "giestsarahandgrimmelikhuijsenstephanAlgorithmicDecisionmakingDiscretion2022a",
 		"collections": [
-			"KRMD3KDT"
+			"KRMD3KDT",
+			"QWNSFW73"
 		],
 		"creators": [
 			{
@@ -59,11 +92,16 @@
 		],
 		"date": "2022",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T21:59:34Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "PU9DJPLI",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/DIAWZIJ8",
+				"http://zotero.org/groups/6376680/items/WTFWFHXH"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

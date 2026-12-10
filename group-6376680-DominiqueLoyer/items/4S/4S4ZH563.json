@@ -5,20 +5,78 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T21:59:20Z",
 			"itemType": "attachment",
 			"key": "3AF5XQR4",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:17:19 p.m.</p>",
 			"parentItem": "4S4ZH563",
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/QNPMYS9Y"
+				]
+			},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Lundberg2023A-3129fa248c57813eb228c5b6d516ad51"
+		},
+		{
+			"accessDate": "2026-02-25T22:17:19Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-03-08T21:46:46Z",
+			"dateModified": "2026-12-10T21:59:20Z",
+			"itemType": "attachment",
+			"key": "8WQ37B65",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-26, 5:38:54 p.m.</p>",
+			"parentItem": "4S4ZH563",
 			"relations": {},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Lundberg2023A-3129fa248c57813eb228c5b6d516ad51"
+		},
+		{
+			"accessDate": "2026-02-25T22:19:43Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-03-08T21:46:58Z",
+			"dateModified": "2026-12-10T21:59:20Z",
+			"itemType": "attachment",
+			"key": "T8DDA7HD",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-26, 5:42:15 p.m.</p>",
+			"parentItem": "4S4ZH563",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Lundberg2023A-3129fa248c57810e8ff6f9a4eb48adb3"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "8WQ37B65",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Lundberg2023A-3129fa248c57813eb228c5b6d516ad51"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "T8DDA7HD",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Lundberg2023A-3129fa248c57810e8ff6f9a4eb48adb3"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -59,11 +117,17 @@
 		],
 		"date": "2023",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T21:59:20Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "4S4ZH563",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/9SVLXM6T",
+				"http://zotero.org/groups/6376680/items/IQG9THLB",
+				"http://zotero.org/groups/6376680/items/V8F72G33"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

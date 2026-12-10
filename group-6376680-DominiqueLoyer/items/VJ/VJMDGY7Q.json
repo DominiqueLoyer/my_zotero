@@ -5,13 +5,17 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-04-17T21:23:32Z",
-			"dateModified": "2026-12-10T21:58:06Z",
+			"dateModified": "2026-12-10T21:59:26Z",
 			"itemType": "attachment",
 			"key": "TIRDAZ8Q",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-09, 4:35:42 p.m.</p>",
 			"parentItem": "VJMDGY7Q",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/TN4T7UFV"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Gruber1993A-31e9fa248c5781888fa5f977b663379a"
@@ -59,11 +63,15 @@
 		],
 		"date": "1993",
 		"dateAdded": "2026-04-17T21:23:32Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T21:59:26Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "VJMDGY7Q",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/V97E5KLU"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

@@ -1,6 +1,6 @@
 # DominiqueLoyer
 
-996 item(s) in 52 collection(s).
+981 item(s) in 52 collection(s).
 
 ## (No collection)
 
@@ -80,13 +80,9 @@
 - [A Survey on Explainability of Large Language Models](notes/A/A%20Survey%20on%20Explainability%20of%20Large%20Language%20Models%20(D3HU2FZ3).md) — Luo, Z., and Chen, Z., and Wang, Y., and Cheng, P., and Zhang, J., 2024
 - [A Survey on Explainability of Large Language Models](notes/A/A%20Survey%20on%20Explainability%20of%20Large%20Language%20Models%20(VC4KSCHB).md) — Luo, Z., and Chen, Z., and Wang, Y., and Cheng, P., and Zhang, J., 2024
 - [A Survey on Large Language Models for Recommendation](notes/A/A%20Survey%20on%20Large%20Language%20Models%20for%20Recommendation%20(BQTACQHJ).md) — Zhang, Zhaocheng and Liu, Jiongnan and Wu, Likang and Wang, Zhaopeng and Geng, Xingcan and Yuan, Fajie and Ren, Zhaochun, 2024
-- [A Survey on Large Language Models for Recommendation](notes/A/A%20Survey%20on%20Large%20Language%20Models%20for%20Recommendation%20(MBDB35XD).md) — Zhang, Zhaocheng and Liu, Jiongnan and Wu, Likang and Wang, Zhaopeng and Geng, Xingcan and Yuan, Fajie and Ren, Zhaochun, 2024
 - [A Survey on Large Language Models for Recommendation Systems](notes/A/A%20Survey%20on%20Large%20Language%20Models%20for%20Recommendation%20Systems%20(3FX6QLP3).md) — Wang, Chen and Lim, Kian-Huat and Ng, See-Kiong and Wang, Yiling and Liu, Yang and Bhowmick, Sourav S., 2024
 - [A Survey on the Explainability of Supervised Machine Learning](notes/A/A%20Survey%20on%20the%20Explainability%20of%20Supervised%20Machine%20Learning%20(84QVGCV9).md) — Burkart, Nadia and Huber, Marco F., 2021
 - [A Unified Approach to Interpreting Model Predictions](notes/A/A%20Unified%20Approach%20to%20Interpreting%20Model%20Predictions%20(4S4ZH563).md) — Lundberg, Scott M. and Lee, Su-In, 2023
-- [A Unified Approach to Interpreting Model Predictions](notes/A/A%20Unified%20Approach%20to%20Interpreting%20Model%20Predictions%20(9SVLXM6T).md) — Lundberg, Scott M. and Lee, Su-In, 2023
-- [A Unified Approach to Interpreting Model Predictions](notes/A/A%20Unified%20Approach%20to%20Interpreting%20Model%20Predictions%20(IQG9THLB).md) — Lundberg, Scott M. and Lee, Su-In, 2023
-- [A Unified Approach to Interpreting Model Predictions](notes/A/A%20Unified%20Approach%20to%20Interpreting%20Model%20Predictions%20(V8F72G33).md) — Lundberg, Scott M. and Lee, Su-In, 2023
 - [A novel hybrid optimization model for intrusion detection system in software defined networks](notes/A/A%20novel%20hybrid%20optimization%20model%20for%20intrusion%20detection%20system%20in%20software%20def%20(AG6WQMML).md) — Sankarapu, Sanyasi and B, V. P., 2022
 - [A political economy of the music industry](notes/A/A%20political%20economy%20of%20the%20music%20industry%20(XZIP7CPD).md) — Matthews, David, 2012
 - [A prompt pattern catalog to enhance prompt engineering with chatgpt](notes/A/A%20prompt%20pattern%20catalog%20to%20enhance%20prompt%20engineering%20with%20chatgpt%20(3T3J7LT9).md) — White, Jules and Fu, Q. and Hays, S. and Sandborn, M. and Olea, C. and Gilbert, H. and Elmore, A. and Barnes, J. and Sastry, C. and Yurkov, D. and others, 2024
@@ -95,7 +91,6 @@
 - [A survey of Generative AI Applications](notes/A/A%20survey%20of%20Generative%20AI%20Applications%20(XJ3YCLY2).md) — Gozalo-Brizuela, Roberto and Garrido-Merchán, Eduardo C., 2024
 - [A survey of algorithmic recourse: definitions, formulations, and empirical evaluation](notes/A/A%20survey%20of%20algorithmic%20recourse-%20definitions%2C%20formulations%2C%20and%20empirical%20evalu%20(TI2IYJXS).md) — Karimi, Amir-Hossein and Barthe, Gilles and Balle, Borja and Valera, Isabel, 2021
 - [A survey on the state of the art of the reliability of post-hoc explanation methods](notes/A/A%20survey%20on%20the%20state%20of%20the%20art%20of%20the%20reliability%20of%20post-hoc%20explanation%20meth%20(7JKN2CVX).md) — Visani, Giulio and Bagli, Enrico and Chesani, Federico, 2023
-- [A survey on the state of the art of the reliability of post-hoc explanation methods](notes/A/A%20survey%20on%20the%20state%20of%20the%20art%20of%20the%20reliability%20of%20post-hoc%20explanation%20meth%20(XUSU72HY).md) — Visani, Giulio and Bagli, Enrico and Chesani, Federico, 2023
 - [A unified view of piecewise linear neural network verification](notes/A/A%20unified%20view%20of%20piecewise%20linear%20neural%20network%20verification%20(AYEDB7VH).md) — Bunel, Rudy and Turkaslan, Ilge and Torr, Philip H. S. and Kohli, Pushmeet and Kumar, M. Pawan, 2018
 - [AI Governance: A Framework for Building Trust and Mitigating Risks](notes/A/AI%20Governance-%20A%20Framework%20for%20Building%20Trust%20and%20Mitigating%20Risks%20(P4ITR4TI).md) — FTI Consulting, 2025
 - [AI Governance: A Framework for Building Trust and Mitigating Risks](notes/A/AI%20Governance-%20A%20Framework%20for%20Building%20Trust%20and%20Mitigating%20Risks%20(U2ZVA72R).md) — FTI Consulting, 2025
@@ -104,17 +99,11 @@
 - [Accountable Artificial Intelligence: Holding Algorithms to Account](notes/A/Accountable%20Artificial%20Intelligence-%20Holding%20Algorithms%20to%20Account%20(HSKHK6WM).md) — Busuioc, Mădălina, 2021
 - [Accountable Artificial Intelligence: Holding Algorithms to Account](notes/A/Accountable%20Artificial%20Intelligence-%20Holding%20Algorithms%20to%20Account%20(WRFU8HUB).md) — Busuioc, Mădălina, 2021
 - [Advances in Collaborative Filtering](notes/A/Advances%20in%20Collaborative%20Filtering%20(AVD6LR4C).md) — Koren, Yehuda and Bell, Robert, 2022
-- [Advances in Collaborative Filtering](notes/A/Advances%20in%20Collaborative%20Filtering%20(D6K7YC9Y).md) — Koren, Yehuda and Bell, Robert, 2022
 - [Advances in Collaborative Filtering](notes/A/Advances%20in%20Collaborative%20Filtering%20(Q8PF6M3C).md) — Koren, Yehuda and Bell, Robert, 2011
 - [Advances in Collaborative Filtering](notes/A/Advances%20in%20Collaborative%20Filtering%20(WEHADN7I).md) — Koren, Yehuda and Bell, Robert, 2011
 - [Algorithmes: ce sont les individus qu'il faut responsabiliser](notes/A/Algorithmes-%20ce%20sont%20les%20individus%20qu'il%20faut%20responsabiliser%20(2LCGLDEB).md) — Neuer, Laurence, 2019
-- [Algorithmes: ce sont les individus qu'il faut responsabiliser](notes/A/Algorithmes-%20ce%20sont%20les%20individus%20qu'il%20faut%20responsabiliser%20(2UPRJTUE).md) — Neuer, Laurence, 2019
-- [Algorithmes: ce sont les individus qu'il faut responsabiliser](notes/A/Algorithmes-%20ce%20sont%20les%20individus%20qu'il%20faut%20responsabiliser%20(EFJJ6VCL).md) — Neuer, Laurence, 2019
-- [Algorithmes: ce sont les individus qu'il faut responsabiliser](notes/A/Algorithmes-%20ce%20sont%20les%20individus%20qu'il%20faut%20responsabiliser%20(TKQWCYUS).md) — Neuer, Laurence, 2019
-- [Algorithmic Accountability: Journalistic investigation of computational power structures](notes/A/Algorithmic%20Accountability-%20Journalistic%20investigation%20of%20computational%20power%20st%20(5WL98LTW).md) — Diakopoulos, Nicholas, 2015
 - [Algorithmic Accountability: Journalistic investigation of computational power structures](notes/A/Algorithmic%20Accountability-%20Journalistic%20investigation%20of%20computational%20power%20st%20(975DN7VK).md) — Diakopoulos, Nicholas, 2015
 - [Algorithmic Due Process](notes/A/Algorithmic%20Due%20Process%20(HK5CQPFY).md) — Goodman, Chris, 2024
-- [Algorithmic Due Process](notes/A/Algorithmic%20Due%20Process%20(Q8DJD22B).md) — Goodman, Chris, 2024
 - [Algorithmic Governance and the Administrative State](notes/A/Algorithmic%20Governance%20and%20the%20Administrative%20State%20(9HEXW9EE).md) — Dawson, April, 2020
 - [Algorithmic Governance and the Administrative State](notes/A/Algorithmic%20Governance%20and%20the%20Administrative%20State%20(CSJF9EHQ).md) — Dawson, April, 2020
 - [Algorithmic Resistance](notes/A/Algorithmic%20Resistance%20(5SR5SRRB).md) — HIIG, 2024
@@ -122,7 +111,6 @@
 - [Algorithmic bureaucracy and its paradoxes: A case study of the German public employment service](notes/A/Algorithmic%20bureaucracy%20and%20its%20paradoxes-%20A%20case%20study%20of%20the%20German%20public%20emp%20(FEZ5TY4J).md) — Roehl, Tobias and Conrad, Lilli, 1999
 - [Algorithmic bureaucracy and its paradoxes: A case study of the German public employment service](notes/A/Algorithmic%20bureaucracy%20and%20its%20paradoxes-%20A%20case%20study%20of%20the%20German%20public%20emp%20(ZDCA3866).md) — Roehl, Tobias and Conrad, Lilli, 1999
 - [Algorithmic decision-making and the discretion of street-level bureaucrats: A systematic review](notes/A/Algorithmic%20decision-making%20and%20the%20discretion%20of%20street-level%20bureaucrats-%20A%20sy%20(PU9DJPLI).md) — Giest, Sarah and Grimmelikhuijsen, Stephan, 2022
-- [Algorithmic decision-making and the discretion of street-level bureaucrats: A systematic review](notes/A/Algorithmic%20decision-making%20and%20the%20discretion%20of%20street-level%20bureaucrats-%20A%20sy%20(WTFWFHXH).md) — Giest, Sarah and Grimmelikhuijsen, Stephan, 2022
 - [Algorithmic discretion: The case of predictive policing](notes/A/Algorithmic%20discretion-%20The%20case%20of%20predictive%20policing%20(D6VKQZNI).md) — Aviram, Hadar and Cohen, N., 2023
 - [Algorithmic discretion: The case of predictive policing](notes/A/Algorithmic%20discretion-%20The%20case%20of%20predictive%20policing%20(HL6529KL).md) — Aviram, Hadar and Cohen, N., 2023
 - [Algorithms on Strings, Trees and Sequences](notes/A/Algorithms%20on%20Strings%2C%20Trees%20and%20Sequences%20(FUB8RAKL).md) — Dan Gusfield, 2000
@@ -673,7 +661,6 @@
 - [A Survey and Critical Evaluation of Yoav Shoham's Knowledge](notes/A/A%20Survey%20and%20Critical%20Evaluation%20of%20Yoav%20Shoham's%20Knowledge%20(UNP2GQL6).md) — Loyer, Dominique S, 2025
 - [A Survey and Critical Evaluation of Yoav Shoham’s Knowledge Representation Perspective](notes/A/A%20Survey%20and%20Critical%20Evaluation%20of%20Yoav%20Shoham%E2%80%99s%20Knowledge%20Representation%20Persp%20(DE7F3GNV).md) — Loyer, Dominique S; Loyer, Dominique, 2025
 - [A review of the semantic web field](notes/A/A%20review%20of%20the%20semantic%20web%20field%20(QZS7JJIA).md) — Hitzler, Pascal, 2021
-- [A translation approach to portable ontology specifications](notes/A/A%20translation%20approach%20to%20portable%20ontology%20specifications%20(V97E5KLU).md) — Gruber, T. R., 1993
 - [A translation approach to portable ontology specifications](notes/A/A%20translation%20approach%20to%20portable%20ontology%20specifications%20(VJMDGY7Q).md) — Gruber, Thomas R., 1993
 - [Assessing the quality of the web of data: A survey of quality problems, assessment methods, and improvement techniques](notes/A/Assessing%20the%20quality%20of%20the%20web%20of%20data-%20A%20survey%20of%20quality%20problems%2C%20assessme%20(EQZW854J).md) — Tanon, Tarcísio P. and d'Amorim, Marcelo and Miralles, Vítor E. S. and Santana, Fillipe D. M. and Hogan, Aidan and Sousa, Bernardo, 2014
 - [Continual {{Learning Using}} a {{Kernel-Based Method Over Foundation Models](notes/C/Continual%20%7B%7BLearning%20Using%7D%7D%20a%20%7B%7BKernel-Based%20Method%20Over%20Foundation%20Models%20(XYR9G7WZ).md) — Momeni, Saleh and Mazumder, Sahisnu and Liu, Bing, 2025
@@ -1197,11 +1184,9 @@
 - [Accountable artificial intelligence: Holding algorithms to account](notes/A/Accountable%20artificial%20intelligence-%20Holding%20algorithms%20to%20account%20(8DG7HLRA).md) — Busuioc, Mădălina, 2021
 - [Advances in collaborative filtering](notes/A/Advances%20in%20collaborative%20filtering%20(ECNW8IA6).md) — Koren, Yehuda; Bell, Robert; Ricci, Francesco, 2011
 - [Algorithmes: ce sont les individus qu'il faut responsabiliser](notes/A/Algorithmes-%20ce%20sont%20les%20individus%20qu'il%20faut%20responsabiliser%20(HLUDMA63).md) — Neuer, Laurence, 2018
-- [Algorithmic Accountability: Journalistic investigation of computational power structures](notes/A/Algorithmic%20Accountability-%20Journalistic%20investigation%20of%20computational%20power%20st%20(5WL98LTW).md) — Diakopoulos, Nicholas, 2015
-- [Algorithmic Accountability: Journalistic investigation of computational power structures](notes/A/Algorithmic%20Accountability-%20Journalistic%20investigation%20of%20computational%20power%20st%20(YTY4EULP).md) — Diakopoulos, Nicholas, 2015
+- [Algorithmic Accountability: Journalistic investigation of computational power structures](notes/A/Algorithmic%20Accountability-%20Journalistic%20investigation%20of%20computational%20power%20st%20(975DN7VK).md) — Diakopoulos, Nicholas, 2015
 - [Algorithmic bureaucracy and its paradoxes: A case study of the German public employment service](notes/A/Algorithmic%20bureaucracy%20and%20its%20paradoxes-%20A%20case%20study%20of%20the%20German%20public%20emp%20(IWZK5HJ3).md) — Roehl, Tobias; Conrad, Lilli, 2023
-- [Algorithmic decision-making and the discretion of street-level bureaucrats: A systematic review](notes/A/Algorithmic%20decision-making%20and%20the%20discretion%20of%20street-level%20bureaucrats-%20A%20sy%20(DIAWZIJ8).md) — Giest, Sarah; Grimmelikhuijsen, Stephan, 2022
-- [Algorithmic decision-making and the discretion of street-level bureaucrats: A systematic review](notes/A/Algorithmic%20decision-making%20and%20the%20discretion%20of%20street-level%20bureaucrats-%20A%20sy%20(WTFWFHXH).md) — Giest, Sarah and Grimmelikhuijsen, Stephan, 2022
+- [Algorithmic decision-making and the discretion of street-level bureaucrats: A systematic review](notes/A/Algorithmic%20decision-making%20and%20the%20discretion%20of%20street-level%20bureaucrats-%20A%20sy%20(PU9DJPLI).md) — Giest, Sarah and Grimmelikhuijsen, Stephan, 2022
 - [Algorithmic discretion: The case of predictive policing](notes/A/Algorithmic%20discretion-%20The%20case%20of%20predictive%20policing%20(TGF9FAI2).md) — Aviram, Hadar; Cohen, N., 2024
 - [Algorithmic due process](notes/A/Algorithmic%20due%20process%20(66PCV8ZF).md) — Goodman, Chris, 2022
 - [Algorithmic governance and the administrative state](notes/A/Algorithmic%20governance%20and%20the%20administrative%20state%20(8ZPKVTEC).md) — Dawson, April, 2024

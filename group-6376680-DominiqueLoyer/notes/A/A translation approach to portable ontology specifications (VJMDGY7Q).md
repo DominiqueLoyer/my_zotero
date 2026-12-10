@@ -14,7 +14,7 @@ zotero-key: "VJMDGY7Q"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/VJMDGY7Q"
 date-added: "2026-04-17 21:23:32"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 21:59:26"
 ---
 
 # A translation approach to portable ontology specifications

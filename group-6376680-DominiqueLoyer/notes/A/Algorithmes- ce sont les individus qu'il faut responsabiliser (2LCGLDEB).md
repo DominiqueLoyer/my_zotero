@@ -14,7 +14,7 @@ zotero-key: "2LCGLDEB"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/2LCGLDEB"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 21:59:28"
 ---
 
 # Algorithmes: ce sont les individus qu'il faut responsabiliser
@@ -27,6 +27,8 @@ Importé via SysCRED.
 
 ## Attachments
 
+- [Notion](notion://www.notion.so/Neuer2019Algorithmes-3129fa248c57814ebcccfc6d5aaa9e55)
+- [Notion](notion://www.notion.so/Neuer2019Algorithmes-3129fa248c5781ca95c3e73dc7744abb)
 - [Notion](notion://www.notion.so/Neuer2019Algorithmes-3129fa248c57814ebcccfc6d5aaa9e55)
 
 ---
