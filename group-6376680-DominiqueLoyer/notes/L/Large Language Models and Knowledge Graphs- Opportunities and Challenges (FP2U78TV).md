@@ -26,6 +26,7 @@ language: "en"
 tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Computation and Language"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/240226/PDFs"
@@ -35,7 +36,7 @@ zotero-key: "FP2U78TV"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/FP2U78TV"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 22:00:44"
+date-modified: "2026-12-10 22:08:47"
 ---
 
 # Large Language Models and Knowledge Graphs: Opportunities and Challenges

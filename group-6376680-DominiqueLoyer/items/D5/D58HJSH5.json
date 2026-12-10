@@ -59,12 +59,16 @@
 		],
 		"date": "2011",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:08:43Z",
 		"itemType": "book",
 		"key": "D58HJSH5",
 		"publisher": "Penguin UK",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
