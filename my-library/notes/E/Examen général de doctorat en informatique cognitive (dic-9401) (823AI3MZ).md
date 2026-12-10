@@ -15,7 +15,7 @@ zotero-key: "823AI3MZ"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/823AI3MZ"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-12-09 16:45:45"
+date-modified: "2026-12-10 21:44:49"
 ---
 
 # Examen général de doctorat en informatique cognitive (dic-9401)
