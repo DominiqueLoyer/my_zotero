@@ -29,12 +29,17 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-02-26T21:04:13Z",
-		"dateModified": "2026-02-26T21:06:51Z",
+		"dateModified": "2026-12-10T22:07:20Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "AWCKQFEU",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			}
+		],
 		"title": "ClaimReview - Schema.org Type"
 	}
 }

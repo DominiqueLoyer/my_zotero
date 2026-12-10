@@ -12,7 +12,7 @@ zotero-key: "M6ZZNZH8"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/M6ZZNZH8"
 date-added: "2026-02-26 21:04:13"
-date-modified: "2026-02-26 21:06:52"
+date-modified: "2026-12-10 22:07:20"
 ---
 
 # ClaimEval: Integrated Framework for Joint Source Credibility Estimation and Claim Evaluation

@@ -18,7 +18,7 @@ zotero-key: "JKBCBCW5"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/JKBCBCW5"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:20:12"
+date-modified: "2026-12-10 22:07:16"
 ---
 
 # Personalized explanations for machine learning: a conceptualization
