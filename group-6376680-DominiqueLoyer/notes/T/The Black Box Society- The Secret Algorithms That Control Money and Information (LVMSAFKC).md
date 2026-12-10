@@ -20,6 +20,7 @@ tags:
   - "Social Science / Social Classes & Economic Disparity"
   - "Social Science / Sociology / Social Theory"
   - "blackbox"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "Ma thèse"
@@ -30,7 +31,7 @@ zotero-key: "LVMSAFKC"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/LVMSAFKC"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:08:36"
 ---
 
 # The Black Box Society: The Secret Algorithms That Control Money and Information
