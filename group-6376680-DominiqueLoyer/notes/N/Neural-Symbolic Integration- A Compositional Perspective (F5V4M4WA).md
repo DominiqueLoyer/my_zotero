@@ -6,7 +6,7 @@ authors:
   - "Michael, Loizos"
 date: "2020-10-22"
 year: "2020"
-doi: "10.48550/arXiv.2010.11926"
+doi: "10.1609/aaai.v35i6.16639"
 url: "http://arxiv.org/abs/2010.11926"
 tags:
   - "Computer Science - Artificial Intelligence"
@@ -18,7 +18,7 @@ zotero-key: "F5V4M4WA"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/F5V4M4WA"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:06:05"
 ---
 
 # Neural-Symbolic Integration: A Compositional Perspective
@@ -32,6 +32,7 @@ Despite significant progress in the development of neural-symbolic frameworks, t
 ## Extra
 
 arXiv:2010.11926 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2010.11926
 
 ## Attachments
 

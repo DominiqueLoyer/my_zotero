@@ -8,6 +8,7 @@ year: "2024"
 url: "https://www.topbots.com/data-poisoning-ai-cyber-attacks/"
 language: "fr-CA"
 tags:
+  - "doi-fix:no-doi-found"
   - "notion"
 collections:
   - "references_dic9401"
@@ -15,7 +16,7 @@ zotero-key: "UQRCLWVI"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/UQRCLWVI"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:06:08"
 ---
 
 # Data poisoning: The new frontier of AI-powered cyber attacks

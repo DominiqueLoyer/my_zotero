@@ -19,7 +19,7 @@ zotero-key: "SA4BV96K"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/SA4BV96K"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:20:13"
+date-modified: "2026-12-10 22:05:53"
 ---
 
 # Counterfactual explanations for machine learning: a review

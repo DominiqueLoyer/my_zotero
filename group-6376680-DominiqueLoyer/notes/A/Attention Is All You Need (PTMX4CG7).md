@@ -12,7 +12,7 @@ authors:
   - "Polosukhin, Illia"
 date: "2023-08-02"
 year: "2023"
-doi: "10.48550/arXiv.1706.03762"
+doi: "10.65215/r5bs2d54"
 url: "http://arxiv.org/abs/1706.03762"
 tags:
   - "Computer Science - Computation and Language"
@@ -24,7 +24,7 @@ zotero-key: "PTMX4CG7"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/PTMX4CG7"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:05:55"
 ---
 
 # Attention Is All You Need
@@ -38,6 +38,7 @@ The dominant sequence transduction models are based on complex recurrent or conv
 ## Extra
 
 arXiv:1706.03762 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.1706.03762
 
 ## Notes
 

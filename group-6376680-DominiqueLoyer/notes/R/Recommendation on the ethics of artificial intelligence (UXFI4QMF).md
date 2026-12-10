@@ -5,6 +5,7 @@ authors:
   - "UNESCO"
 date: "2021"
 year: "2021"
+doi: "10.54678/ytsa7796"
 url: "https://www.unesco.org/en/artificial-intelligence/ethics"
 language: "fr-CA"
 tags:
@@ -15,7 +16,7 @@ zotero-key: "UXFI4QMF"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/UXFI4QMF"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:05:59"
 ---
 
 # Recommendation on the ethics of artificial intelligence

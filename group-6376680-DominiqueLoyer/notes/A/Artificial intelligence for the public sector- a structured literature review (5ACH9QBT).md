@@ -20,7 +20,7 @@ zotero-key: "5ACH9QBT"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/5ACH9QBT"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:05:55"
 ---
 
 # Artificial intelligence for the public sector: a structured literature review

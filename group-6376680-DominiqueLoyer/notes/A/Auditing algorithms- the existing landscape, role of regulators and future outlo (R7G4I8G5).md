@@ -14,7 +14,7 @@ zotero-key: "R7G4I8G5"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/R7G4I8G5"
 date-added: "2026-03-08 21:46:46"
-date-modified: "2026-03-08 21:46:46"
+date-modified: "2026-12-10 22:06:02"
 ---
 
 # Auditing algorithms: the existing landscape, role of regulators and future outlook
