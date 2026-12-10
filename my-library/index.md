@@ -13,7 +13,7 @@
 - [A Model of Coherence Based on Distributed Sentence Representation](notes/A/A%20Model%20of%20Coherence%20Based%20on%20Distributed%20Sentence%20Representation%20(FJHFQMS2).md) — Li, Jiwei and Hovy, Eduard, 2014
 - [A Model of Coherence Based on Distributed Sentence Representation](notes/A/A%20Model%20of%20Coherence%20Based%20on%20Distributed%20Sentence%20Representation%20(HZNSXAMK).md) — Li, Jiwei and Hovy, Eduard, 2014
 - [A Survey of Recommendation Systems](notes/A/A%20Survey%20of%20Recommendation%20Systems%20(2ZI5IVQ4).md) — Ko, Hyeyoung and Lee, Suyeon and Park, Yoonseo and Choi, Anna, 2020
-- [A few useful things to know about machine learning](notes/A/A%20few%20useful%20things%20to%20know%20about%20machine%20learning%20(ISNJLS86).md) — Domingos, Pedro, 2012
+- [A Survey on the Explainability of Supervised Machine Learning](notes/A/A%20Survey%20on%20the%20Explainability%20of%20Supervised%20Machine%20Learning%20(VN88WR74).md) — Burkart, Nadia; Huber, Marco F., 2021
 - [ACL Anthology](notes/A/ACL%20Anthology%20(XMPX9JFQ).md) — Association for Computational Linguistics, 2025
 - [ACL Anthology GitHub Repository](notes/A/ACL%20Anthology%20GitHub%20Repository%20(MQQ72IEH).md) — ACL Anthology Organization, 2025
 - [ACM SIGIR Conference on Research and Development in Information Retrieval](notes/A/ACM%20SIGIR%20Conference%20on%20Research%20and%20Development%20in%20Information%20Retrieval%20(28K2QQQI).md) — ACM Special Interest Group on Information Retrieval (SIGIR), 2018
@@ -1352,9 +1352,9 @@
 
 ## GS_301225
 
+- [A Survey on the Explainability of Supervised Machine Learning](notes/A/A%20Survey%20on%20the%20Explainability%20of%20Supervised%20Machine%20Learning%20(SK6L4Y9K).md) — Burkart, Nadia; Huber, Marco F., 2021
 - [A few useful things to know about machine learning](notes/A/A%20few%20useful%20things%20to%20know%20about%20machine%20learning%20(HA6TWMXI).md) — Domingos, Pedro, 2012
 - [A survey and critical evaluation of yoav shoham’s knowledge representation perspective](notes/A/A%20survey%20and%20critical%20evaluation%20of%20yoav%20shoham%E2%80%99s%20knowledge%20representation%20persp%20(U8L83AYN).md) — Loyer, Dominique S, 2025
-- [A survey on the explainability of supervised machine learning](notes/A/A%20survey%20on%20the%20explainability%20of%20supervised%20machine%20learning%20(SK6L4Y9K).md) — Burkart, Nadia; Huber, Marco F, 2021
 - [Algorithmes, big data et intelligence artificielle: Généalogie du pouvoir et transformation de l’espace public](notes/A/Algorithmes%2C%20big%20data%20et%20intelligence%20artificielle-%20G%C3%A9n%C3%A9alogie%20du%20pouvoir%20et%20tra%20(IJ6TBZL4).md) — RENZO, ANTOINE, 2021
 - [Automated fact-checking based on large language models: An application for the press](notes/A/Automated%20fact-checking%20based%20on%20large%20language%20models-%20An%20application%20for%20the%20p%20(TJXXAMK4).md) — Baltes, Bogdan Andrei; Cardinale, Yudith; Arroquia-Cuadros, Benjamı́n, 2019
 - [Black Box Society. Les algorithmes secrets qui contrôlent l'économie et l'information](notes/B/Black%20Box%20Society.%20Les%20algorithmes%20secrets%20qui%20contr%C3%B4lent%20l'%C3%A9conomie%20et%20l'inform%20(72WRPVX3).md) — Pasquale, Franck, 2015

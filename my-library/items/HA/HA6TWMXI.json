@@ -18,6 +18,7 @@
 	},
 	"zotero": {
 		"DOI": "10.1145/2347736.2347755",
+		"abstractNote": "Tapping into the \"folk knowledge\" needed to advance machine learning applications.",
 		"citationKey": "domingosFewUsefulThings2012b",
 		"collections": [
 			"5C2D8M9X"
@@ -29,18 +30,28 @@
 				"lastName": "Domingos"
 			}
 		],
-		"date": "2012",
+		"date": "10/2012",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:28Z",
+		"dateModified": "2026-12-10T21:33:35Z",
 		"issue": "10",
 		"itemType": "journalArticle",
 		"key": "HA6TWMXI",
-		"pages": "78–87",
+		"pages": "78-87",
 		"publicationTitle": "Communications of the ACM",
 		"publisher": "ACM New York, NY, USA",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "Metadata Updated",
+				"type": 1
+			},
+			{
+				"tag": "Via Zotero Translator",
+				"type": 1
+			}
+		],
 		"title": "A few useful things to know about machine learning",
+		"url": "https://dl.acm.org/doi/10.1145/2347736.2347755",
 		"volume": "55"
 	}
 }
