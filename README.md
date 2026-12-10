@@ -4,7 +4,7 @@ This directory is written by the [Zotero GitHub Sync](https://github.com/situkan
 
 ## Libraries
 
-- [My Library](my-library/index.md) — 2566 item(s), 194 collection(s)
+- [My Library](my-library/index.md) — 2610 item(s), 196 collection(s)
 - [DominiqueLoyer](group-6376680-DominiqueLoyer/index.md) — 664 item(s), 102 collection(s)
 
 ## Layout

@@ -1,6 +1,6 @@
 # My Library
 
-2566 item(s) in 172 collection(s).
+2610 item(s) in 174 collection(s).
 
 ## (No collection)
 
@@ -1349,6 +1349,39 @@
 - [Le Léviathan algorithmique - Pouvoir, opacité et responsabilité à l'ère de l'IA](notes/L/Le%20L%C3%A9viathan%20algorithmique%20-%20Pouvoir%2C%20opacit%C3%A9%20et%20responsabilit%C3%A9%20%C3%A0%20l'%C3%A8re%20de%20l'IA%20(FERYLLVN).md) — Loyer, Dominique; Loyer, Dominique S, 2025
 - [ref_doctorat](notes/R/ref_doctorat%20(VDTQ3CPM).md)
 
+## GS_301225
+
+- [A few useful things to know about machine learning](notes/A/A%20few%20useful%20things%20to%20know%20about%20machine%20learning%20(HA6TWMXI).md) — Domingos, Pedro, 2012
+- [A survey and critical evaluation of yoav shoham’s knowledge representation perspective](notes/A/A%20survey%20and%20critical%20evaluation%20of%20yoav%20shoham%E2%80%99s%20knowledge%20representation%20persp%20(U8L83AYN).md) — Loyer, Dominique S, 2025
+- [A survey on the explainability of supervised machine learning](notes/A/A%20survey%20on%20the%20explainability%20of%20supervised%20machine%20learning%20(SK6L4Y9K).md) — Burkart, Nadia; Huber, Marco F, 2021
+- [Algorithmes, big data et intelligence artificielle: Généalogie du pouvoir et transformation de l’espace public](notes/A/Algorithmes%2C%20big%20data%20et%20intelligence%20artificielle-%20G%C3%A9n%C3%A9alogie%20du%20pouvoir%20et%20tra%20(IJ6TBZL4).md) — RENZO, ANTOINE, 2021
+- [Automated fact-checking based on large language models: An application for the press](notes/A/Automated%20fact-checking%20based%20on%20large%20language%20models-%20An%20application%20for%20the%20p%20(TJXXAMK4).md) — Baltes, Bogdan Andrei; Cardinale, Yudith; Arroquia-Cuadros, Benjamı́n, 2019
+- [Black Box Society. Les algorithmes secrets qui contrôlent l'économie et l'information](notes/B/Black%20Box%20Society.%20Les%20algorithmes%20secrets%20qui%20contr%C3%B4lent%20l'%C3%A9conomie%20et%20l'inform%20(72WRPVX3).md) — Pasquale, Franck, 2015
+- [Bullshit jobs](notes/B/Bullshit%20jobs%20(32BMU2UC).md) — Graeber, David, 2018
+- [Bullshit jobs: David graeber, paris, les liens qui libèrent, 2018, 416 p.](notes/B/Bullshit%20jobs-%20David%20graeber%2C%20paris%2C%20les%20liens%20qui%20lib%C3%A8rent%2C%202018%2C%20416%20p%20(IR3PND5H).md) — Coutrot, Thomas, 2019
+- [Bureaucratie: L'utopie des règles](notes/B/Bureaucratie-%20L'utopie%20des%20r%C3%A8gles%20(KZFXLMDP).md) — Graeber, David, 2015
+- [Development and evaluation of an english-to-russian neural machine translation system](notes/D/Development%20and%20evaluation%20of%20an%20english-to-russian%20neural%20machine%20translation%20s%20(TCCZGFP2).md) — Loyer, Dominique S
+- [Développement et évaluation d’un système de traduction automatique neuronale anglais–russe](notes/D/D%C3%A9veloppement%20et%20%C3%A9valuation%20d%E2%80%99un%20syst%C3%A8me%20de%20traduction%20automatique%20neuronale%20ang%20(H9WBGSBC).md) — Loyer, Dominique S
+- [Evaluation of information retrieval models and query expansion on the TREC AP 88-90 collection](notes/E/Evaluation%20of%20information%20retrieval%20models%20and%20query%20expansion%20on%20the%20TREC%20AP%2088%20(XCCYIJUG).md) — Loyer, Dominique S
+- [Examen général de doctorat en informatique cognitive (dic-9401)](notes/E/Examen%20g%C3%A9n%C3%A9ral%20de%20doctorat%20en%20informatique%20cognitive%20(dic-9401)%20(YFY5PICC).md) — LOYER, DOMINIQUE, 2025
+- [Face à l'automatisation des bureaucraties d'État, l'accommodement ou le refus?](notes/F/Face%20%C3%A0%20l'automatisation%20des%20bureaucraties%20d'%C3%89tat%2C%20l'accommodement%20ou%20le%20refus-%20(RN5MD7FT).md) — Tréguer, Félix, 2022
+- [Gouvernance algorithmique, intelligence artificielle, enjeux, éthique: esquisse d’une analyse critique.«D’après vous en tant que chercheur en IA, quels sont les enjeux d’une gouvernance algorithmique? L’éthique a-t-elle un rôle à jouer?»](notes/G/Gouvernance%20algorithmique%2C%20intelligence%20artificielle%2C%20enjeux%2C%20%C3%A9thique-%20esquisse%20(EA6GCWBR).md) — Poussart, Denis, 2021
+- [Graeber et les limites du militantisme théorique. À propos de: David Graeber, Bureaucratie. L'utopie des règles, Paris, Les Liens qui libèrent, 2015.](notes/G/Graeber%20et%20les%20limites%20du%20militantisme%20th%C3%A9orique.%20%C3%80%20propos%20de-%20David%20Graeber%2C%20Bu%20(XAZJY428).md) — Le Texier, Thibault, 2016
+- [Hybrid system for verifying the credibility of information sources: An ontology](notes/H/Hybrid%20system%20for%20verifying%20the%20credibility%20of%20information%20sources-%20An%20ontology%20(9NRIHAZT).md) — LOYER, DOMINIQUE S, 2025
+- [La part des algorithmes: Retour sur la notion d’outil de gouvernement](notes/L/La%20part%20des%20algorithmes-%20Retour%20sur%20la%20notion%20d%E2%80%99outil%20de%20gouvernement%20(8ZJVI3HN).md) — Bertelloni, Maud Barret, 2025
+- [Logic-based technologies for intelligent systems: State of the art and perspectives](notes/L/Logic-based%20technologies%20for%20intelligent%20systems-%20State%20of%20the%20art%20and%20perspecti%20(UDUIH38M).md) — Calegari, Roberta; Ciatto, Giovanni; Denti, Enrico, 2020
+- [L’algorithmisation de l’administration](notes/L/L%E2%80%99algorithmisation%20de%20l%E2%80%99administration%20(CHVP4SWK).md) — Barraud, Boris, 2018
+- [Modeling an hybrid system (predicate-logic-based+ ML/AI) for verifying the credibility of information sources](notes/M/Modeling%20an%20hybrid%20system%20(predicate-logic-based%2B%20ML-AI)%20for%20verifying%20the%20credi%20(YHS57UBQ).md) — LOYER, DOMINIQUE S, 2025
+- [Neuro-symbolic AI in 2024: A systematic review](notes/N/Neuro-symbolic%20AI%20in%202024-%20A%20systematic%20review%20(IRQKJXVG).md) — Colelough, Brandon C; Regli, William, 2025
+- [Neuro-symbolic artificial intelligence: The state of the art](notes/N/Neuro-symbolic%20artificial%20intelligence-%20The%20state%20of%20the%20art%20(8K4UTEYT).md) — Hitzler, Pascal; Sarker, Md Kamruzzaman, 2022
+- [Neuro-symbolic artificial intelligence: a survey](notes/N/Neuro-symbolic%20artificial%20intelligence-%20a%20survey%20(LFYU5ALB).md) — Bhuyan, Bikram Pratim; Ramdane-Cherif, Amar; Tomar, Ravi, 2024
+- [Neurosymbolic AI: the 3rd wave](notes/N/Neurosymbolic%20AI-%20the%203rd%20wave%20(MIHRL5GR).md) — d'Avila Garcez, Artur; Lamb, Luis C, 2020
+- [The black box society: The secret algorithms that control money and information](notes/T/The%20black%20box%20society-%20The%20secret%20algorithms%20that%20control%20money%20and%20information%20(TEM3SAND).md) — Pasquale, Frank, 2015
+- [Towards data-and knowledge-driven AI: a survey on neuro-symbolic computing](notes/T/Towards%20data-and%20knowledge-driven%20AI-%20a%20survey%20on%20neuro-symbolic%20computing%20(GQ9EUWCR).md) — Wang, Wenguan; Yang, Yi; Wu, Fei, 2024
+- [Unpacking trust: An ontological framework](notes/U/Unpacking%20trust-%20An%20ontological%20framework%20(MN39VHVH).md) — Amaral, Glenda; dos Santos¹, Veronica; Haeusler¹, Edward Hermann, 2025
+- [Évaluation de modèles de pondération pour la recherche d’information sur TREC AP 88-90](notes/E/%C3%89valuation%20de%20mod%C3%A8les%20de%20pond%C3%A9ration%20pour%20la%20recherche%20d%E2%80%99information%20sur%20TREC%20AP%20(3E7K5ILE).md) — Loyer, Dominique S, 2025
+- [Évaluation de modèles de recherche d’Information et d’Expansion de requêtes sur la collection TREC AP 88-90](notes/E/%C3%89valuation%20de%20mod%C3%A8les%20de%20recherche%20d%E2%80%99Information%20et%20d%E2%80%99Expansion%20de%20requ%C3%AAtes%20sur%20(3BVW9XFG).md) — Loyer, Dominique S
+
 ## GS_301225.bibtex
 
 - [A Survey on the Explainability of Supervised Machine Learning](notes/A/A%20Survey%20on%20the%20Explainability%20of%20Supervised%20Machine%20Learning%20(NMVLWSNQ).md) — Burkart, Nadia; Huber, Marco F., 2021
@@ -1398,6 +1431,23 @@
 - [Système de traduction automatique neuronal du russe vers l'anglais, UQAM , Montreal](notes/S/Syst%C3%A8me%20de%20traduction%20automatique%20neuronal%20du%20russe%20vers%20l'anglais%2C%20UQAM%20%2C%20Montr%20(HQPY77IT).md) — LOYER, Loyer, DOMINIQUE S, 2025
 - [Évaluation de modèles de pondération pour la recherche d'information sur TREC AP 88-90](notes/E/%C3%89valuation%20de%20mod%C3%A8les%20de%20pond%C3%A9ration%20pour%20la%20recherche%20d'information%20sur%20TREC%20AP%20(C7JFYCWS).md) — LOYER, Loyer, DOMINIQUE S, 2025
 - [Évaluation de modèles de pondération pour la recherche d’information sur TREC AP 88-90](notes/E/%C3%89valuation%20de%20mod%C3%A8les%20de%20pond%C3%A9ration%20pour%20la%20recherche%20d%E2%80%99information%20sur%20TREC%20AP%20(YNSKEIQB).md) — LOYER, Loyer, DOMINIQUE S, 2025
+
+## GS_MyPapers_020126 2026-12-10, 4:32:48 p.m.
+
+- [A survey and critical evaluation of yoav shoham’s knowledge representation perspective](notes/A/A%20survey%20and%20critical%20evaluation%20of%20yoav%20shoham%E2%80%99s%20knowledge%20representation%20persp%20(8657N24R).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Development and evaluation of an english-to-russian neural machine translation system](notes/D/Development%20and%20evaluation%20of%20an%20english-to-russian%20neural%20machine%20translation%20s%20(PC257K97).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Développement et évaluation d’un système de traduction automatique neuronale anglais–russe](notes/D/D%C3%A9veloppement%20et%20%C3%A9valuation%20d%E2%80%99un%20syst%C3%A8me%20de%20traduction%20automatique%20neuronale%20ang%20(I4Z8JKIF).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Evaluation of information retrieval models and query expansion on the TREC AP 88-90 collection](notes/E/Evaluation%20of%20information%20retrieval%20models%20and%20query%20expansion%20on%20the%20TREC%20AP%2088%20(VKRYU24F).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Hybrid system for verifying the credibility of information sources: An ontology](notes/H/Hybrid%20system%20for%20verifying%20the%20credibility%20of%20information%20sources-%20An%20ontology%20(GNU9U93Z).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Import errors found: @loyer2025evaluation: unexpected 4-part name "LOYER, DOMINIQUE S, Loyer, Dominique", dropping "Domi](notes/I/Import%20errors%20found-%20%40loyer2025evaluation-%20unexpected%204-part%20name%20-LOYER%2C%20DOMINI%20(E9G46K4D).md)
+- [Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l'ère de l'intelligence artificielle](notes/L/Le%20L%C3%A9viathan%20algorithmique%20-%20pouvoir%2C%20opacit%C3%A9%20et%20responsabilit%C3%A9%20%C3%A0%20l'%C3%A8re%20de%20l'int%20(32K3LYPH).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l'ère de l'intelligence artificielle](notes/L/Le%20L%C3%A9viathan%20algorithmique%20-%20pouvoir%2C%20opacit%C3%A9%20et%20responsabilit%C3%A9%20%C3%A0%20l'%C3%A8re%20de%20l'int%20(SZSARXC3).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Modeling an hybrid system (predicate-logic-based+ ML/AI) for verifying the credibility of information sources](notes/M/Modeling%20an%20hybrid%20system%20(predicate-logic-based%2B%20ML-AI)%20for%20verifying%20the%20credi%20(IZAC26B2).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Modélisation d'un Système hybride d'Évaluation de la Crédibilité de l'Information (basé sur des règles de prédicats et neuro-symbolique IA). UQAM](notes/M/Mod%C3%A9lisation%20d'un%20Syst%C3%A8me%20hybride%20d'%C3%89valuation%20de%20la%20Cr%C3%A9dibilit%C3%A9%20de%20l'Informatio%20(2EL6MR7J).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Ontologie - système de vérification de la crédibilité de l'Information](notes/O/Ontologie%20-%20syst%C3%A8me%20de%20v%C3%A9rification%20de%20la%20cr%C3%A9dibilit%C3%A9%20de%20l'Information%20(WLIBG5X2).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Système de traduction automatique neuronal du russe vers l'anglais, UQAM , Montreal](notes/S/Syst%C3%A8me%20de%20traduction%20automatique%20neuronal%20du%20russe%20vers%20l'anglais%2C%20UQAM%20%2C%20Montr%20(Y2HDKUWS).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Évaluation de modèles de pondération pour la recherche d'information sur TREC AP 88-90](notes/E/%C3%89valuation%20de%20mod%C3%A8les%20de%20pond%C3%A9ration%20pour%20la%20recherche%20d'information%20sur%20TREC%20AP%20(4F9IJRJE).md) — LOYER, Loyer, DOMINIQUE S, 2025
+- [Évaluation de modèles de pondération pour la recherche d’information sur TREC AP 88-90](notes/E/%C3%89valuation%20de%20mod%C3%A8les%20de%20pond%C3%A9ration%20pour%20la%20recherche%20d%E2%80%99information%20sur%20TREC%20AP%20(67KVXESV).md) — LOYER, Loyer, DOMINIQUE S, 2025
 
 ## GoogleScholar_mypapers290925
 
