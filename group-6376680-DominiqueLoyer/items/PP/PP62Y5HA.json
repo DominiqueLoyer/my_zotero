@@ -60,13 +60,17 @@
 			}
 		],
 		"dateAdded": "2026-02-26T21:02:14Z",
-		"dateModified": "2026-11-17T14:48:38Z",
+		"dateModified": "2026-12-10T22:12:49Z",
 		"extra": "titleTranslation: Hybrid System for Verifying the Credibility of Information Sources: An Ontology",
 		"itemType": "journalArticle",
 		"key": "PP62Y5HA",
 		"language": "en",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},

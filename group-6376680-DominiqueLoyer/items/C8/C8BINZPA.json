@@ -58,13 +58,17 @@
 			}
 		],
 		"dateAdded": "2026-04-17T21:21:17Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:12:41Z",
 		"itemType": "journalArticle",
 		"key": "C8BINZPA",
 		"language": "fr",
 		"libraryCatalog": "Zotero",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},

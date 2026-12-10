@@ -5,6 +5,7 @@ authors:
   - "Loyer, Dominique S"
 language: "en"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:
@@ -14,7 +15,7 @@ zotero-key: "PP62Y5HA"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/PP62Y5HA"
 date-added: "2026-02-26 21:02:14"
-date-modified: "2026-11-17 14:48:38"
+date-modified: "2026-12-10 22:12:49"
 ---
 
 # Hybrid System for Verifying the Credibility of Information Sources: An Ontology

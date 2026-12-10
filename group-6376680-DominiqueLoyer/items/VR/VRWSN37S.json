@@ -58,7 +58,7 @@
 			}
 		],
 		"dateAdded": "2026-04-17T21:21:17Z",
-		"dateModified": "2026-04-17T21:21:23Z",
+		"dateModified": "2026-12-10T22:12:41Z",
 		"extra": "titleTranslation: Hybrid System for Verifying the Credibility of Information Sources, an Ontology",
 		"itemType": "journalArticle",
 		"key": "VRWSN37S",
@@ -66,6 +66,10 @@
 		"libraryCatalog": "Zotero",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},
