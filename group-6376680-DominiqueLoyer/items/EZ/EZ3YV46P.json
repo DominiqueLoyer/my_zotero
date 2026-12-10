@@ -46,7 +46,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/EZ3YV46P"
 	},
 	"zotero": {
-		"citationKey": "Loomis2016",
+		"citationKey": "statev.loomis881NW2d7492016b",
 		"collections": [
 			"KRMD3KDT"
 		],
@@ -58,12 +58,16 @@
 		],
 		"date": "2016",
 		"dateAdded": "2026-03-08T21:46:46Z",
-		"dateModified": "2026-03-08T21:46:46Z",
+		"dateModified": "2026-12-10T22:06:38Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "EZ3YV46P",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
