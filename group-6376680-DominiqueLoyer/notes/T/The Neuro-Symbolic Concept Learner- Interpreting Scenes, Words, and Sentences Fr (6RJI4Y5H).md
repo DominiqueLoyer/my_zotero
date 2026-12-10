@@ -16,6 +16,7 @@ tags:
   - "Computer Science - Computation and Language"
   - "Computer Science - Computer Vision and Pattern Recognition"
   - "Computer Science - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/240226/PDFs"
@@ -23,7 +24,7 @@ zotero-key: "6RJI4Y5H"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/6RJI4Y5H"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:10:30"
 ---
 
 # The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision

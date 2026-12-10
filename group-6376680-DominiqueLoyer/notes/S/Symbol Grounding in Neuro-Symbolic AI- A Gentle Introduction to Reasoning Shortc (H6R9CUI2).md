@@ -13,7 +13,7 @@ authors:
   - "Teso, Stefano"
 date: "2025-10-16"
 year: "2025"
-doi: "10.48550/arXiv.2510.14538"
+doi: "10.1613/jair.1.22389"
 url: "http://arxiv.org/abs/2510.14538"
 tags:
   - "Computer Science - Artificial Intelligence"
@@ -29,7 +29,7 @@ zotero-key: "H6R9CUI2"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/H6R9CUI2"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-11-17 14:49:27"
+date-modified: "2026-12-10 22:10:23"
 ---
 
 # Symbol Grounding in Neuro-Symbolic AI: A Gentle Introduction to Reasoning Shortcuts
@@ -43,6 +43,7 @@ Neuro-symbolic (NeSy) AI aims to develop deep neural networks whose predictions 
 ## Extra
 
 arXiv:2510.14538 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2510.14538
 
 ## Attachments
 

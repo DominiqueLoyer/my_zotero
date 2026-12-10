@@ -58,7 +58,7 @@
 		],
 		"date": "2019-04-26",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:10:30Z",
 		"extra": "arXiv:1904.12584 [cs]",
 		"itemType": "preprint",
 		"key": "6RJI4Y5H",
@@ -81,6 +81,10 @@
 			},
 			{
 				"tag": "Computer Science - Machine Learning",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{
