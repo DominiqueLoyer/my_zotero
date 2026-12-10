@@ -18,7 +18,7 @@ zotero-key: "K8IFFL8Q"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/K8IFFL8Q"
 date-added: "2025-04-10 15:02:46"
-date-modified: "2026-11-18 01:57:54"
+date-modified: "2026-12-09 16:50:38"
 ---
 
 # Passage re-ranking with BERT

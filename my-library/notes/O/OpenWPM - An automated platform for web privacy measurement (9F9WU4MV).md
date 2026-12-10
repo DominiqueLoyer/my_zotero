@@ -20,7 +20,7 @@ zotero-key: "9F9WU4MV"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/9F9WU4MV"
 date-added: "2026-01-08 20:14:05"
-date-modified: "2026-11-18 01:57:40"
+date-modified: "2026-12-09 16:50:38"
 ---
 
 # OpenWPM : An automated platform for web privacy measurement

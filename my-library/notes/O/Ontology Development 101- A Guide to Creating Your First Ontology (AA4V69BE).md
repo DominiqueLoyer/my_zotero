@@ -12,7 +12,7 @@ zotero-key: "AA4V69BE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/AA4V69BE"
 date-added: "2026-03-03 23:15:25"
-date-modified: "2026-11-18 01:57:37"
+date-modified: "2026-12-09 16:50:36"
 ---
 
 # Ontology Development 101: A Guide to Creating Your First Ontology

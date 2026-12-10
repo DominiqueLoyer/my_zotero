@@ -13,7 +13,7 @@ zotero-key: "6FRIUW98"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/6FRIUW98"
 date-added: "2026-03-03 23:33:06"
-date-modified: "2026-11-18 01:57:56"
+date-modified: "2026-12-09 16:50:44"
 ---
 
 # Passage Re-ranking with BERT
