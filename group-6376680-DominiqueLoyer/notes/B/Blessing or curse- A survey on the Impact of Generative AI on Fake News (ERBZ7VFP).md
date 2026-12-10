@@ -14,12 +14,15 @@ tags:
   - "Computer Science - Computation and Language"
   - "notion"
 collections:
+  - "_ALL_CIT_140326/beamer_modelisation_030326/PDFs"
+  - "_ALL_CIT_140326/mod_lisation_260226/PDFs"
   - "_ALL_CIT_140326/ontoCRED_030326/PDFs"
+  - "_ALL_CIT_140326/ontoCRED_250226/PDFs"
 zotero-key: "ERBZ7VFP"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ERBZ7VFP"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 21:59:46"
 ---
 
 # Blessing or curse? A survey on the Impact of Generative AI on Fake News
@@ -33,6 +36,41 @@ Fake news significantly influence our society. They impact consumers, voters, an
 ## Extra
 
 arXiv:2404.03021 [cs]
+
+## Notes
+
+### Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added refe
+
+Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added references
+
+### Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added refe
+
+Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added references
+
+### Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added refe
+
+Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added references
+
+### Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added refe
+
+Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added references
+
+### Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added refe
+
+Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added references
+
+### Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added refe
+
+Comment: 16 pages, 2 figures. Submitted to ACM Transactions on Intelligent Systems and Technology (ACM TIST). Added references
+
+## Attachments
+
+- [Notion](notion://www.notion.so/lothBlessingCurseSurvey2024c-3239fa248c5781d0ba6ad1db5d9dac88)
+- [Notion](notion://www.notion.so/lothBlessingCurseSurvey2024b-3239fa248c5781ecb80ad05a7779523d)
+- [Notion](notion://www.notion.so/lothBlessingCurseSurvey2024e-3239fa248c5781528446c41d86174e17)
+- [Notion](notion://www.notion.so/lothBlessingCurseSurvey2024d-3239fa248c5781339d82e09992deec2b)
+- [Notion](notion://www.notion.so/lothBlessingCurseSurvey2024a-3239fa248c57811f91e8c2922831b830)
+- [Notion](notion://www.notion.so/lothBlessingCurseSurvey2024-3239fa248c5781df86faee5522ac9f1a)
 
 ---
 

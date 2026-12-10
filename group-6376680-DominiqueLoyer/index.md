@@ -1,6 +1,6 @@
 # DominiqueLoyer
 
-981 item(s) in 52 collection(s).
+971 item(s) in 52 collection(s).
 
 ## (No collection)
 
@@ -105,11 +105,9 @@
 - [Algorithmic Accountability: Journalistic investigation of computational power structures](notes/A/Algorithmic%20Accountability-%20Journalistic%20investigation%20of%20computational%20power%20st%20(975DN7VK).md) — Diakopoulos, Nicholas, 2015
 - [Algorithmic Due Process](notes/A/Algorithmic%20Due%20Process%20(HK5CQPFY).md) — Goodman, Chris, 2024
 - [Algorithmic Governance and the Administrative State](notes/A/Algorithmic%20Governance%20and%20the%20Administrative%20State%20(9HEXW9EE).md) — Dawson, April, 2020
-- [Algorithmic Governance and the Administrative State](notes/A/Algorithmic%20Governance%20and%20the%20Administrative%20State%20(CSJF9EHQ).md) — Dawson, April, 2020
 - [Algorithmic Resistance](notes/A/Algorithmic%20Resistance%20(5SR5SRRB).md) — HIIG, 2024
 - [Algorithmic Resistance](notes/A/Algorithmic%20Resistance%20(MCKSNESV).md) — HIIG, 2024
 - [Algorithmic bureaucracy and its paradoxes: A case study of the German public employment service](notes/A/Algorithmic%20bureaucracy%20and%20its%20paradoxes-%20A%20case%20study%20of%20the%20German%20public%20emp%20(FEZ5TY4J).md) — Roehl, Tobias and Conrad, Lilli, 1999
-- [Algorithmic bureaucracy and its paradoxes: A case study of the German public employment service](notes/A/Algorithmic%20bureaucracy%20and%20its%20paradoxes-%20A%20case%20study%20of%20the%20German%20public%20emp%20(ZDCA3866).md) — Roehl, Tobias and Conrad, Lilli, 1999
 - [Algorithmic decision-making and the discretion of street-level bureaucrats: A systematic review](notes/A/Algorithmic%20decision-making%20and%20the%20discretion%20of%20street-level%20bureaucrats-%20A%20sy%20(PU9DJPLI).md) — Giest, Sarah and Grimmelikhuijsen, Stephan, 2022
 - [Algorithmic discretion: The case of predictive policing](notes/A/Algorithmic%20discretion-%20The%20case%20of%20predictive%20policing%20(D6VKQZNI).md) — Aviram, Hadar and Cohen, N., 2023
 - [Algorithmic discretion: The case of predictive policing](notes/A/Algorithmic%20discretion-%20The%20case%20of%20predictive%20policing%20(HL6529KL).md) — Aviram, Hadar and Cohen, N., 2023
@@ -140,9 +138,6 @@
 - [Big data surveillance: The case of policing](notes/B/Big%20data%20surveillance-%20The%20case%20of%20policing%20(8Y9TTE6Q).md) — Brayne, Sarah, 2019
 - [Big data surveillance: The case of policing](notes/B/Big%20data%20surveillance-%20The%20case%20of%20policing%20(ICAFE75L).md) — Brayne, Sarah, 2019
 - [Bullshit Jobs](notes/B/Bullshit%20Jobs%20(27Z8BF5W).md) — Graeber, David, 2018
-- [Bullshit Jobs](notes/B/Bullshit%20Jobs%20(B72UMFSB).md) — Graeber, David, 2018
-- [Bullshit Jobs](notes/B/Bullshit%20Jobs%20(EZKM9G7W).md) — Graeber, David, 2018
-- [Bullshit Jobs](notes/B/Bullshit%20Jobs%20(H526FF57).md) — Graeber, David, 2018
 - [Bureaucratic Structure and Personality](notes/B/Bureaucratic%20Structure%20and%20Personality%20(3GN9VURQ).md) — Merton, Robert K., 1940
 - [Bureaucratic Structure and Personality](notes/B/Bureaucratic%20Structure%20and%20Personality%20(8HDIU4ZZ).md) — Merton, Robert K., 1940
 - [Bureaucratic Structure and Personality](notes/B/Bureaucratic%20Structure%20and%20Personality%20(CJZKTMAE).md) — Merton, Robert K., 1940
@@ -890,8 +885,7 @@
 - [A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities](notes/A/A%20Survey%20of%20Fake%20News-%20Fundamental%20Theories%2C%20Detection%20Methods%2C%20and%20Opportunitie%20(L6EGYJYJ).md) — Zhou, Xinyi; Zafarani, Reza, 2021
 - [A Survey on Natural Language Processing for Fake News Detection](notes/A/A%20Survey%20on%20Natural%20Language%20Processing%20for%20Fake%20News%20Detection%20(G9VSKDNP).md) — Oshikawa, Ray; Qian, Jing; Wang, William Yang, 2020
 - [Active Annotation in Evaluating the Credibility of Web-Based Medical Information: Guidelines for Creating Training Data Sets for Machine Learning](notes/A/Active%20Annotation%20in%20Evaluating%20the%20Credibility%20of%20Web-Based%20Medical%20Information%20(X57IZUL5).md) — Nabozny, Aleksandra and Marcinkiewicz, Michal and Nielek, Radoslaw and Wierzbicki, Adam, 2021
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(28JJPUXT).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(PYKE6YN8).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
+- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(ERBZ7VFP).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
 - [Combating Fake News: A Survey on Identification and Mitigation Techniques](notes/C/Combating%20Fake%20News-%20A%20Survey%20on%20Identification%20and%20Mitigation%20Techniques%20(8YZ5IG9B).md) — Sharma, Karishma; Qian, Feng; Jiang, He, 2019
 - [Combating Fake News: A Survey on Identification and Mitigation Techniques](notes/C/Combating%20Fake%20News-%20A%20Survey%20on%20Identification%20and%20Mitigation%20Techniques%20(LEUUHGNA).md) — Sharma, Karishma; Qian, Feng; Jiang, He, 2019
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(5VZ5RX7G).md) — Chen, Canyu; Shu, Kai, 2023
@@ -952,8 +946,7 @@
 - [A Model of Coherence Based on Distributed Sentence Representation](notes/A/A%20Model%20of%20Coherence%20Based%20on%20Distributed%20Sentence%20Representation%20(283VE3SB).md) — Li, Jiwei; Hovy, Eduard, 2014
 - [A Survey on Natural Language Processing for Fake News Detection](notes/A/A%20Survey%20on%20Natural%20Language%20Processing%20for%20Fake%20News%20Detection%20(G9VSKDNP).md) — Oshikawa, Ray; Qian, Jing; Wang, William Yang, 2020
 - [Active Annotation in Evaluating the Credibility of Web-Based Medical Information: Guidelines for Creating Training Data Sets for Machine Learning](notes/A/Active%20Annotation%20in%20Evaluating%20the%20Credibility%20of%20Web-Based%20Medical%20Information%20(X57IZUL5).md) — Nabozny, Aleksandra and Marcinkiewicz, Michal and Nielek, Radoslaw and Wierzbicki, Adam, 2021
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(28JJPUXT).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(IML6J2G9).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
+- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(ERBZ7VFP).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
 - [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(37GL56BG).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
 - [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(LKI7HY6B).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
 - [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(NBJEUL6I).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
@@ -970,9 +963,7 @@
 - [A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities](notes/A/A%20Survey%20of%20Fake%20News-%20Fundamental%20Theories%2C%20Detection%20Methods%2C%20and%20Opportunitie%20(L6EGYJYJ).md) — Zhou, Xinyi; Zafarani, Reza, 2021
 - [A Survey on Natural Language Processing for Fake News Detection](notes/A/A%20Survey%20on%20Natural%20Language%20Processing%20for%20Fake%20News%20Detection%20(G9VSKDNP).md) — Oshikawa, Ray; Qian, Jing; Wang, William Yang, 2020
 - [Active Annotation in Evaluating the Credibility of Web-Based Medical Information: Guidelines for Creating Training Data Sets for Machine Learning](notes/A/Active%20Annotation%20in%20Evaluating%20the%20Credibility%20of%20Web-Based%20Medical%20Information%20(X57IZUL5).md) — Nabozny, Aleksandra and Marcinkiewicz, Michal and Nielek, Radoslaw and Wierzbicki, Adam, 2021
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(28JJPUXT).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
 - [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(ERBZ7VFP).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(GF9LLNRY).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
 - [Combating Fake News: A Survey on Identification and Mitigation Techniques](notes/C/Combating%20Fake%20News-%20A%20Survey%20on%20Identification%20and%20Mitigation%20Techniques%20(8YZ5IG9B).md) — Sharma, Karishma; Qian, Feng; Jiang, He, 2019
 - [Combating Fake News: A Survey on Identification and Mitigation Techniques](notes/C/Combating%20Fake%20News-%20A%20Survey%20on%20Identification%20and%20Mitigation%20Techniques%20(CDNPF7C6).md) — Sharma, Karishma; Qian, Feng; Jiang, He, 2019
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(KR2GZCFD).md) — Chen, Canyu; Shu, Kai, 2023
@@ -1001,8 +992,7 @@
 - [A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities](notes/A/A%20Survey%20of%20Fake%20News-%20Fundamental%20Theories%2C%20Detection%20Methods%2C%20and%20Opportunitie%20(L6EGYJYJ).md) — Zhou, Xinyi; Zafarani, Reza, 2021
 - [A Survey on Natural Language Processing for Fake News Detection](notes/A/A%20Survey%20on%20Natural%20Language%20Processing%20for%20Fake%20News%20Detection%20(G9VSKDNP).md) — Oshikawa, Ray; Qian, Jing; Wang, William Yang, 2020
 - [Active Annotation in Evaluating the Credibility of Web-Based Medical Information: Guidelines for Creating Training Data Sets for Machine Learning](notes/A/Active%20Annotation%20in%20Evaluating%20the%20Credibility%20of%20Web-Based%20Medical%20Information%20(X57IZUL5).md) — Nabozny, Aleksandra and Marcinkiewicz, Michal and Nielek, Radoslaw and Wierzbicki, Adam, 2021
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(28JJPUXT).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
-- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(9IHXF7SY).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
+- [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(ERBZ7VFP).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
 - [Combating Fake News: A Survey on Identification and Mitigation Techniques](notes/C/Combating%20Fake%20News-%20A%20Survey%20on%20Identification%20and%20Mitigation%20Techniques%20(8YZ5IG9B).md) — Sharma, Karishma; Qian, Feng; Jiang, He, 2019
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(2CV7YFDW).md) — Chen, Canyu; Shu, Kai, 2023
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(KR2GZCFD).md) — Chen, Canyu; Shu, Kai, 2023

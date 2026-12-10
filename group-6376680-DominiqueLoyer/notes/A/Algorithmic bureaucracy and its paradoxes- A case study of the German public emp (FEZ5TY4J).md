@@ -14,7 +14,7 @@ zotero-key: "FEZ5TY4J"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/FEZ5TY4J"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 21:59:43"
 ---
 
 # Algorithmic bureaucracy and its paradoxes: A case study of the German public employment service
