@@ -20,6 +20,7 @@ tags:
   - "Transformer;Fine-tuning;SacreBLEU;chrF"
   - "Translation ENRU"
   - "chrF"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "My papers (English)"
@@ -31,7 +32,7 @@ zotero-key: "S2AUX8WU"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/S2AUX8WU"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-11-17 14:47:50"
+date-modified: "2026-12-10 22:12:35"
 ---
 
 # Development and Evaluation of an English-to-Russian Neural Machine Translation System

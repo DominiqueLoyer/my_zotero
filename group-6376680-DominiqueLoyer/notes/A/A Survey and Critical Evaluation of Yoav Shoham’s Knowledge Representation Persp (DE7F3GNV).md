@@ -11,6 +11,7 @@ doi: "10.13140/RG.2.2.26691.26400"
 language: "en"
 tags:
   - "Yoav Shoham"
+  - "doi-fix:low-confidence"
   - "knowledge representation"
   - "notion"
 collections:
@@ -23,7 +24,7 @@ zotero-key: "DE7F3GNV"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/DE7F3GNV"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-11-17 14:46:33"
+date-modified: "2026-12-10 22:12:36"
 ---
 
 # A Survey and Critical Evaluation of Yoav Shoham’s Knowledge Representation Perspective

@@ -13,12 +13,13 @@ url: "https://rgdoi.net/10.13140/RG.2.2.25249.72807"
 language: "fr"
 tags:
   - "Fact Checker, xAI, AI Transparency, AI accountability, Intelligence artificielle explicable"
+  - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "79LXFULR"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/79LXFULR"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:12:32"
 ---
 
 # Ontologie - Sys. de Vérification de la Crédibilité de l’Information Projet Final présenté à Petko Valchev, DIC-9335 Sciences du Web
