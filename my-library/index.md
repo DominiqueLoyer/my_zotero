@@ -1,6 +1,6 @@
 # My Library
 
-2611 item(s) in 174 collection(s).
+2610 item(s) in 174 collection(s).
 
 ## (No collection)
 
@@ -13,7 +13,6 @@
 - [A Model of Coherence Based on Distributed Sentence Representation](notes/A/A%20Model%20of%20Coherence%20Based%20on%20Distributed%20Sentence%20Representation%20(FJHFQMS2).md) — Li, Jiwei and Hovy, Eduard, 2014
 - [A Model of Coherence Based on Distributed Sentence Representation](notes/A/A%20Model%20of%20Coherence%20Based%20on%20Distributed%20Sentence%20Representation%20(HZNSXAMK).md) — Li, Jiwei and Hovy, Eduard, 2014
 - [A Survey of Recommendation Systems](notes/A/A%20Survey%20of%20Recommendation%20Systems%20(2ZI5IVQ4).md) — Ko, Hyeyoung and Lee, Suyeon and Park, Yoonseo and Choi, Anna, 2020
-- [A Survey on the Explainability of Supervised Machine Learning](notes/A/A%20Survey%20on%20the%20Explainability%20of%20Supervised%20Machine%20Learning%20(VN88WR74).md) — Burkart, Nadia; Huber, Marco F., 2021
 - [ACL Anthology](notes/A/ACL%20Anthology%20(XMPX9JFQ).md) — Association for Computational Linguistics, 2025
 - [ACL Anthology GitHub Repository](notes/A/ACL%20Anthology%20GitHub%20Repository%20(MQQ72IEH).md) — ACL Anthology Organization, 2025
 - [ACM SIGIR Conference on Research and Development in Information Retrieval](notes/A/ACM%20SIGIR%20Conference%20on%20Research%20and%20Development%20in%20Information%20Retrieval%20(28K2QQQI).md) — ACM Special Interest Group on Information Retrieval (SIGIR), 2018

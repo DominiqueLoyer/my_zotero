@@ -30,12 +30,17 @@
 		],
 		"date": "2015",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-10T21:33:47Z",
 		"itemType": "book",
 		"key": "72WRPVX3",
 		"publisher": "FYP editions",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No ISBN Found",
+				"type": 1
+			}
+		],
 		"title": "Black Box Society. Les algorithmes secrets qui contrôlent l'économie et l'information"
 	}
 }

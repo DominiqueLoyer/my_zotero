@@ -6,13 +6,15 @@ authors:
 date: "2015"
 year: "2015"
 publisher: "FYP editions"
+tags:
+  - "No ISBN Found"
 collections:
   - "GS_301225"
 zotero-key: "72WRPVX3"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/72WRPVX3"
 date-added: "2026-12-10 21:33:08"
-date-modified: "2026-12-10 21:33:08"
+date-modified: "2026-12-10 21:33:47"
 ---
 
 # Black Box Society. Les algorithmes secrets qui contrôlent l'économie et l'information
