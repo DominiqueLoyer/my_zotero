@@ -4,6 +4,7 @@ item-type: "journalArticle"
 authors:
   - "Michel, Cyprien"
   - "Sarker, Kamruzzaman"
+doi: "10.1177/29498732261469336"
 language: "en"
 tags:
   - "notion"
@@ -18,7 +19,7 @@ zotero-key: "7SAEJV93"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/7SAEJV93"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-11-17 14:50:23"
+date-modified: "2026-12-10 22:09:58"
 ---
 
 # Neuro-Symbolic methods for Trustworthy AI: a systematic review
