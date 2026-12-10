@@ -8,6 +8,7 @@ year: "2014"
 language: "English (US)"
 tags:
   - "censusBureau_dataset"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "mes papiers et beamers"
@@ -15,7 +16,7 @@ zotero-key: "RP8VCT6W"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/RP8VCT6W"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:13:03"
 ---
 
 # Final project for Master degree : Data mining on census bureau dataset

@@ -15,6 +15,7 @@ tags:
   - "Examen doctoral de synthèse"
   - "Explicabilité de l'intelligence artificielle"
   - "Transparence algorithmique"
+  - "doi-fix:low-confidence"
   - "neSy"
   - "xAI"
 zotero-key: "NUDSE5F8"
