@@ -11,6 +11,7 @@ tags:
   - "Artificial intelligence"
   - "Dominique Loyer"
   - "IA"
+  - "doi-fix:low-confidence"
   - "intelligence artificielle"
   - "notion"
 collections:
@@ -19,7 +20,7 @@ zotero-key: "TYDAB7JK"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/TYDAB7JK"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:11:19"
 ---
 
 # l'intelligence artificielle

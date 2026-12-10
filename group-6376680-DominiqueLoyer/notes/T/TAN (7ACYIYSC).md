@@ -9,6 +9,7 @@ url: "10.13140/RG.2.2.21668.18563"
 language: "fr"
 tags:
   - "TALN;TREC;NLP;Information Retrieval;TALN; Recherche information; RM3;"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "mes papiers et beamers"
@@ -16,7 +17,7 @@ zotero-key: "7ACYIYSC"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/7ACYIYSC"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:11:18"
 ---
 
 # TAN

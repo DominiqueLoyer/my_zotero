@@ -59,7 +59,7 @@
 		],
 		"date": "2020",
 		"dateAdded": "2026-04-17T21:21:41Z",
-		"dateModified": "2026-04-17T21:21:41Z",
+		"dateModified": "2026-12-10T22:11:19Z",
 		"itemType": "presentation",
 		"key": "TYDAB7JK",
 		"language": "fr",
@@ -79,6 +79,10 @@
 			},
 			{
 				"tag": "IA"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "intelligence artificielle"
