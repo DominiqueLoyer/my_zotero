@@ -14,7 +14,7 @@ zotero-key: "THX8IPF6"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/THX8IPF6"
 date-added: "2026-03-08 21:46:46"
-date-modified: "2026-03-08 21:46:46"
+date-modified: "2026-12-10 22:09:56"
 ---
 
 # The era of AI: How technology is transforming work
