@@ -15,7 +15,7 @@ zotero-key: "I4PHNS9L"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/I4PHNS9L"
 date-added: "2026-03-08 21:46:46"
-date-modified: "2026-03-08 21:46:46"
+date-modified: "2026-12-10 22:04:58"
 ---
 
 # A prompt pattern catalog to enhance prompt engineering with chatgpt

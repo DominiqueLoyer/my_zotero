@@ -18,6 +18,7 @@ url: "http://arxiv.org/abs/2302.11382"
 tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Software Engineering"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/9401_ic_/PDFs"
@@ -25,7 +26,7 @@ zotero-key: "ZXDFZHAL"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ZXDFZHAL"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:05:00"
 ---
 
 # A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT

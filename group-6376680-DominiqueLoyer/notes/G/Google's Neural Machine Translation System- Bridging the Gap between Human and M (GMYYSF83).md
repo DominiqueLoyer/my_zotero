@@ -41,6 +41,7 @@ tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Computation and Language"
   - "Computer Science - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/NMT_en-ru_040326/PDFs"
@@ -48,7 +49,7 @@ zotero-key: "GMYYSF83"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/GMYYSF83"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:04:53"
 ---
 
 # Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation

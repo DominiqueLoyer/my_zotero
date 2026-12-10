@@ -16,7 +16,7 @@ authors:
   - "Chen, Enhong"
 date: "2024-06-18"
 year: "2024"
-doi: "10.48550/arXiv.2305.19860"
+doi: "10.1007/s11280-024-01291-2"
 url: "http://arxiv.org/abs/2305.19860"
 language: "en"
 tags:
@@ -29,7 +29,7 @@ zotero-key: "9CSGH5BP"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/9CSGH5BP"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:04:54"
 ---
 
 # A Survey on Large Language Models for Recommendation
@@ -43,6 +43,7 @@ Large Language Models (LLMs) have emerged as powerful tools in the field of Natu
 ## Extra
 
 arXiv:2305.19860 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2305.19860
 
 ## Notes
 

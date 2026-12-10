@@ -12,7 +12,7 @@ zotero-key: "TEVP5CSR"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/TEVP5CSR"
 date-added: "2026-02-26 21:04:13"
-date-modified: "2026-02-26 21:06:51"
+date-modified: "2026-12-10 22:04:58"
 ---
 
 # Modeling Thematic Coherence: An Interpretable Approach for Analyzing Fake and LLM-Generated News
