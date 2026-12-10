@@ -57,7 +57,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-01-09T20:19:09Z",
-		"dateModified": "2026-02-26T21:06:55Z",
+		"dateModified": "2026-12-10T22:11:33Z",
 		"itemType": "conferencePaper",
 		"key": "25GPHHAZ",
 		"language": "Français",
@@ -77,6 +77,10 @@
 			},
 			{
 				"tag": "Intelligence artificielle explicable"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

@@ -15,13 +15,14 @@ tags:
   - "AI accountability"
   - "Fact Checker"
   - "Intelligence artificielle explicable"
+  - "doi-fix:low-confidence"
   - "notion"
   - "xAI"
 zotero-key: "25GPHHAZ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/25GPHHAZ"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:11:33"
 ---
 
 # Ontologie - Sys. de Vérification de la Crédibilité de l’Information
