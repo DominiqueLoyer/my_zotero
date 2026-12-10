@@ -7,6 +7,7 @@ date: "2023"
 year: "2023"
 url: "https://arxiv.org/abs/2302.04822"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -14,7 +15,7 @@ zotero-key: "QTZ7YNLH"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/QTZ7YNLH"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:07:58"
 ---
 
 # What's in the Box? A Critical Look at the State of Explainable AI
