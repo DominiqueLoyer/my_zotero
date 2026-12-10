@@ -5,7 +5,7 @@ authors:
   - "Mohammad Sadegh Rasooli and Joel R. Tetreault"
 date: "2014"
 year: "2014"
-doi: "10.3115/v1/d14-1082"
+doi: "10.3115/v1/D14-1082"
 url: "http://arxiv.org/abs/1503.06733"
 tags:
   - "notion"
@@ -15,7 +15,7 @@ zotero-key: "WG9PW55H"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/WG9PW55H"
 date-added: "2026-03-08 21:46:58"
-date-modified: "2026-03-08 21:46:58"
+date-modified: "2026-12-10 22:09:21"
 ---
 
 # Yara Parser: {A} Fast and Accurate Dependency Parser
@@ -25,6 +25,7 @@ date-modified: "2026-03-08 21:46:58"
 ## Extra
 
 Importé via SysCRED.
+DOI Fix previous DOI: 10.3115/v1/d14-1082
 
 ## Attachments
 

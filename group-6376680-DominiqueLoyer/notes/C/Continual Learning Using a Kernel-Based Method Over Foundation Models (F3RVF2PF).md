@@ -7,7 +7,7 @@ authors:
   - "Liu, Bing"
 date: "2024-12-20"
 year: "2024"
-doi: "10.48550/arXiv.2412.15571"
+doi: "10.1609/aaai.v39i18.34150"
 url: "http://arxiv.org/abs/2412.15571"
 language: "en"
 tags:
@@ -22,7 +22,7 @@ zotero-key: "F3RVF2PF"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/F3RVF2PF"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:09:20"
 ---
 
 # Continual Learning Using a Kernel-Based Method Over Foundation Models
@@ -36,6 +36,7 @@ Continual learning (CL) learns a sequence of tasks incrementally. This paper stu
 ## Extra
 
 arXiv:2412.15571 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2412.15571
 
 ## Attachments
 

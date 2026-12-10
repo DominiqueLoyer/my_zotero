@@ -46,7 +46,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/RIS7E4FM"
 	},
 	"zotero": {
-		"citationKey": "morozovRealPrivacyProblem2013a",
+		"citationKey": "morozovRealPrivacyProblem2013c",
 		"collections": [
 			"QWNSFW73"
 		],
@@ -59,13 +59,17 @@
 		],
 		"date": "2013-10-21",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:20:12Z",
+		"dateModified": "2026-12-10T22:09:17Z",
 		"itemType": "journalArticle",
 		"key": "RIS7E4FM",
 		"language": "fr-CA",
 		"publicationTitle": "MIT Technology Review",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},
