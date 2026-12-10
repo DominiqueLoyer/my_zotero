@@ -1,6 +1,6 @@
 # DominiqueLoyer
 
-910 item(s) in 52 collection(s).
+902 item(s) in 52 collection(s).
 
 ## (No collection)
 
@@ -115,7 +115,6 @@
 - [Alienation is not ‘bullshit’: an empirical critique of Graeber’s theory of BS jobs](notes/A/Alienation%20is%20not%20%E2%80%98bullshit%E2%80%99-%20an%20empirical%20critique%20of%20Graeber%E2%80%99s%20theory%20of%20BS%20jo%20(QPNKHBI3).md) — Soffia, Magdalena and Wood, Alex J. and Burchell, Brendan, 2022
 - [Alienation is not ‘bullshit’: an empirical critique of Graeber’s theory of BS jobs](notes/A/Alienation%20is%20not%20%E2%80%98bullshit%E2%80%99-%20an%20empirical%20critique%20of%20Graeber%E2%80%99s%20theory%20of%20BS%20jo%20(SXWDI9KG).md) — Soffia, Magdalena and Wood, Alex J. and Burchell, Brendan, 2022
 - [Alienation is not ‘bullshit’: an empirical critique of Graeber’s theory of BS jobs](notes/A/Alienation%20is%20not%20%E2%80%98bullshit%E2%80%99-%20an%20empirical%20critique%20of%20Graeber%E2%80%99s%20theory%20of%20BS%20jo%20(TLWRW5KD).md) — Soffia, Magdalena and Wood, Alex J. and Burchell, Brendan, 2022
-- [Alternation](notes/A/Alternation%20(8U98DNCL).md) — Ashok K. Chandra and Dexter C. Kozen and Larry J. Stockmeyer, 1981
 - [Alternation](notes/A/Alternation%20(SWT8YLDV).md) — Ashok K. Chandra and Dexter C. Kozen and Larry J. Stockmeyer, 1981
 - [Amazon.com recommendations: Item-to-item collaborative filtering](notes/A/Amazon.com%20recommendations-%20Item-to-item%20collaborative%20filtering%20(9NEUZGN8).md) — Linden, Greg and Smith, Brent and York, Jeremy, 2003
 - [Amazon.com recommendations: Item-to-item collaborative filtering](notes/A/Amazon.com%20recommendations-%20Item-to-item%20collaborative%20filtering%20(FN2YXBGF).md) — Linden, Greg and Smith, Brent and York, Jeremy, 2003
@@ -280,14 +279,12 @@
 - [On Happiness and Human Potentials: A Review of Research on Hedonic and Eudaimonic Well-Being](notes/O/On%20Happiness%20and%20Human%20Potentials-%20A%20Review%20of%20Research%20on%20Hedonic%20and%20Eudaimoni%20(3ZYMB7DW).md) — Ryan, Richard M. and Deci, Edward L., 2001
 - [On Happiness and Human Potentials: A Review of Research on Hedonic and Eudaimonic Well-Being](notes/O/On%20Happiness%20and%20Human%20Potentials-%20A%20Review%20of%20Research%20on%20Hedonic%20and%20Eudaimoni%20(IZBMJ8JN).md) — Ryan, Richard M. and Deci, Edward L., 2001
 - [On the Robustness of Interpretability Methods](notes/O/On%20the%20Robustness%20of%20Interpretability%20Methods%20(HRXULTZW).md) — Alvarez-Melis, David and Jaakkola, Tommi S., 2021
-- [On the Robustness of Interpretability Methods](notes/O/On%20the%20Robustness%20of%20Interpretability%20Methods%20(HTTDU9SY).md) — Alvarez-Melis, David and Jaakkola, Tommi S., 2021
 - [Personalized Explanations for Machine Learning: A Conceptualization](notes/P/Personalized%20Explanations%20for%20Machine%20Learning-%20A%20Conceptualization%20(IJI8LMAQ).md) — Schneider, Jan and Vlachos, Michalis, 2019
 - [Personalized Explanations for Machine Learning: A Conceptualization](notes/P/Personalized%20Explanations%20for%20Machine%20Learning-%20A%20Conceptualization%20(JUWVHMMW).md) — Schneider, Jan and Vlachos, Michalis, 2019
 - [Police prédictive: un cadre et une nécessaire transparence](notes/P/Police%20pr%C3%A9dictive-%20un%20cadre%20et%20une%20n%C3%A9cessaire%20transparence%20(G8MR6XYQ).md) — Pons, Camille, 2019
 - [Police prédictive: un cadre et une nécessaire transparence](notes/P/Police%20pr%C3%A9dictive-%20un%20cadre%20et%20une%20n%C3%A9cessaire%20transparence%20(R8V727WS).md) — Pons, Camille, 2019
 - [Predictive Policing: The Role of Crime Forecasting in Law Enforcement Operations](notes/P/Predictive%20Policing-%20The%20Role%20of%20Crime%20Forecasting%20in%20Law%20Enforcement%20Operations%20(LIHPQL6D).md) — Perry, Walter L. and McInnis, Brian and Price, Carter C. and Smith, Susan and Hollywood, John S., 2013
 - [Predictive Policing: The Role of Crime Forecasting in Law Enforcement Operations](notes/P/Predictive%20Policing-%20The%20Role%20of%20Crime%20Forecasting%20in%20Law%20Enforcement%20Operations%20(YPCYHAF9).md) — Perry, Walter L. and McInnis, Brian and Price, Carter C. and Smith, Susan and Hollywood, John S., 2013
-- [Publications Manual](notes/P/Publications%20Manual%20(6TGBYIKT).md) — American Psychological Association, 1983
 - [Publications Manual](notes/P/Publications%20Manual%20(T7427JUZ).md) — American Psychological Association, 1983
 - [Quand prédire, c'est gérer. La police prédictive aux États-Unis](notes/Q/Quand%20pr%C3%A9dire%2C%20c'est%20g%C3%A9rer.%20La%20police%20pr%C3%A9dictive%20aux%20%C3%89tats-Unis%20(DQN7R6HE).md) — Benbouzid, Bilel, 2018
 - [Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt \& Predict Paradigm (P5)](notes/R/Recommendation%20as%20Language%20Processing%20(RLP)-%20A%20Unified%20Pretrain%2C%20Personalized%20Pr%20(GD7X4PRA).md) — Geng, Xingcan and Chen, Yihong and Yuan, Fajie and He, Xiang-Nan and Zhang, Kun-He and Ren, Zhaochun and Chua, Tat-Seng, 2022
@@ -340,8 +337,6 @@
 - [The Concept of Bureaucracy by Max Weber](notes/T/The%20Concept%20of%20Bureaucracy%20by%20Max%20Weber%20(K2SUUDB8).md) — Serpa, Sandro and Ferreira, Carlos Miguel, 2019
 - [The Concept of Bureaucracy by Max Weber](notes/T/The%20Concept%20of%20Bureaucracy%20by%20Max%20Weber%20(L57ULZQQ).md) — Serpa, Sandro and Ferreira, Carlos Miguel, 2019
 - [The Concept of Bureaucracy by Max Weber](notes/T/The%20Concept%20of%20Bureaucracy%20by%20Max%20Weber%20(YT94JSKN).md) — Serpa, Sandro and Ferreira, Carlos Miguel, 2019
-- [The Dutch childcare allowance scandal: A case study of algorithmic discrimination](notes/T/The%20Dutch%20childcare%20allowance%20scandal-%20A%20case%20study%20of%20algorithmic%20discriminatio%20(3ER3SZNP).md) — Alrefai, A. and Van der Meulen, R. and Kunneman, M. and Van der Zee, T., 2025
-- [The Dutch childcare allowance scandal: A case study of algorithmic discrimination](notes/T/The%20Dutch%20childcare%20allowance%20scandal-%20A%20case%20study%20of%20algorithmic%20discriminatio%20(ZTVSPPQ4).md) — Alrefai, A. and Van der Meulen, R. and Kunneman, M. and Van der Zee, T., 2025
 - [The EU AI Act](notes/T/The%20EU%20AI%20Act%20(HFAVAA9Q).md) — ArtificialIntelligenceAct.eu, 2024
 - [The EU AI Act](notes/T/The%20EU%20AI%20Act%20(HQXX8Q5K).md) — Hugging Face, 2024
 - [The EU AI Act](notes/T/The%20EU%20AI%20Act%20(IZ9YFAGQ).md) — Hugging Face, 2024
@@ -373,11 +368,8 @@
 - [The human touch: The importance of human discretion in an automated world](notes/T/The%20human%20touch-%20The%20importance%20of%20human%20discretion%20in%20an%20automated%20world%20(KGP5JMMU).md) — Bullock, Justin B., 2022
 - [The real privacy problem](notes/T/The%20real%20privacy%20problem%20(LBRU2THP).md) — Morozov, Evgeny, 2013
 - [The real privacy problem](notes/T/The%20real%20privacy%20problem%20(ZYX6ZM8J).md) — Morozov, Evgeny, 2013
-- [The role of human discretion in automated decision-making: A case study of the Dutch childcare allowance scandal](notes/T/The%20role%20of%20human%20discretion%20in%20automated%20decision-making-%20A%20case%20study%20of%20the%20D%20(942VI2EI).md) — Nagtegaal, F. M. and van de Wetering, R. and Klievink, B., 2025
-- [The role of human discretion in automated decision-making: A case study of the Dutch childcare allowance scandal](notes/T/The%20role%20of%20human%20discretion%20in%20automated%20decision-making-%20A%20case%20study%20of%20the%20D%20(RF7TB6WS).md) — Nagtegaal, F. M. and van de Wetering, R. and Klievink, B., 2025
 - [The seven tools of causal inference, with reflections on machine learning](notes/T/The%20seven%20tools%20of%20causal%20inference%2C%20with%20reflections%20on%20machine%20learning%20(L7R25M8L).md) — Pearl, Judea, 2019
 - [The seven tools of causal inference, with reflections on machine learning](notes/T/The%20seven%20tools%20of%20causal%20inference%2C%20with%20reflections%20on%20machine%20learning%20(PPHDXQNH).md) — Pearl, Judea, 2019
-- [The toeslagenaffaire (Dutch Childcare Allowance Scandal)](notes/T/The%20toeslagenaffaire%20(Dutch%20Childcare%20Allowance%20Scandal)%20(E9EB6QDE).md) — TaxAdmin.ai, 2025
 - [The toeslagenaffaire (Dutch Childcare Allowance Scandal)](notes/T/The%20toeslagenaffaire%20(Dutch%20Childcare%20Allowance%20Scandal)%20(MDDQY2KU).md) — TaxAdmin.ai, 2025
 - [The {Biosphere} Code](notes/T/The%20%7BBiosphere%7D%20Code%20(UZL6GXA6).md) — 2015
 - [The {Biosphere} Code](notes/T/The%20%7BBiosphere%7D%20Code%20(VG7U78DY).md) — 2015

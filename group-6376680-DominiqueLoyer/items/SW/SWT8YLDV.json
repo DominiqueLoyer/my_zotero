@@ -5,13 +5,17 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T22:01:25Z",
 			"itemType": "attachment",
 			"key": "ILNJXHVZ",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:19:09 p.m.</p>",
 			"parentItem": "SWT8YLDV",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/3FU7D68D"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Chandra-81-3129fa248c5781c3ba7dce4db3ce27eb"
@@ -59,11 +63,15 @@
 		],
 		"date": "1981",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:01:25Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "SWT8YLDV",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/8U98DNCL"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"
