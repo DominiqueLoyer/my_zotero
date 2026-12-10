@@ -5,13 +5,17 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T21:59:53Z",
 			"itemType": "attachment",
 			"key": "D4YSFS7J",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:18:51 p.m.</p>",
 			"parentItem": "ICAFE75L",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/X7U3KNPZ"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Brayne2019Big-3129fa248c57813ebcb3c74b4fe25aca"
@@ -59,11 +63,15 @@
 		],
 		"date": "2019",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T21:59:53Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "ICAFE75L",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/8Y9TTE6Q"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

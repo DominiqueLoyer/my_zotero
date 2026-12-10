@@ -1,15 +1,51 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-01-08T20:35:55Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:19:41Z",
+			"dateModified": "2026-12-10T22:00:03Z",
+			"itemType": "attachment",
+			"key": "F7T6ZSUY",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-09, 4:51:41 p.m.</p>",
+			"parentItem": "GPUUWYKU",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Wachter2017-2e29fa248c578196af6bed372d144d04"
+		},
+		{
 			"accessDate": "2026-02-25T22:15:40Z",
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T22:00:03Z",
 			"itemType": "attachment",
 			"key": "M888ZF22",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:15:40 p.m.</p>",
+			"parentItem": "GPUUWYKU",
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/XWAVLZXN"
+				]
+			},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Wachter2017Counterfactual-3129fa248c5781258701d72b5e1e4131"
+		},
+		{
+			"accessDate": "2026-02-25T22:15:40Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-03-08T21:46:46Z",
+			"dateModified": "2026-12-10T22:00:03Z",
+			"itemType": "attachment",
+			"key": "XRCQA5KK",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-26, 5:36:37 p.m.</p>",
 			"parentItem": "GPUUWYKU",
 			"relations": {},
 			"tags": [],
@@ -24,6 +60,28 @@
 				"contentType": null,
 				"filename": null,
 				"files": [],
+				"key": "F7T6ZSUY",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Wachter2017-2e29fa248c578196af6bed372d144d04"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "XRCQA5KK",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Wachter2017Counterfactual-3129fa248c5781258701d72b5e1e4131"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
 				"key": "M888ZF22",
 				"linkMode": "linked_url",
 				"status": "no-file",
@@ -32,7 +90,9 @@
 			}
 		],
 		"collections": [
-			"9401_bibtex_all_250226"
+			"9401_bibtex_all_250226",
+			"_ALL_CIT_140326/9401_ic_/PDFs",
+			"references_dic9401"
 		],
 		"creators": [
 			"Wachter, Sandra and Mittelstadt, Brent and Russell, Chris"
@@ -47,9 +107,11 @@
 	},
 	"zotero": {
 		"DOI": "10.2139/ssrn.3063289",
-		"citationKey": "wachtersandraandmittelstadtbrentandrussellchrisCounterfactualExplanationsOpening2017a",
+		"citationKey": "wachtersandraandmittelstadtbrentandrussellchrisCounterfactualExplanationsOpening2017",
 		"collections": [
-			"KRMD3KDT"
+			"HXLA8A4T",
+			"KRMD3KDT",
+			"QWNSFW73"
 		],
 		"creators": [
 			{
@@ -59,14 +121,24 @@
 		],
 		"date": "2017",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:00:03Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "GPUUWYKU",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/AR7MAGXC",
+				"http://zotero.org/groups/6376680/items/FGQXWXL2",
+				"http://zotero.org/groups/6376680/items/TVDHM6K5"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"
+			},
+			{
+				"tag": "⛔ No DOI found",
+				"type": 1
 			}
 		],
 		"title": "Counterfactual explanations without opening the black box: Automated decisions and the GDPR"

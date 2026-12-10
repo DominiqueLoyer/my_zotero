@@ -1,17 +1,53 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-02-25T22:19:48Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-03-08T21:46:58Z",
+			"dateModified": "2026-12-10T22:00:48Z",
+			"itemType": "attachment",
+			"key": "NZAYS8WA",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-26, 5:42:18 p.m.</p>",
+			"parentItem": "WWQVTRR8",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Pariser2011The-3129fa248c5781578569d60dac2d1b25"
+		},
+		{
+			"accessDate": "2026-02-25T22:16:45Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-03-08T21:46:46Z",
+			"dateModified": "2026-12-10T22:00:48Z",
+			"itemType": "attachment",
+			"key": "YZLEY979",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-26, 5:38:20 p.m.</p>",
+			"parentItem": "WWQVTRR8",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Pariser2011The-3129fa248c57811ca4e0f7a2ea3f4f65"
+		},
+		{
 			"accessDate": "2026-02-25T22:16:45Z",
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T22:00:48Z",
 			"itemType": "attachment",
 			"key": "ZMIV4SNE",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:16:45 p.m.</p>",
 			"parentItem": "WWQVTRR8",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/P5VGTN34"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Pariser2011The-3129fa248c57811ca4e0f7a2ea3f4f65"
@@ -19,6 +55,28 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "NZAYS8WA",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Pariser2011The-3129fa248c5781578569d60dac2d1b25"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "YZLEY979",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Pariser2011The-3129fa248c57811ca4e0f7a2ea3f4f65"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -59,11 +117,17 @@
 		],
 		"date": "2011",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:00:48Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "WWQVTRR8",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/4P683W72",
+				"http://zotero.org/groups/6376680/items/9HMKV7YM",
+				"http://zotero.org/groups/6376680/items/M4GY9ZDT"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

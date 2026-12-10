@@ -1,6 +1,6 @@
 # DominiqueLoyer
 
-971 item(s) in 52 collection(s).
+926 item(s) in 52 collection(s).
 
 ## (No collection)
 
@@ -127,15 +127,12 @@
 - [Artificial intelligence, discretion, and bureaucracy](notes/A/Artificial%20intelligence%2C%20discretion%2C%20and%20bureaucracy%20(ELAU8MKA).md) — Bullock, Justin B., 2019
 - [Auditing algorithms: the existing landscape, role of regulators and future outlook](notes/A/Auditing%20algorithms-%20the%20existing%20landscape%2C%20role%20of%20regulators%20and%20future%20outlo%20(Q5MVDVMN).md) — UK DRCF, 2021
 - [Auditing algorithms: the existing landscape, role of regulators and future outlook](notes/A/Auditing%20algorithms-%20the%20existing%20landscape%2C%20role%20of%20regulators%20and%20future%20outlo%20(R7G4I8G5).md) — UK DRCF, 2021
-- [Autorec: Autoencoders meet collaborative filtering](notes/A/Autorec-%20Autoencoders%20meet%20collaborative%20filtering%20(6CM3LJQM).md) — Sedhain, Suvash and Menon, Aditya Krishna and Sanner, Scott and Xie, Lexing, 2018
 - [Autorec: Autoencoders meet collaborative filtering](notes/A/Autorec-%20Autoencoders%20meet%20collaborative%20filtering%20(MM67EFGJ).md) — Sedhain, Suvash and Menon, Aditya Krishna and Sanner, Scott and Xie, Lexing, 2018
 - [Being accurate is not enough: how accuracy metrics have hurt recommender systems](notes/B/Being%20accurate%20is%20not%20enough-%20how%20accuracy%20metrics%20have%20hurt%20recommender%20systems%20(2D69HI6K).md) — McNee, Sean M. and Riedl, John and Konstan, Joseph A., 2016
 - [Being accurate is not enough: how accuracy metrics have hurt recommender systems](notes/B/Being%20accurate%20is%20not%20enough-%20how%20accuracy%20metrics%20have%20hurt%20recommender%20systems%20(JEU8FVQ4).md) — McNee, Sean M. and Riedl, John and Konstan, Joseph A., 2016
 - [Bias and Debias in Recommender System: A Survey and Future Directions](notes/B/Bias%20and%20Debias%20in%20Recommender%20System-%20A%20Survey%20and%20Future%20Directions%20(8WS4WDIJ).md) — Chen, Jiancan and Dong, Haoru and Wang, Xiang and Feng, Fuli and Wang, Meng and He, Xiangnan, 2023
 - [Bias and Debias in Recommender System: A Survey and Future Directions](notes/B/Bias%20and%20Debias%20in%20Recommender%20System-%20A%20Survey%20and%20Future%20Directions%20(RH7NFJMD).md) — Chen, Jiancan and Dong, Haoru and Wang, Xiang and Feng, Fuli and Wang, Meng and He, Xiangnan, 2023
 - [Bias bounty hunters find that Twitter’s image-cropping algorithm is biased](notes/B/Bias%20bounty%20hunters%20find%20that%20Twitter%E2%80%99s%20image-cropping%20algorithm%20is%20biased%20(ANTPXKA5).md) — Wagner, Patrick, 2021
-- [Bias bounty hunters find that Twitter’s image-cropping algorithm is biased](notes/B/Bias%20bounty%20hunters%20find%20that%20Twitter%E2%80%99s%20image-cropping%20algorithm%20is%20biased%20(V79HZCYS).md) — Wagner, Patrick, 2021
-- [Big data surveillance: The case of policing](notes/B/Big%20data%20surveillance-%20The%20case%20of%20policing%20(8Y9TTE6Q).md) — Brayne, Sarah, 2019
 - [Big data surveillance: The case of policing](notes/B/Big%20data%20surveillance-%20The%20case%20of%20policing%20(ICAFE75L).md) — Brayne, Sarah, 2019
 - [Bullshit Jobs](notes/B/Bullshit%20Jobs%20(27Z8BF5W).md) — Graeber, David, 2018
 - [Bureaucratic Structure and Personality](notes/B/Bureaucratic%20Structure%20and%20Personality%20(3GN9VURQ).md) — Merton, Robert K., 1940
@@ -144,7 +141,6 @@
 - [Bureaucratic Structure and Personality](notes/B/Bureaucratic%20Structure%20and%20Personality%20(CSRPSE3A).md) — Merton, Robert K., 1940
 - [Bureaucratie. L'utopie des r{\`e}gles](notes/B/Bureaucratie.%20L'utopie%20des%20r%7B-%60e%7Dgles%20(6S5R39R6).md) — Graeber, David, 2015
 - [Bureaucratie. L'utopie des r{\`e}gles](notes/B/Bureaucratie.%20L'utopie%20des%20r%7B-%60e%7Dgles%20(ANF2E26C).md) — Graeber, David, 2015
-- [Bureaucratie. L'utopie des règles](notes/B/Bureaucratie.%20L'utopie%20des%20r%C3%A8gles%20(SA6RUYHI).md) — Graeber, David, 2015
 - [Bureaucratie. L'utopie des règles](notes/B/Bureaucratie.%20L'utopie%20des%20r%C3%A8gles%20(XB6KCHH3).md) — Graeber, David, 2015
 - [Causal AI Lab](notes/C/Causal%20AI%20Lab%20(5J7ZCZS2).md) — Bareinboim, Elias, 2024
 - [Causal AI Lab](notes/C/Causal%20AI%20Lab%20(W6K7VSVA).md) — Bareinboim, Elias, 2024
@@ -153,23 +149,16 @@
 - [Causality: Models, Reasoning and Inference](notes/C/Causality-%20Models%2C%20Reasoning%20and%20Inference%20(RX7BE6R4).md) — Pearl, Judea, 2005
 - [Causality: Models, Reasoning and Inference](notes/C/Causality-%20Models%2C%20Reasoning%20and%20Inference%20(ZXZG65DR).md) — Pearl, Judea, 2005
 - [Cogito ergo es](notes/C/Cogito%20ergo%20es%20(6A9ZW7DK).md) — Loyer, Dominique, 1971
-- [Cogito ergo es](notes/C/Cogito%20ergo%20es%20(H5HH7AJ6).md) — Loyer, Dominique, 1971
-- [Collective Constitutional AI: A new approach to AI alignment](notes/C/Collective%20Constitutional%20AI-%20A%20new%20approach%20to%20AI%20alignment%20(34Y4E6ZT).md) — NCDD, 2022
 - [Collective Constitutional AI: A new approach to AI alignment](notes/C/Collective%20Constitutional%20AI-%20A%20new%20approach%20to%20AI%20alignment%20(NVMFUBTC).md) — NCDD, 2022
 - [Concept Bottleneck Models](notes/C/Concept%20Bottleneck%20Models%20(LJZ33MA5).md) — Koh, Pang Wei and Nguyen, Thao and Tang, Yew Siang and Mussmann, Stephen and Pierson, Emma and Kim, Been and Liang, Percy, 2023
 - [Concept Bottleneck Models](notes/C/Concept%20Bottleneck%20Models%20(ZE6E8MUP).md) — Koh, Pang Wei and Nguyen, Thao and Tang, Yew Siang and Mussmann, Stephen and Pierson, Emma and Kim, Been and Liang, Percy, 2023
 - [Counterfactual Explanations for Machine Learning: A Review](notes/C/Counterfactual%20Explanations%20for%20Machine%20Learning-%20A%20Review%20(F7GPZXDX).md) — Verma, Sahil and Dickerson, John and Hines, Keegan, 2024
 - [Counterfactual Explanations for Machine Learning: A Review](notes/C/Counterfactual%20Explanations%20for%20Machine%20Learning-%20A%20Review%20(KG4DYEKW).md) — Verma, Sahil and Dickerson, John and Hines, Keegan, 2024
 - [Counterfactual explanations without opening the black box: Automated decisions and the GDPR](notes/C/Counterfactual%20explanations%20without%20opening%20the%20black%20box-%20Automated%20decisions%20a%20(GPUUWYKU).md) — Wachter, Sandra and Mittelstadt, Brent and Russell, Chris, 2017
-- [Counterfactual explanations without opening the black box: Automated decisions and the GDPR](notes/C/Counterfactual%20explanations%20without%20opening%20the%20black%20box-%20Automated%20decisions%20a%20(TVDHM6K5).md) — Wachter, Sandra and Mittelstadt, Brent and Russell, Chris, 2017
-- [Das Prinzip Verantwortung. Versuch einer Ethik f{\"u}r die technologische Zivilisation](notes/D/Das%20Prinzip%20Verantwortung.%20Versuch%20einer%20Ethik%20f%7B--u%7Dr%20die%20technologische%20Zivili%20(RQ6MNQCC).md) — Jonas, Hans, 2021
-- [Das Prinzip Verantwortung. Versuch einer Ethik f{\"u}r die technologische Zivilisation](notes/D/Das%20Prinzip%20Verantwortung.%20Versuch%20einer%20Ethik%20f%7B--u%7Dr%20die%20technologische%20Zivili%20(RY2WV4GC).md) — Jonas, Hans, 2021
-- [Das Prinzip Verantwortung. Versuch einer Ethik für die technologische Zivilisation](notes/D/Das%20Prinzip%20Verantwortung.%20Versuch%20einer%20Ethik%20f%C3%BCr%20die%20technologische%20Zivilisati%20(FK2VBFJT).md) — Jonas, Hans, 2021
 - [Das Prinzip Verantwortung. Versuch einer Ethik für die technologische Zivilisation](notes/D/Das%20Prinzip%20Verantwortung.%20Versuch%20einer%20Ethik%20f%C3%BCr%20die%20technologische%20Zivilisati%20(WN7K2VLD).md) — Jonas, Hans, 2021
 - [Data Poisoning: The New Frontier of AI-Powered Cyber Attacks](notes/D/Data%20Poisoning-%20The%20New%20Frontier%20of%20AI-Powered%20Cyber%20Attacks%20(67K99MYZ).md) — Topbots, 2023
 - [Data Poisoning: The New Frontier of AI-Powered Cyber Attacks](notes/D/Data%20Poisoning-%20The%20New%20Frontier%20of%20AI-Powered%20Cyber%20Attacks%20(DINGB7FX).md) — Topbots, 2023
 - [Data poisoning attacks explained](notes/D/Data%20poisoning%20attacks%20explained%20(TZSNZ86N).md) — Wiz, 2018
-- [Data poisoning attacks explained](notes/D/Data%20poisoning%20attacks%20explained%20(U3TU7VR7).md) — Wiz, 2018
 - [Deep Neural Networks for YouTube Recommendations](notes/D/Deep%20Neural%20Networks%20for%20YouTube%20Recommendations%20(2KJP2YSN).md) — Covington, Paul and Adams, Jay and Sargin, Emre, 2016
 - [Deep Neural Networks for YouTube Recommendations](notes/D/Deep%20Neural%20Networks%20for%20YouTube%20Recommendations%20(THGCM4ZR).md) — Covington, Paul and Adams, Jay and Sargin, Emre, 2016
 - [Deep learning based recommender system: A survey and new perspectives](notes/D/Deep%20learning%20based%20recommender%20system-%20A%20survey%20and%20new%20perspectives%20(ADJMHET7).md) — Zhang, Shuai and Yao, Lina and Sun, Aixin and Tay, Yi, 2020
@@ -181,31 +170,20 @@
 - [Digital Weberianism: Bureaucracy, Information, and the Techno-rationality of Neoliberal Capitalism](notes/D/Digital%20Weberianism-%20Bureaucracy%2C%20Information%2C%20and%20the%20Techno-rationality%20of%20Neo%20(4XYVB4K6).md) — Muellerleile, Chris and Robertson, Susan L., 2018
 - [Digital Weberianism: Bureaucracy, Information, and the Techno-rationality of Neoliberal Capitalism](notes/D/Digital%20Weberianism-%20Bureaucracy%2C%20Information%2C%20and%20the%20Techno-rationality%20of%20Neo%20(XV68YP6S).md) — Muellerleile, Chris and Robertson, Susan L., 2018
 - [Discours de la méthode pour bien conduire sa raison et chercher la vérité dans les sciences](notes/D/Discours%20de%20la%20m%C3%A9thode%20pour%20bien%20conduire%20sa%20raison%20et%20chercher%20la%20v%C3%A9rit%C3%A9%20dans%20l%20(G4CMF954).md) — Descartes, René, 2020
-- [Discours de la méthode pour bien conduire sa raison et chercher la vérité dans les sciences](notes/D/Discours%20de%20la%20m%C3%A9thode%20pour%20bien%20conduire%20sa%20raison%20et%20chercher%20la%20v%C3%A9rit%C3%A9%20dans%20l%20(MMGW8ZQ6).md) — Descartes, René, 2020
-- [Discrimination, artificial intelligence, and algorithmic decision-making](notes/D/Discrimination%2C%20artificial%20intelligence%2C%20and%20algorithmic%20decision-making%20(BD882YYV).md) — Zuiderveen Borgesius, Frederik and others, 2016
 - [Discrimination, artificial intelligence, and algorithmic decision-making](notes/D/Discrimination%2C%20artificial%20intelligence%2C%20and%20algorithmic%20decision-making%20(MDDVZJ2S).md) — Zuiderveen Borgesius, Frederik and others, 2016
 - [D{\'e}claration de Montr{\'e}al pour un d{\'e}veloppement responsable de l'intelligence artificielle](notes/D/D%7B-'e%7Dclaration%20de%20Montr%7B-'e%7Dal%20pour%20un%20d%7B-'e%7Dveloppement%20responsable%20de%20l'intel%20(3EI5XK9W).md) — Universit{\'e} de Montr{\'e}al, 2020
 - [D{\'e}claration de Montr{\'e}al pour un d{\'e}veloppement responsable de l'intelligence artificielle](notes/D/D%7B-'e%7Dclaration%20de%20Montr%7B-'e%7Dal%20pour%20un%20d%7B-'e%7Dveloppement%20responsable%20de%20l'intel%20(6YVEY7E5).md) — Universit{\'e} de Montr{\'e}al, 2020
 - [Déclaration de Montréal pour un développement responsable de l'intelligence artificielle](notes/D/D%C3%A9claration%20de%20Montr%C3%A9al%20pour%20un%20d%C3%A9veloppement%20responsable%20de%20l'intelligence%20arti%20(76APQ662).md) — Université de Montréal, 2024
-- [Déclaration de Montréal pour un développement responsable de l'intelligence artificielle](notes/D/D%C3%A9claration%20de%20Montr%C3%A9al%20pour%20un%20d%C3%A9veloppement%20responsable%20de%20l'intelligence%20arti%20(92MTYEPV).md) — Université de Montréal, 2024
 - [EU AI Act Criticism: Key Risks, Challenges \& Industry Concern](notes/E/EU%20AI%20Act%20Criticism-%20Key%20Risks%2C%20Challenges%20-%26%20Industry%20Concern%20(8IZERSJW).md) — Symbio6, 2024
 - [EU AI Act Criticism: Key Risks, Challenges \& Industry Concern](notes/E/EU%20AI%20Act%20Criticism-%20Key%20Risks%2C%20Challenges%20-%26%20Industry%20Concern%20(RB7EFAB4).md) — Symbio6, 2024
 - [EU AI Act: first regulation on artificial intelligence](notes/E/EU%20AI%20Act-%20first%20regulation%20on%20artificial%20intelligence%20(I72W64JI).md) — European Parliament, 2023
 - [EU AI Act: first regulation on artificial intelligence](notes/E/EU%20AI%20Act-%20first%20regulation%20on%20artificial%20intelligence%20(PWW9RCAF).md) — European Parliament, 2023
 - [Economy and Society: An Outline of Interpretive Sociology](notes/E/Economy%20and%20Society-%20An%20Outline%20of%20Interpretive%20Sociology%20(8M3AZGLL).md) — Weber, Max, 2002
-- [Economy and Society: An Outline of Interpretive Sociology](notes/E/Economy%20and%20Society-%20An%20Outline%20of%20Interpretive%20Sociology%20(C2274MFR).md) — Weber, Max, 2002
-- [Economy and Society: An Outline of Interpretive Sociology](notes/E/Economy%20and%20Society-%20An%20Outline%20of%20Interpretive%20Sociology%20(TPIW4HKC).md) — Weber, Max, 2002
-- [Economy and Society: An Outline of Interpretive Sociology](notes/E/Economy%20and%20Society-%20An%20Outline%20of%20Interpretive%20Sociology%20(VJIYNW9H).md) — Weber, Max, 2002
-- [Embedding-based News Recommendation for Millions of Users](notes/E/Embedding-based%20News%20Recommendation%20for%20Millions%20of%20Users%20(ILLISPXU).md) — Okura, Shumpei and Tagami, Yuki and Ono, Shota and Tajima, Akira, 2017
 - [Embedding-based News Recommendation for Millions of Users](notes/E/Embedding-based%20News%20Recommendation%20for%20Millions%20of%20Users%20(NAMTRJUM).md) — Okura, Shumpei and Tagami, Yuki and Ono, Shota and Tajima, Akira, 2017
 - [Empirical analysis of predictive algorithms for collaborative filtering](notes/E/Empirical%20analysis%20of%20predictive%20algorithms%20for%20collaborative%20filtering%20(HGAESYDE).md) — Breese, John S. and Heckerman, David and Kadie, Carl, 2002
-- [Empirical analysis of predictive algorithms for collaborative filtering](notes/E/Empirical%20analysis%20of%20predictive%20algorithms%20for%20collaborative%20filtering%20(KS79FP77).md) — Breese, John S. and Heckerman, David and Kadie, Carl, 2002
 - [Eudaimonia and hedonia: Psychological well-being as conceptually related but distinct](notes/E/Eudaimonia%20and%20hedonia-%20Psychological%20well-being%20as%20conceptually%20related%20but%20dis%20(AS75DXZI).md) — Huta, Veronica, 2013
-- [Eudaimonia and hedonia: Psychological well-being as conceptually related but distinct](notes/E/Eudaimonia%20and%20hedonia-%20Psychological%20well-being%20as%20conceptually%20related%20but%20dis%20(YMINI3K6).md) — Huta, Veronica, 2013
 - [Evaluating collaborative filtering recommender systems](notes/E/Evaluating%20collaborative%20filtering%20recommender%20systems%20(ANPXAGPJ).md) — Herlocker, Jonathan L. and Konstan, Joseph A. and Terveen, Loren G. and Riedl, John T., 2004
-- [Evaluating collaborative filtering recommender systems](notes/E/Evaluating%20collaborative%20filtering%20recommender%20systems%20(UQ4XAX7F).md) — Herlocker, Jonathan L. and Konstan, Joseph A. and Terveen, Loren G. and Riedl, John T., 2004
 - [Evaluating robustness of neural networks with mixed integer programming](notes/E/Evaluating%20robustness%20of%20neural%20networks%20with%20mixed%20integer%20programming%20(56XM7Z6J).md) — Tjeng, Vincent and Xiao, Kai Y. and Tedrake, Russ, 2025
-- [Evaluating robustness of neural networks with mixed integer programming](notes/E/Evaluating%20robustness%20of%20neural%20networks%20with%20mixed%20integer%20programming%20(RGXPNLNX).md) — Tjeng, Vincent and Xiao, Kai Y. and Tedrake, Russ, 2025
 - [Evolution and Challenges in Recommender Systems](notes/E/Evolution%20and%20Challenges%20in%20Recommender%20Systems%20(MP8JPTZI).md) — Ekstrand, Michael D. and others, 2025
 - [Evolution and Challenges in Recommender Systems](notes/E/Evolution%20and%20Challenges%20in%20Recommender%20Systems%20(ZDEZJG67).md) — Ekstrand, Michael D. and others, 2025
 - [Explainable AI for Transformers: A Survey](notes/E/Explainable%20AI%20for%20Transformers-%20A%20Survey%20(NM5XCNX3).md) — Zhao, Yilong and Zhang, Ziqi and Liu, Yang and Liu, Zhaoning and Zhang, Yifei and Zhang, Jian, 2024
@@ -217,7 +195,6 @@
 - [Explainable AI in the financial sector: a legal perspective](notes/E/Explainable%20AI%20in%20the%20financial%20sector-%20a%20legal%20perspective%20(KSM9WPDJ).md) — Grynbaum, Luc and G'sell, Florence, 2022
 - [Explainable AI in the financial sector: a legal perspective](notes/E/Explainable%20AI%20in%20the%20financial%20sector-%20a%20legal%20perspective%20(R4B8JAJI).md) — Grynbaum, Luc and G'sell, Florence, 2022
 - [Explainable AI: A Survey of the State-of-the-Art in Natural Language Generation](notes/E/Explainable%20AI-%20A%20Survey%20of%20the%20State-of-the-Art%20in%20Natural%20Language%20Generation%20(IFZVBWP3).md) — Norori, Nelson and Hu, Qiyang and Aellen, Florian and Cieliebak, Mark and Senn, E., 2019
-- [Explainable AI: A Survey of the State-of-the-Art in Natural Language Generation](notes/E/Explainable%20AI-%20A%20Survey%20of%20the%20State-of-the-Art%20in%20Natural%20Language%20Generation%20(KVENLZ6P).md) — Norori, Nelson and Hu, Qiyang and Aellen, Florian and Cieliebak, Mark and Senn, E., 2019
 - [Explainable AI: A review of the state-of-the-art and a research agenda](notes/E/Explainable%20AI-%20A%20review%20of%20the%20state-of-the-art%20and%20a%20research%20agenda%20(9T7932KU).md) — Meske, Christian and Bunde, Eric and Schneider, Jan and Gnewuch, Ulrike, 2025
 - [Explainable AI: A review of the state-of-the-art and a research agenda](notes/E/Explainable%20AI-%20A%20review%20of%20the%20state-of-the-art%20and%20a%20research%20agenda%20(N5KJRUID).md) — Meske, Christian and Bunde, Eric and Schneider, Jan and Gnewuch, Ulrike, 2025
 - [Explainable Generative AI (GenXAI): A Survey, Conceptualization, and Research Agenda](notes/E/Explainable%20Generative%20AI%20(GenXAI)-%20A%20Survey%2C%20Conceptualization%2C%20and%20Research%20Ag%20(HGUWBVXV).md) — Schneider, Jan and Vlachos, Michalis, 2024
@@ -229,7 +206,6 @@
 - [Facing the cold start problem in recommender systems](notes/F/Facing%20the%20cold%20start%20problem%20in%20recommender%20systems%20(6L42GDQN).md) — Lika, Blerina and Kolomvatsos, Kostas and Hadjiefthymiades, Stathes, 2014
 - [Facing the cold start problem in recommender systems](notes/F/Facing%20the%20cold%20start%20problem%20in%20recommender%20systems%20(FXXDHU4E).md) — Lika, Blerina and Kolomvatsos, Kostas and Hadjiefthymiades, Stathes, 2014
 - [Foundational Models for Recommender Systems](notes/F/Foundational%20Models%20for%20Recommender%20Systems%20(CHDS8DZT).md) — Sanner, Scott and Wu, Ga and Bu, Jia and Coates, Martin, 2023
-- [Foundational Models for Recommender Systems](notes/F/Foundational%20Models%20for%20Recommender%20Systems%20(TG4K2X6R).md) — Sanner, Scott and Wu, Ga and Bu, Jia and Coates, Martin, 2023
 - [GPT-4 Technical Report](notes/G/GPT-4%20Technical%20Report%20(M2NFZ63I).md) — Achiam, Josh and Adler, Steven and Agarwal, Sandhini and Ahmad, Lama and Akkaya, Ilge and Aleman, Florencia Leoni and Almeida, Diogo and Altenschmidt, Janko and Altman, Sam and An, Shyamal and others, 2024
 - [GPT-4 Technical Report](notes/G/GPT-4%20Technical%20Report%20(WNATWFVR).md) — Achiam, Josh and Adler, Steven and Agarwal, Sandhini and Ahmad, Lama and Akkaya, Ilge and Aleman, Florencia Leoni and Almeida, Diogo and Altenschmidt, Janko and Altman, Sam and An, Shyamal and others, 2024
 - [Government by Algorithm: Artificial Intelligence in Federal Administrative Agencies](notes/G/Government%20by%20Algorithm-%20Artificial%20Intelligence%20in%20Federal%20Administrative%20Agenc%20(BJID82EI).md) — Engstrom, David Freeman and Ho, Daniel E. and Sharkey, Catherine M. and Cuéllar, Mariano-Florentino, 2020
@@ -378,9 +354,6 @@
 - [The EU AI Act](notes/T/The%20EU%20AI%20Act%20(XC2GEHYM).md) — ArtificialIntelligenceAct.eu, 2024
 - [The EU AI Act: A Practical Guide for Businesses](notes/T/The%20EU%20AI%20Act-%20A%20Practical%20Guide%20for%20Businesses%20(I7863DT3).md) — Decode, 2025
 - [The EU AI Act: A Practical Guide for Businesses](notes/T/The%20EU%20AI%20Act-%20A%20Practical%20Guide%20for%20Businesses%20(IZHK8MGB).md) — Decode, 2025
-- [The Filter Bubble: What the Internet Is Hiding from You](notes/T/The%20Filter%20Bubble-%20What%20the%20Internet%20Is%20Hiding%20from%20You%20(4P683W72).md) — Pariser, Eli, 2011
-- [The Filter Bubble: What the Internet Is Hiding from You](notes/T/The%20Filter%20Bubble-%20What%20the%20Internet%20Is%20Hiding%20from%20You%20(9HMKV7YM).md) — Pariser, Eli, 2011
-- [The Filter Bubble: What the Internet Is Hiding from You](notes/T/The%20Filter%20Bubble-%20What%20the%20Internet%20Is%20Hiding%20from%20You%20(M4GY9ZDT).md) — Pariser, Eli, 2011
 - [The Filter Bubble: What the Internet Is Hiding from You](notes/T/The%20Filter%20Bubble-%20What%20the%20Internet%20Is%20Hiding%20from%20You%20(WWQVTRR8).md) — Pariser, Eli, 2011
 - [The Human Problems of an Industrial Civilization](notes/T/The%20Human%20Problems%20of%20an%20Industrial%20Civilization%20(NK468RV4).md) — Mayo, Elton, 1934
 - [The Human Problems of an Industrial Civilization](notes/T/The%20Human%20Problems%20of%20an%20Industrial%20Civilization%20(SMCUI7WQ).md) — Mayo, Elton, 1934
@@ -742,17 +715,14 @@
 ## _ALL_CIT_140326/240226/PDFs
 
 - [A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models](notes/A/A%20Survey%20of%20Graph%20Retrieval-Augmented%20Generation%20for%20Customized%20Large%20Language%20M%20(RJPVCUMR).md) — Zhang, Qinggang; Chen, Shengyuan; Bei, Yuanchen, 2025
-- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(8PKPXPXF).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
-- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(8PSX9MJ7).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
+- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(FP2U78TV).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
 - [The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision](notes/T/The%20Neuro-Symbolic%20Concept%20Learner-%20Interpreting%20Scenes%2C%20Words%2C%20and%20Sentences%20Fr%20(6RJI4Y5H).md) — Mao, Jiayuan; Gan, Chuang; Kohli, Pushmeet, 2019
 - [The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision](notes/T/The%20Neuro-Symbolic%20Concept%20Learner-%20Interpreting%20Scenes%2C%20Words%2C%20and%20Sentences%20Fr%20(Y7G7KQ83).md) — Mao, Jiayuan; Gan, Chuang; Kohli, Pushmeet, 2019
 
 ## _ALL_CIT_140326/240226_v2130/PDFs
 
 - [A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models](notes/A/A%20Survey%20of%20Graph%20Retrieval-Augmented%20Generation%20for%20Customized%20Large%20Language%20M%20(RJPVCUMR).md) — Zhang, Qinggang; Chen, Shengyuan; Bei, Yuanchen, 2025
-- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(6X7JHKHZ).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
-- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(8PSX9MJ7).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
-- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(GMLQKNIM).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
+- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(FP2U78TV).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
 - [Neuro-Symbolic AI for Cybersecurity: State of the Art, Challenges, and Opportunities](notes/N/Neuro-Symbolic%20AI%20for%20Cybersecurity-%20State%20of%20the%20Art%2C%20Challenges%2C%20and%20Opportuni%20(695GXCH9).md) — Hakim, Safayat Bin; Adil, Muhammad; Velasquez, Alvaro, 2025
 - [Neuro-Symbolic AI in 2024: A Systematic Review](notes/N/Neuro-Symbolic%20AI%20in%202024-%20A%20Systematic%20Review%20(CMHXL6KL).md) — Colelough, Brandon C.; Regli, William, 2025
 - [Neuro-Symbolic AI in 2024: A Systematic Review](notes/N/Neuro-Symbolic%20AI%20in%202024-%20A%20Systematic%20Review%20(UHFWZKTE).md) — Colelough, Brandon C.; Regli, William, 2025
@@ -804,8 +774,7 @@
 - [A Survey on the Explainability of Supervised Machine Learning](notes/A/A%20Survey%20on%20the%20Explainability%20of%20Supervised%20Machine%20Learning%20(84QVGCV9).md) — Burkart, Nadia and Huber, Marco F., 2021
 - [A survey of Generative AI Applications](notes/A/A%20survey%20of%20Generative%20AI%20Applications%20(SLZ9BSDM).md) — Gozalo-Brizuela, Roberto and Garrido-Merchán, Eduardo C., 2024
 - [Causal Explanations and XAI](notes/C/Causal%20Explanations%20and%20XAI%20(EVGGAX3F).md) — Beckers, Sander, 2022
-- [Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR](notes/C/Counterfactual%20Explanations%20Without%20Opening%20the%20Black%20Box-%20Automated%20Decisions%20a%20(AR7MAGXC).md) — Wachter, Sandra; Mittelstadt, Brent; Russell, Chris, 2017
-- [Counterfactual explanations without opening the black box: Automated decisions and the GDPR](notes/C/Counterfactual%20explanations%20without%20opening%20the%20black%20box-%20Automated%20decisions%20a%20(TVDHM6K5).md) — Wachter, Sandra and Mittelstadt, Brent and Russell, Chris, 2017
+- [Counterfactual explanations without opening the black box: Automated decisions and the GDPR](notes/C/Counterfactual%20explanations%20without%20opening%20the%20black%20box-%20Automated%20decisions%20a%20(GPUUWYKU).md) — Wachter, Sandra and Mittelstadt, Brent and Russell, Chris, 2017
 - [Deep Learning based Recommender System: A Survey and New Perspectives](notes/D/Deep%20Learning%20based%20Recommender%20System-%20A%20Survey%20and%20New%20Perspectives%20(UU22YQQ4).md) — Zhang, Shuai; Yao, Lina; Sun, Aixin, 2020
 - [Deep learning based recommender system: A survey and new perspectives](notes/D/Deep%20learning%20based%20recommender%20system-%20A%20survey%20and%20new%20perspectives%20(NBEC7JSN).md) — Zhang, Shuai; Yao, Lina; Sun, Aixin, 2019
 - [DeepFM: A Factorization-Machine based Neural Network for CTR Prediction](notes/D/DeepFM-%20A%20Factorization-Machine%20based%20Neural%20Network%20for%20CTR%20Prediction%20(LN2HMC3S).md) — Guo, Huifeng; Tang, Ruiming; Ye, Yunming, 2017
@@ -892,10 +861,8 @@
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(KR2GZCFD).md) — Chen, Canyu; Shu, Kai, 2023
 - [Counterfactual Fairness in Text Classification through Robustness](notes/C/Counterfactual%20Fairness%20in%20Text%20Classification%20through%20Robustness%20(N2FIRT9U).md) — Garg, Sahaj; Perot, Vincent; Limtiaco, Nicole, 2019
 - [Counterfactual Fairness in Text Classification through Robustness](notes/C/Counterfactual%20Fairness%20in%20Text%20Classification%20through%20Robustness%20(NU2IQ432).md) — Garg, Sahaj; Perot, Vincent; Limtiaco, Nicole, 2019
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(37GL56BG).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(4NVDLBFH).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(NBJEUL6I).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(YB4QEEJW).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
+- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(SREJDAX3).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
+- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(SNBRRTSL).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(7UUPQSCK).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(C8255ZXY).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [The Truth, The Whole Truth, and Nothing but the Truth: A New Benchmark Dataset for Hebrew Text Credibility Assessment](notes/T/The%20Truth%2C%20The%20Whole%20Truth%2C%20and%20Nothing%20but%20the%20Truth-%20A%20New%20Benchmark%20Dataset%20f%20(WREIRFTE).md) — Hagag, Ben; Tsarfaty, Reut, 2023
@@ -947,9 +914,7 @@
 - [A Survey on Natural Language Processing for Fake News Detection](notes/A/A%20Survey%20on%20Natural%20Language%20Processing%20for%20Fake%20News%20Detection%20(G9VSKDNP).md) — Oshikawa, Ray; Qian, Jing; Wang, William Yang, 2020
 - [Active Annotation in Evaluating the Credibility of Web-Based Medical Information: Guidelines for Creating Training Data Sets for Machine Learning](notes/A/Active%20Annotation%20in%20Evaluating%20the%20Credibility%20of%20Web-Based%20Medical%20Information%20(X57IZUL5).md) — Nabozny, Aleksandra and Marcinkiewicz, Michal and Nielek, Radoslaw and Wierzbicki, Adam, 2021
 - [Blessing or curse? A survey on the Impact of Generative AI on Fake News](notes/B/Blessing%20or%20curse-%20A%20survey%20on%20the%20Impact%20of%20Generative%20AI%20on%20Fake%20News%20(ERBZ7VFP).md) — Loth, Alexander; Kappes, Martin; Pahl, Marc-Oliver, 2024
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(37GL56BG).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(LKI7HY6B).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(NBJEUL6I).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
+- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(SREJDAX3).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
 - [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(SNBRRTSL).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(4Y75CS8X).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [The Truth, The Whole Truth, and Nothing but the Truth: A New Benchmark Dataset for Hebrew Text Credibility Assessment](notes/T/The%20Truth%2C%20The%20Whole%20Truth%2C%20and%20Nothing%20but%20the%20Truth-%20A%20New%20Benchmark%20Dataset%20f%20(AX48NU2F).md) — Hagag, Ben; Tsarfaty, Reut, 2023
@@ -971,12 +936,8 @@
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(WK8NY82A).md) — Chen, Canyu; Shu, Kai, 2023
 - [Counterfactual Fairness in Text Classification through Robustness](notes/C/Counterfactual%20Fairness%20in%20Text%20Classification%20through%20Robustness%20(BIRYPYUT).md) — Garg, Sahaj; Perot, Vincent; Limtiaco, Nicole, 2019
 - [Counterfactual Fairness in Text Classification through Robustness](notes/C/Counterfactual%20Fairness%20in%20Text%20Classification%20through%20Robustness%20(NU2IQ432).md) — Garg, Sahaj; Perot, Vincent; Limtiaco, Nicole, 2019
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(37GL56BG).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(F5ZQZT52).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(IXLHCAR9).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(6D3D863V).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(9TNX3JJE).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(NBJEUL6I).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
+- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(SREJDAX3).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
+- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(SNBRRTSL).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(6JU4IYKZ).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(C8255ZXY).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
 - [Perturbation Sensitivity Analysis to Detect Unintended Model Biases](notes/P/Perturbation%20Sensitivity%20Analysis%20to%20Detect%20Unintended%20Model%20Biases%20(E3GFJQIS).md) — Prabhakaran, Vinodkumar; Hutchinson, Ben; Mitchell, Margaret, 2019
@@ -997,11 +958,9 @@
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(2CV7YFDW).md) — Chen, Canyu; Shu, Kai, 2023
 - [Combating Misinformation in the Age of LLMs: Opportunities and Challenges](notes/C/Combating%20Misinformation%20in%20the%20Age%20of%20LLMs-%20Opportunities%20and%20Challenges%20(KR2GZCFD).md) — Chen, Canyu; Shu, Kai, 2023
 - [Counterfactual Fairness in Text Classification through Robustness](notes/C/Counterfactual%20Fairness%20in%20Text%20Classification%20through%20Robustness%20(NU2IQ432).md) — Garg, Sahaj; Perot, Vincent; Limtiaco, Nicole, 2019
-- [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(37GL56BG).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
 - [Decoding News Bias: Multi Bias Detection in News Articles](notes/D/Decoding%20News%20Bias-%20Multi%20Bias%20Detection%20in%20News%20Articles%20(SREJDAX3).md) — Shah, Bhushan Santosh; Shah, Deven Santosh; Attar, Vahida, 2025
 - [Does social concordance matter?](notes/D/Does%20social%20concordance%20matter-%20(VJCLNEKK).md) — Anderson, Janeane N., 2025
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(EE3SKRE6).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
-- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(NBJEUL6I).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
+- [Efficient Estimation of Word Representations in Vector Space](notes/E/Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space%20(SNBRRTSL).md) — Mikolov, Tomas; Chen, Kai; Corrado, Greg, 2013
 - [Major Life Event Extraction from Twitter based on Congratulations/Condolences Speech Acts](notes/M/Major%20Life%20Event%20Extraction%20from%20Twitter%20based%20on%20Congratulations-Condolences%20Sp%20(8Y6JJ2FR).md) — Li, Jiwei; Ritter, Alan; Cardie, Claire, 2014
 - [Measuring behavioral trust in social networks](notes/M/Measuring%20behavioral%20trust%20in%20social%20networks%20(QJNQIRRC).md) — Adali, Sibel; Escriva, Robert; Goldberg, Mark K., 2010
 - [Modeling Local Coherence: An Entity-Based Approach](notes/M/Modeling%20Local%20Coherence-%20An%20Entity-Based%20Approach%20(G75KJL8Q).md) — Barzilay, Regina and Lapata, Mirella, 2008
@@ -1018,7 +977,6 @@
 ## _ALL_CIT_140326/sysCRED_240226/PDFs
 
 - [A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models](notes/A/A%20Survey%20of%20Graph%20Retrieval-Augmented%20Generation%20for%20Customized%20Large%20Language%20M%20(RJPVCUMR).md) — Zhang, Qinggang; Chen, Shengyuan; Bei, Yuanchen, 2025
-- [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(8PSX9MJ7).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
 - [Large Language Models and Knowledge Graphs: Opportunities and Challenges](notes/L/Large%20Language%20Models%20and%20Knowledge%20Graphs-%20Opportunities%20and%20Challenges%20(FP2U78TV).md) — Pan, Jeff Z.; Razniewski, Simon; Kalo, Jan-Christoph, 2023
 - [Neuro-Symbolic AI for Cybersecurity: State of the Art, Challenges, and Opportunities](notes/N/Neuro-Symbolic%20AI%20for%20Cybersecurity-%20State%20of%20the%20Art%2C%20Challenges%2C%20and%20Opportuni%20(695GXCH9).md) — Hakim, Safayat Bin; Adil, Muhammad; Velasquez, Alvaro, 2025
 - [Neuro-Symbolic AI for Cybersecurity: State of the Art, Challenges, and Opportunities](notes/N/Neuro-Symbolic%20AI%20for%20Cybersecurity-%20State%20of%20the%20Art%2C%20Challenges%2C%20and%20Opportuni%20(UAH6YKEN).md) — Hakim, Safayat Bin; Adil, Muhammad; Velasquez, Alvaro, 2025
@@ -1202,8 +1160,7 @@
 - [Collective constitutional AI: a new approach to AI alignment](notes/C/Collective%20constitutional%20AI-%20a%20new%20approach%20to%20AI%20alignment%20(MHTKQPUN).md) — NCDD, 2024
 - [Concept bottleneck models](notes/C/Concept%20bottleneck%20models%20(J23YEU3P).md) — Koh, Pang Wei; Nguyen, Thao; Tang, Yew Siang, 2020
 - [Counterfactual explanations for machine learning: a review](notes/C/Counterfactual%20explanations%20for%20machine%20learning-%20a%20review%20(SA4BV96K).md) — Verma, Sahil; Dickerson, John; Hines, Keegan, 2020
-- [Counterfactual explanations without opening the black box: Automated decisions and the GDPR](notes/C/Counterfactual%20explanations%20without%20opening%20the%20black%20box-%20Automated%20decisions%20a%20(FGQXWXL2).md) — Wachter, Sandra; Mittelstadt, Brent; Russell, Chris, 2017
-- [Counterfactual explanations without opening the black box: Automated decisions and the GDPR](notes/C/Counterfactual%20explanations%20without%20opening%20the%20black%20box-%20Automated%20decisions%20a%20(TVDHM6K5).md) — Wachter, Sandra and Mittelstadt, Brent and Russell, Chris, 2017
+- [Counterfactual explanations without opening the black box: Automated decisions and the GDPR](notes/C/Counterfactual%20explanations%20without%20opening%20the%20black%20box-%20Automated%20decisions%20a%20(GPUUWYKU).md) — Wachter, Sandra and Mittelstadt, Brent and Russell, Chris, 2017
 - [Das prinzip verantwortung. Versuch einer ethik für die technologische zivilisation](notes/D/Das%20prinzip%20verantwortung.%20Versuch%20einer%20ethik%20f%C3%BCr%20die%20technologische%20zivilisati%20(8TNWJUP5).md) — Jonas, Hans, 1979
 - [Data poisoning attacks explained](notes/D/Data%20poisoning%20attacks%20explained%20(QBFCS9BD).md) — Wiz, 2024
 - [Data poisoning: The new frontier of AI-powered cyber attacks](notes/D/Data%20poisoning-%20The%20new%20frontier%20of%20AI-powered%20cyber%20attacks%20(UQRCLWVI).md) — Topbots, 2024
@@ -1213,8 +1170,7 @@
 - [Des crimes et des séismes. La police prédictive entre science, technique et divination](notes/D/Des%20crimes%20et%20des%20s%C3%A9ismes.%20La%20police%20pr%C3%A9dictive%20entre%20science%2C%20technique%20et%20divi%20(4XPIVQEM).md) — Benbouzid, Bilel, 2017
 - [Digital weberianism: Bureaucracy, information, and the techno-rationality of neoliberal capitalism](notes/D/Digital%20weberianism-%20Bureaucracy%2C%20information%2C%20and%20the%20techno-rationality%20of%20neo%20(IY8CQKCR).md) — Muellerleile, Chris; Robertson, Susan L., 2018
 - [Discours de la méthode pour bien conduire sa raison et chercher la vérité dans les sciences](notes/D/Discours%20de%20la%20m%C3%A9thode%20pour%20bien%20conduire%20sa%20raison%20et%20chercher%20la%20v%C3%A9rit%C3%A9%20dans%20l%20(QY2WMIER).md) — Descartes, René, 1637
-- [Discrimination, artificial intelligence, and algorithmic decision-making](notes/D/Discrimination%2C%20artificial%20intelligence%2C%20and%20algorithmic%20decision-making%20(BD882YYV).md) — Zuiderveen Borgesius, Frederik and others, 2016
-- [Discrimination, artificial intelligence, and algorithmic decision-making](notes/D/Discrimination%2C%20artificial%20intelligence%2C%20and%20algorithmic%20decision-making%20(I7QNKKKP).md) — Zuiderveen Borgesius, Frederik; others, 2016
+- [Discrimination, artificial intelligence, and algorithmic decision-making](notes/D/Discrimination%2C%20artificial%20intelligence%2C%20and%20algorithmic%20decision-making%20(MDDVZJ2S).md) — Zuiderveen Borgesius, Frederik and others, 2016
 - [Déclaration de Montréal pour un développement responsable de l'intelligence artificielle](notes/D/D%C3%A9claration%20de%20Montr%C3%A9al%20pour%20un%20d%C3%A9veloppement%20responsable%20de%20l'intelligence%20arti%20(32QFN3WA).md) — Université de Montréal, 2018
 - [EU AI Act: first regulation on artificial intelligence](notes/E/EU%20AI%20Act-%20first%20regulation%20on%20artificial%20intelligence%20(KQAQ2CRD).md) — European Parliament, 2024
 - [EU AI act criticism: Key risks, challenges & industry concern](notes/E/EU%20AI%20act%20criticism-%20Key%20risks%2C%20challenges%20%26%20industry%20concern%20(JTNWYZHJ).md) — Symbio6, 2024
@@ -1223,8 +1179,7 @@
 - [Embedding-based news recommendation for millions of users](notes/E/Embedding-based%20news%20recommendation%20for%20millions%20of%20users%20(228WMNUZ).md) — Okura, Shumpei; Tagami, Yuki; Ono, Shota, 2017
 - [Empirical analysis of predictive algorithms for collaborative filtering](notes/E/Empirical%20analysis%20of%20predictive%20algorithms%20for%20collaborative%20filtering%20(6H8ICFGG).md) — Breese, John S.; Heckerman, David; Kadie, Carl, 1998
 - [Eudaimonia and hedonia: Psychological well-being as conceptually related but distinct](notes/E/Eudaimonia%20and%20hedonia-%20Psychological%20well-being%20as%20conceptually%20related%20but%20dis%20(7Y4XUQNX).md) — Huta, Veronica, 2013
-- [Evaluating collaborative filtering recommender systems](notes/E/Evaluating%20collaborative%20filtering%20recommender%20systems%20(AIDKYX2E).md) — Herlocker, Jonathan L.; Konstan, Joseph A.; Terveen, Loren G., 2004
-- [Evaluating collaborative filtering recommender systems](notes/E/Evaluating%20collaborative%20filtering%20recommender%20systems%20(UQ4XAX7F).md) — Herlocker, Jonathan L. and Konstan, Joseph A. and Terveen, Loren G. and Riedl, John T., 2004
+- [Evaluating collaborative filtering recommender systems](notes/E/Evaluating%20collaborative%20filtering%20recommender%20systems%20(ANPXAGPJ).md) — Herlocker, Jonathan L. and Konstan, Joseph A. and Terveen, Loren G. and Riedl, John T., 2004
 - [Evaluating robustness of neural networks with mixed integer programming](notes/E/Evaluating%20robustness%20of%20neural%20networks%20with%20mixed%20integer%20programming%20(HRZUURL2).md) — Tjeng, Vincent; Xiao, Kai Y.; Tedrake, Russ, 2019
 - [Evolution and challenges in recommender systems](notes/E/Evolution%20and%20challenges%20in%20recommender%20systems%20(DND4PI6S).md) — Ekstrand, Michael D.; others, 2021
 - [Explainable AI for financial services: a survey](notes/E/Explainable%20AI%20for%20financial%20services-%20a%20survey%20(TZYAM6Q8).md) — Misheva, Branka; Anevska, Katerina; Gjorgjevikj, Dejan, 2021

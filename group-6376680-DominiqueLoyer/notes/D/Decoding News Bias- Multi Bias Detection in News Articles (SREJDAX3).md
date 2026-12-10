@@ -14,12 +14,15 @@ tags:
   - "Computer Science - Computation and Language"
   - "notion"
 collections:
+  - "_ALL_CIT_140326/beamer_modelisation_030326/PDFs"
+  - "_ALL_CIT_140326/mod_lisation_260226/PDFs"
+  - "_ALL_CIT_140326/ontoCRED_030326/PDFs"
   - "_ALL_CIT_140326/ontoCRED_250226/PDFs"
 zotero-key: "SREJDAX3"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/SREJDAX3"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:00:11"
 ---
 
 # Decoding News Bias: Multi Bias Detection in News Articles
@@ -37,6 +40,10 @@ arXiv:2501.02482 [cs]
 ## Attachments
 
 - [Notion](notion://www.notion.so/shahDecodingNewsBias2025b-3239fa248c5781e1a641cd5e91dc7f7a)
+- [Notion](notion://www.notion.so/shahDecodingNewsBias2025e-3239fa248c5781978108ef9931fb1fb7)
+- [Notion](notion://www.notion.so/shahDecodingNewsBias2025d-3239fa248c5781f58d9fdd67d7be7c6d)
+- [Notion](notion://www.notion.so/shahDecodingNewsBias2025a-3239fa248c578119b562f0cc515d85ac)
+- [Notion](notion://www.notion.so/shahDecodingNewsBias2025-3239fa248c57810099f2f46e4af47adf)
 
 ---
 

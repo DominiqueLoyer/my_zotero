@@ -14,7 +14,7 @@ zotero-key: "TZSNZ86N"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/TZSNZ86N"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:00:06"
 ---
 
 # Data poisoning attacks explained

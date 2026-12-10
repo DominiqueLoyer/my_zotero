@@ -15,12 +15,15 @@ tags:
   - "Computer Science - Computation and Language"
   - "notion"
 collections:
+  - "_ALL_CIT_140326/beamer_modelisation_030326/PDFs"
   - "_ALL_CIT_140326/mod_lisation_260226/PDFs"
+  - "_ALL_CIT_140326/ontoCRED_030326/PDFs"
+  - "_ALL_CIT_140326/ontoCRED_250226/PDFs"
 zotero-key: "SNBRRTSL"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/SNBRRTSL"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:00:29"
 ---
 
 # Efficient Estimation of Word Representations in Vector Space
@@ -34,6 +37,15 @@ We propose two novel model architectures for computing continuous vector represe
 ## Extra
 
 arXiv:1301.3781 [cs]
+
+## Attachments
+
+- [Notion](notion://www.notion.so/mikolovEfficientEstimationWord2013c-3239fa248c5781348d92c049408af4ea)
+- [Notion](notion://www.notion.so/mikolovEfficientEstimationWord2013b-3239fa248c578142a29ad38422121069)
+- [Notion](notion://www.notion.so/mikolovEfficientEstimationWord2013e-3239fa248c5781d69819c52800e292bc)
+- [Notion](notion://www.notion.so/mikolovEfficientEstimationWord2013d-3239fa248c57817d821cee4c905fcdba)
+- [Notion](notion://www.notion.so/mikolovEfficientEstimationWord2013a-3239fa248c5781b9a2fce9da5d2b6775)
+- [Notion](notion://www.notion.so/mikolovEfficientEstimationWord2013-3239fa248c578126a0dcc4fb28a4c077)
 
 ---
 

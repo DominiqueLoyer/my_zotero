@@ -15,7 +15,7 @@ zotero-key: "6A9ZW7DK"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/6A9ZW7DK"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:00:00"
 ---
 
 # Cogito ergo es

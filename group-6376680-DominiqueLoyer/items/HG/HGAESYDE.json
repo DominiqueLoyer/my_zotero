@@ -5,13 +5,17 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T22:00:25Z",
 			"itemType": "attachment",
 			"key": "XN8FBAQW",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:18:51 p.m.</p>",
 			"parentItem": "HGAESYDE",
-			"relations": {},
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/LPV4KA4A"
+				]
+			},
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Breese2002Empirical-3129fa248c578106b902ed5055396674"
@@ -59,11 +63,15 @@
 		],
 		"date": "2002",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:00:25Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "HGAESYDE",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/KS79FP77"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

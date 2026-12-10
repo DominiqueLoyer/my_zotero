@@ -28,12 +28,14 @@ tags:
   - "Computer Science - Computation and Language"
   - "notion"
 collections:
+  - "_ALL_CIT_140326/240226/PDFs"
+  - "_ALL_CIT_140326/240226_v2130/PDFs"
   - "_ALL_CIT_140326/sysCRED_240226/PDFs"
 zotero-key: "FP2U78TV"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/FP2U78TV"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:00:44"
 ---
 
 # Large Language Models and Knowledge Graphs: Opportunities and Challenges
@@ -48,9 +50,34 @@ Large Language Models (LLMs) have taken Knowledge Representation -- and the worl
 
 arXiv:2308.06374 [cs]
 
+## Notes
+
+### Comment: 30 pages
+
+Comment: 30 pages
+
+### Comment: 30 pages
+
+Comment: 30 pages
+
+### Comment: 30 pages
+
+Comment: 30 pages
+
+### Comment: 30 pages
+
+Comment: 30 pages
+
+### Comment: 30 pages
+
+Comment: 30 pages
+
 ## Attachments
 
 - [Notion](notion://www.notion.so/panLargeLanguageModels2023a-3239fa248c578195aad5fd7d2eb9281f)
+- [Notion](notion://www.notion.so/panLargeLanguageModels2023d-3239fa248c57813dba9de8da0d8b4f59)
+- [Notion](notion://www.notion.so/panLargeLanguageModels2023c-3239fa248c578180b52aea8c5e144d53)
+- [Notion](notion://www.notion.so/panLargeLanguageModels2023-3239fa248c57818cbd4bfc9a071b4702)
 
 ---
 

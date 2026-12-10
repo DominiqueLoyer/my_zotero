@@ -14,7 +14,7 @@ zotero-key: "WN7K2VLD"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/WN7K2VLD"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:00:08"
 ---
 
 # Das Prinzip Verantwortung. Versuch einer Ethik für die technologische Zivilisation
@@ -27,6 +27,8 @@ Importé via SysCRED.
 
 ## Attachments
 
+- [Notion](notion://www.notion.so/Jonas2021Das-3129fa248c57819cadc7c5f499fb4ce8)
+- [Notion](notion://www.notion.so/Jonas2021Das-3129fa248c57815297edf2fcd758c6a8)
 - [Notion](notion://www.notion.so/Jonas2021Das-3129fa248c57815297edf2fcd758c6a8)
 
 ---
