@@ -78,7 +78,7 @@
 		],
 		"date": "2022",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:10:06Z",
 		"issue": "3",
 		"itemType": "journalArticle",
 		"key": "JAE3M9RG",
@@ -87,6 +87,10 @@
 		"publicationTitle": "Information Systems and e-Business Management",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

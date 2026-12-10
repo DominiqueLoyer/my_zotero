@@ -12,7 +12,7 @@ zotero-key: "CKBJLFJK"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/CKBJLFJK"
 date-added: "2026-02-26 21:04:13"
-date-modified: "2026-02-26 21:06:53"
+date-modified: "2026-12-10 22:10:06"
 ---
 
 # BiasScanner: Detecting Biased Statements in News Articles

@@ -60,7 +60,7 @@
 		],
 		"date": "2012",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:10:10Z",
 		"issue": "6",
 		"itemType": "journalArticle",
 		"key": "5UFXDVKW",
@@ -69,6 +69,10 @@
 		"publicationTitle": "Media, Culture & Society",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
