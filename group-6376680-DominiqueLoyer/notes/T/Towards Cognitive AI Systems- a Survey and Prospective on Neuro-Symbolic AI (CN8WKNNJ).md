@@ -19,6 +19,7 @@ url: "http://arxiv.org/abs/2401.01040"
 tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Hardware Architecture"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/gs_080326/PDFs"
@@ -26,7 +27,7 @@ zotero-key: "CN8WKNNJ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/CN8WKNNJ"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:05:30"
 ---
 
 # Towards Cognitive AI Systems: a Survey and Prospective on Neuro-Symbolic AI

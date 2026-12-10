@@ -7,7 +7,7 @@ authors:
   - "Wu, Fei"
 date: "2024-10-03"
 year: "2024"
-doi: "10.48550/arXiv.2210.15889"
+doi: "10.1109/tpami.2024.3483273"
 url: "http://arxiv.org/abs/2210.15889"
 language: "en"
 tags:
@@ -21,7 +21,7 @@ zotero-key: "XAQ9NXXQ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/XAQ9NXXQ"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:05:23"
 ---
 
 # Towards Data-and Knowledge-Driven Artificial Intelligence: A Survey on Neuro-Symbolic Computing
@@ -35,6 +35,7 @@ Neural-symbolic computing (NeSy), which pursues the integration of the symbolic 
 ## Extra
 
 arXiv:2210.15889 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2210.15889
 
 ## Notes
 

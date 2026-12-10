@@ -11,7 +11,7 @@ authors:
   - "Wang, Zhongyuan"
 date: "2019-06-14"
 year: "2019"
-doi: "10.48550/arXiv.1905.04413"
+doi: "10.1145/3292500.3330836"
 url: "http://arxiv.org/abs/1905.04413"
 language: "en"
 tags:
@@ -25,7 +25,7 @@ zotero-key: "QPVCP85W"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/QPVCP85W"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:05:25"
 ---
 
 # Knowledge-aware Graph Neural Networks with Label Smoothness Regularization for Recommender Systems
@@ -39,6 +39,7 @@ Knowledge graphs capture structured information and relations between a set of e
 ## Extra
 
 arXiv:1905.04413 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.1905.04413
 
 ## Attachments
 

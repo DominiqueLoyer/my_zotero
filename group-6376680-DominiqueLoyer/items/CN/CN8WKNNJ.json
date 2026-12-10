@@ -74,7 +74,7 @@
 		"abstractNote": "The remarkable advancements in artificial intelligence (AI), primarily driven by deep neural networks, have significantly impacted various aspects of our lives. However, the current challenges surrounding unsustainable computational trajectories, limited robustness, and a lack of explainability call for the development of next-generation AI systems. Neuro-symbolic AI (NSAI) emerges as a promising paradigm, fusing neural, symbolic, and probabilistic approaches to enhance interpretability, robustness, and trustworthiness while facilitating learning from much less data. Recent NSAI systems have demonstrated great potential in collaborative human-AI scenarios with reasoning and cognitive capabilities. In this paper, we provide a systematic review of recent progress in NSAI and analyze the performance characteristics and computational operators of NSAI models. Furthermore, we discuss the challenges and potential future directions of NSAI from both system and architectural perspectives.",
 		"accessDate": "2026-03-14T17:40:57Z",
 		"archiveID": "arXiv:2401.01040",
-		"citationKey": "wanCognitiveAISystems2024",
+		"citationKey": "wanCognitiveAISystems2024a",
 		"collections": [
 			"PNZQF2WF"
 		],
@@ -132,7 +132,7 @@
 		],
 		"date": "2024-01-02",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T22:05:30Z",
 		"extra": "arXiv:2401.01040 [cs]",
 		"itemType": "preprint",
 		"key": "CN8WKNNJ",
@@ -147,6 +147,10 @@
 			},
 			{
 				"tag": "Computer Science - Hardware Architecture",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{

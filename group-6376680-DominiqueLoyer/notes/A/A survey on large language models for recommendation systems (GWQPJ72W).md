@@ -11,6 +11,7 @@ authors:
 date: "2024"
 year: "2024"
 publication: "arXiv preprint arXiv:2402.01030"
+doi: "10.1007/s11280-024-01291-2"
 url: "https://arxiv.org/abs/2402.01030"
 language: "fr-CA"
 tags:
@@ -22,7 +23,7 @@ zotero-key: "GWQPJ72W"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/GWQPJ72W"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:20:13"
+date-modified: "2026-12-10 22:05:26"
 ---
 
 # A survey on large language models for recommendation systems
