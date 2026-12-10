@@ -50,11 +50,15 @@
 		],
 		"creators": [],
 		"dateAdded": "2026-04-17T21:21:00Z",
-		"dateModified": "2026-04-17T21:21:00Z",
+		"dateModified": "2026-12-10T22:03:01Z",
 		"itemType": "document",
 		"key": "7GX5TGXX",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:no-doi-found",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

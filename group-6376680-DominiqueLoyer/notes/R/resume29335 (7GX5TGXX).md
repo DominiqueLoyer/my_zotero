@@ -2,6 +2,7 @@
 title: "resume29335"
 item-type: "document"
 tags:
+  - "doi-fix:no-doi-found"
   - "notion"
 collections:
   - "myReferences"
@@ -9,7 +10,7 @@ zotero-key: "7GX5TGXX"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/7GX5TGXX"
 date-added: "2026-04-17 21:21:00"
-date-modified: "2026-04-17 21:21:00"
+date-modified: "2026-12-10 22:03:01"
 ---
 
 # resume29335
