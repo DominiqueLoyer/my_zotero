@@ -5,11 +5,63 @@
 			"charset": "",
 			"contentType": "",
 			"dateAdded": "2026-02-26T21:03:22Z",
-			"dateModified": "2026-02-26T21:03:22Z",
+			"dateModified": "2026-12-10T22:00:56Z",
 			"itemType": "attachment",
 			"key": "7REG53SN",
 			"linkMode": "linked_url",
 			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-25, 5:19:42 p.m.</p>",
+			"parentItem": "4E7KPZHQ",
+			"relations": {
+				"dc:replaces": [
+					"http://zotero.org/groups/6376680/items/3XKDN3VZ"
+				]
+			},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Adomavicius2005Toward-3129fa248c578124a561ff6df9464b12"
+		},
+		{
+			"accessDate": "2026-02-25T22:19:04Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-03-08T21:46:58Z",
+			"dateModified": "2026-12-10T22:00:56Z",
+			"itemType": "attachment",
+			"key": "8J2JGX2C",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-26, 5:41:37 p.m.</p>",
+			"parentItem": "4E7KPZHQ",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Adomavicius2005Toward-3129fa248c5781b18d0bc1e5705c31d0"
+		},
+		{
+			"accessDate": "2026-01-08T20:41:09Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-04-17T21:19:41Z",
+			"dateModified": "2026-12-10T22:00:56Z",
+			"itemType": "attachment",
+			"key": "IZY4I4V3",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-03-09, 4:55:25 p.m.</p>",
+			"parentItem": "4E7KPZHQ",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "notion://www.notion.so/Adomavicius2005-2e29fa248c5781888d95f53d1f97c4ff"
+		},
+		{
+			"accessDate": "2026-02-25T22:19:42Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-03-08T21:46:58Z",
+			"dateModified": "2026-12-10T22:00:56Z",
+			"itemType": "attachment",
+			"key": "MPKP8GK3",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-02-26, 5:42:14 p.m.</p>",
 			"parentItem": "4E7KPZHQ",
 			"relations": {},
 			"tags": [],
@@ -24,6 +76,39 @@
 				"contentType": null,
 				"filename": null,
 				"files": [],
+				"key": "IZY4I4V3",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Adomavicius2005-2e29fa248c5781888d95f53d1f97c4ff"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "8J2JGX2C",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Adomavicius2005Toward-3129fa248c5781b18d0bc1e5705c31d0"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "MPKP8GK3",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "notion://www.notion.so/Adomavicius2005Toward-3129fa248c578124a561ff6df9464b12"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
 				"key": "7REG53SN",
 				"linkMode": "linked_url",
 				"status": "no-file",
@@ -32,7 +117,8 @@
 			}
 		],
 		"collections": [
-			"9401_bibtex_all_250226"
+			"9401_bibtex_all_250226",
+			"references_dic9401"
 		],
 		"creators": [
 			"Adomavicius, Gediminas and Tuzhilin, Alexander"
@@ -49,7 +135,8 @@
 		"DOI": "10.1109/tkde.2005.99",
 		"citationKey": "adomaviciusgediminasandtuzhilinalexanderNextGenerationRecommender2005",
 		"collections": [
-			"KRMD3KDT"
+			"KRMD3KDT",
+			"QWNSFW73"
 		],
 		"creators": [
 			{
@@ -59,11 +146,18 @@
 		],
 		"date": "2005",
 		"dateAdded": "2026-02-26T21:03:22Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:00:56Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "4E7KPZHQ",
-		"relations": {},
+		"relations": {
+			"dc:replaces": [
+				"http://zotero.org/groups/6376680/items/337LGTDV",
+				"http://zotero.org/groups/6376680/items/D8N3EJGP",
+				"http://zotero.org/groups/6376680/items/FBV9KUU8",
+				"http://zotero.org/groups/6376680/items/PH6HRVIE"
+			]
+		},
 		"tags": [
 			{
 				"tag": "notion"

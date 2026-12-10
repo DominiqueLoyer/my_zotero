@@ -1,6 +1,6 @@
 # DominiqueLoyer
 
-926 item(s) in 52 collection(s).
+919 item(s) in 52 collection(s).
 
 ## (No collection)
 
@@ -69,7 +69,6 @@
 - [881 N.W.2d 749 (Wis. 2016)](notes/0-9/881%20N.W.2d%20749%20(Wis.%202016)%20(JBCWR5Q6).md) — State v. Loomis, 2016
 - [A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT](notes/A/A%20Comprehensive%20Survey%20of%20AI-Generated%20Content%20(AIGC)-%20A%20History%20of%20Generative%20A%20(F8CISQVR).md) — Cao, Yuhan and Li, Siyu and Liu, Yixin and Yan, Zhiling and Dai, Yutong and Yu, Philip S. and Sun, Lichao, 2025
 - [A Deep Neural Network for Semi-Supervised Aspect-Based Sentiment Analysis](notes/A/A%20Deep%20Neural%20Network%20for%20Semi-Supervised%20Aspect-Based%20Sentiment%20Analysis%20(X58R9TM6).md) — Zhang, Dong and Li, Wu-Jun, 2022
-- [A Framework for Learning Predictive Structures from Multiple Tasks and Unlabeled Data](notes/A/A%20Framework%20for%20Learning%20Predictive%20Structures%20from%20Multiple%20Tasks%20and%20Unlabeled%20(4LQG8X43).md) — Ando, Rie Kubota and Zhang, Tong, 2017
 - [A Framework for Learning Predictive Structures from Multiple Tasks and Unlabeled Data](notes/A/A%20Framework%20for%20Learning%20Predictive%20Structures%20from%20Multiple%20Tasks%20and%20Unlabeled%20(7IMWFF2P).md) — Ando, Rie Kubota and Zhang, Tong, 2017
 - [A Multi-View Deep Learning Approach for Cross Domain User Modeling in Recommendation Systems](notes/A/A%20Multi-View%20Deep%20Learning%20Approach%20for%20Cross%20Domain%20User%20Modeling%20in%20Recommenda%20(8X8KY4DZ).md) — Elkahky, Ali Mamdouh and Song, Yang and He, Xiaodong, 2015
 - [A Multi-View Deep Learning Approach for Cross Domain User Modeling in Recommendation Systems](notes/A/A%20Multi-View%20Deep%20Learning%20Approach%20for%20Cross%20Domain%20User%20Modeling%20in%20Recommenda%20(EJ4HN6HE).md) — Elkahky, Ali Mamdouh and Song, Yang and He, Xiaodong, 2015
@@ -306,7 +305,6 @@
 - [Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks](notes/R/Reluplex-%20An%20Efficient%20SMT%20Solver%20for%20Verifying%20Deep%20Neural%20Networks%20(6V7TVTBP).md) — Katz, Guy and Barrett, Clark and Dill, David L. and Kochenderfer, Mykel and Platzer, Andre, 2017
 - [Responsible AI dashboard](notes/R/Responsible%20AI%20dashboard%20(FSAW66DL).md) — Microsoft, 2024
 - [Responsible AI dashboard](notes/R/Responsible%20AI%20dashboard%20(M5YBBGTI).md) — Microsoft, 2024
-- [Responsible AI in practice](notes/R/Responsible%20AI%20in%20practice%20(9YEMQSBP).md) — Microsoft, 2025
 - [Responsible AI in practice](notes/R/Responsible%20AI%20in%20practice%20(TMEK6INR).md) — Microsoft, 2025
 - [Scalable training of {L1}-regularized log-linear models](notes/S/Scalable%20training%20of%20%7BL1%7D-regularized%20log-linear%20models%20(PMCXZ8L3).md) — Andrew, Galen and Gao, Jianfeng, 2009
 - [Scalable training of {L1}-regularized log-linear models](notes/S/Scalable%20training%20of%20%7BL1%7D-regularized%20log-linear%20models%20(W2GZ7C5B).md) — Andrew, Galen and Gao, Jianfeng, 2009
@@ -387,10 +385,7 @@
 - [The toeslagenaffaire (Dutch Childcare Allowance Scandal)](notes/T/The%20toeslagenaffaire%20(Dutch%20Childcare%20Allowance%20Scandal)%20(MDDQY2KU).md) — TaxAdmin.ai, 2025
 - [The {Biosphere} Code](notes/T/The%20%7BBiosphere%7D%20Code%20(UZL6GXA6).md) — 2015
 - [The {Biosphere} Code](notes/T/The%20%7BBiosphere%7D%20Code%20(VG7U78DY).md) — 2015
-- [Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions](notes/T/Toward%20the%20Next%20Generation%20of%20Recommender%20Systems-%20A%20Survey%20of%20the%20State-of-the-%20(337LGTDV).md) — Adomavicius, Gediminas and Tuzhilin, Alexander, 2005
 - [Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions](notes/T/Toward%20the%20Next%20Generation%20of%20Recommender%20Systems-%20A%20Survey%20of%20the%20State-of-the-%20(4E7KPZHQ).md) — Adomavicius, Gediminas and Tuzhilin, Alexander, 2005
-- [Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions](notes/T/Toward%20the%20Next%20Generation%20of%20Recommender%20Systems-%20A%20Survey%20of%20the%20State-of-the-%20(FBV9KUU8).md) — Adomavicius, Gediminas and Tuzhilin, Alexander, 2005
-- [Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions](notes/T/Toward%20the%20Next%20Generation%20of%20Recommender%20Systems-%20A%20Survey%20of%20the%20State-of-the-%20(PH6HRVIE).md) — Adomavicius, Gediminas and Tuzhilin, Alexander, 2005
 - [Twitter's algorithmic bias bug bounty](notes/T/Twitter's%20algorithmic%20bias%20bug%20bounty%20(H5Y5CSXV).md) — AlgorithmWatch, 2021
 - [Twitter's algorithmic bias bug bounty](notes/T/Twitter's%20algorithmic%20bias%20bug%20bounty%20(IR32XG57).md) — AlgorithmWatch, 2021
 - [Twitter's image cropping algorithm: A case study in algorithmic bias and accountability](notes/T/Twitter's%20image%20cropping%20algorithm-%20A%20case%20study%20in%20algorithmic%20bias%20and%20account%20(875WQ924).md) — Kulynych, Bogdan and Majo, Patrick and Posch, Moritz and Slish, Walter and Wieringa, Maranke, 2021
@@ -423,7 +418,6 @@
 - [Xenophobic machines: The Dutch childcare benefit scandal and the urgent need to ban racist algorithms](notes/X/Xenophobic%20machines-%20The%20Dutch%20childcare%20benefit%20scandal%20and%20the%20urgent%20need%20to%20(SLKSDTMS).md) — Amnesty International, 2021
 - [Yara Parser: {A} Fast and Accurate Dependency Parser](notes/Y/Yara%20Parser-%20%7BA%7D%20Fast%20and%20Accurate%20Dependency%20Parser%20(VYJRGRJS).md) — Mohammad Sadegh Rasooli and Joel R. Tetreault, 2014
 - [Yara Parser: {A} Fast and Accurate Dependency Parser](notes/Y/Yara%20Parser-%20%7BA%7D%20Fast%20and%20Accurate%20Dependency%20Parser%20(WG9PW55H).md) — Mohammad Sadegh Rasooli and Joel R. Tetreault, 2014
-- [Zooming in on AI – #10: EU AI Act – What are the obligations for “high-risk AI systems”](notes/Z/Zooming%20in%20on%20AI%20%E2%80%93%20%2310-%20EU%20AI%20Act%20%E2%80%93%20What%20are%20the%20obligations%20for%20%E2%80%9Chigh-risk%20AI%20s%20(UP47N7AY).md) — A.O. Shearman, 2026
 - [Zooming in on AI – #10: EU AI Act – What are the obligations for “high-risk AI systems”](notes/Z/Zooming%20in%20on%20AI%20%E2%80%93%20%2310-%20EU%20AI%20Act%20%E2%80%93%20What%20are%20the%20obligations%20for%20%E2%80%9Chigh-risk%20AI%20s%20(WFZ4YRRY).md) — A.O. Shearman, 2026
 - [\#Republic: Divided democracy in the age of social media](notes/other/-%23Republic-%20Divided%20democracy%20in%20the%20age%20of%20social%20media%20(39D9D8DK).md) — Sunstein, Cass R., 2018
 - [« Compstat » à Paris: initiative et mise en responsabilité policière](notes/other/%C2%AB%20Compstat%20%C2%BB%20%C3%A0%20Paris-%20initiative%20et%20mise%20en%20responsabilit%C3%A9%20polici%C3%A8re%20(3U59EMDA).md) — Didier, Emmanuel, 2011
@@ -1278,7 +1272,7 @@
 - [The role of human discretion in automated decision-making: A case study of the Dutch childcare allowance scandal](notes/T/The%20role%20of%20human%20discretion%20in%20automated%20decision-making-%20A%20case%20study%20of%20the%20D%20(WERJS7JJ).md) — Nagtegaal, F. M.; van de Wetering, R.; Klievink, B., 2021
 - [The seven tools of causal inference, with reflections on machine learning](notes/T/The%20seven%20tools%20of%20causal%20inference%2C%20with%20reflections%20on%20machine%20learning%20(EJ5A4KGL).md) — Pearl, Judea, 2019
 - [The toeslagenaffaire (dutch childcare allowance scandal)](notes/T/The%20toeslagenaffaire%20(dutch%20childcare%20allowance%20scandal)%20(FA9RYGT7).md) — TaxAdmin.ai, 2021
-- [Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions](notes/T/Toward%20the%20next%20generation%20of%20recommender%20systems-%20a%20survey%20of%20the%20state-of-the-%20(D8N3EJGP).md) — Adomavicius, Gediminas; Tuzhilin, Alexander, 2005
+- [Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions](notes/T/Toward%20the%20Next%20Generation%20of%20Recommender%20Systems-%20A%20Survey%20of%20the%20State-of-the-%20(4E7KPZHQ).md) — Adomavicius, Gediminas and Tuzhilin, Alexander, 2005
 - [Twitter's algorithmic bias bug bounty](notes/T/Twitter's%20algorithmic%20bias%20bug%20bounty%20(6E9J3MGM).md) — AlgorithmWatch, 2021
 - [Twitter's image cropping algorithm: A case study in algorithmic bias and accountability](notes/T/Twitter's%20image%20cropping%20algorithm-%20A%20case%20study%20in%20algorithmic%20bias%20and%20account%20(E2HBXPK6).md) — Kulynych, Bogdan; Majo, Patrick; Posch, Moritz, 2021
 - [Twitter’s bias bounty shows the value of diverse perspectives in AI](notes/T/Twitter%E2%80%99s%20bias%20bounty%20shows%20the%20value%20of%20diverse%20perspectives%20in%20AI%20(YU7BREA6).md) — Swabey, Pete, 2021

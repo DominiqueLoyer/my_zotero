@@ -10,11 +10,12 @@ tags:
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
+  - "references_dic9401"
 zotero-key: "4E7KPZHQ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/4E7KPZHQ"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:00:56"
 ---
 
 # Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions
@@ -27,6 +28,9 @@ Importé via SysCRED.
 
 ## Attachments
 
+- [Notion](notion://www.notion.so/Adomavicius2005-2e29fa248c5781888d95f53d1f97c4ff)
+- [Notion](notion://www.notion.so/Adomavicius2005Toward-3129fa248c5781b18d0bc1e5705c31d0)
+- [Notion](notion://www.notion.so/Adomavicius2005Toward-3129fa248c578124a561ff6df9464b12)
 - [Notion](notion://www.notion.so/Adomavicius2005Toward-3129fa248c578124a561ff6df9464b12)
 
 ---

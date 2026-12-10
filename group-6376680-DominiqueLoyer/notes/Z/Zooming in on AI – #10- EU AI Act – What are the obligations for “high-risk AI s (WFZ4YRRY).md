@@ -14,7 +14,7 @@ zotero-key: "WFZ4YRRY"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/WFZ4YRRY"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:01:02"
 ---
 
 # Zooming in on AI – #10: EU AI Act – What are the obligations for “high-risk AI systems”
