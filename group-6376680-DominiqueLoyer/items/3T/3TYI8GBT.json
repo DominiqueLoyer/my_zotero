@@ -55,13 +55,17 @@
 		],
 		"creators": [],
 		"dateAdded": "2026-04-17T21:21:41Z",
-		"dateModified": "2026-04-17T21:21:41Z",
+		"dateModified": "2026-12-10T22:04:16Z",
 		"itemType": "webpage",
 		"key": "3TYI8GBT",
 		"relations": {},
 		"tags": [
 			{
 				"tag": "algorithm transparency"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

@@ -6,6 +6,7 @@ tags:
   - "Algorithmic accountability"
   - "accountability"
   - "algorithm transparency"
+  - "doi-fix:low-confidence"
   - "notion"
   - "transparency"
 collections:
@@ -16,7 +17,7 @@ zotero-key: "R5AZNIJE"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/R5AZNIJE"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:04:16"
 ---
 
 # Algorithmic Accountability and Transparency in Journalism :: FAT ML

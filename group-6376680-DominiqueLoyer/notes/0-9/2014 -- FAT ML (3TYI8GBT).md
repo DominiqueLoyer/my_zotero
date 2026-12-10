@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://www.fatml.org/schedule/2014"
 tags:
   - "algorithm transparency"
+  - "doi-fix:low-confidence"
   - "notion"
   - "transparency"
 collections:
@@ -14,7 +15,7 @@ zotero-key: "3TYI8GBT"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/3TYI8GBT"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:04:16"
 ---
 
 # 2014 :: FAT ML

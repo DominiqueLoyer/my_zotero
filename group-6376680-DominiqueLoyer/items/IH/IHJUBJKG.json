@@ -50,12 +50,16 @@
 		],
 		"creators": [],
 		"dateAdded": "2026-04-17T21:21:00Z",
-		"dateModified": "2026-04-17T21:21:00Z",
+		"dateModified": "2026-12-10T22:04:15Z",
 		"itemType": "document",
 		"key": "IHJUBJKG",
 		"language": "fr-CA",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

@@ -15,7 +15,7 @@ zotero-key: "MDDVZJ2S"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/MDDVZJ2S"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 22:00:27"
+date-modified: "2026-12-10 22:04:20"
 ---
 
 # Discrimination, artificial intelligence, and algorithmic decision-making

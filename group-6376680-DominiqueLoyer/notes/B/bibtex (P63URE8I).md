@@ -1,6 +1,7 @@
 ---
 title: "bibtex"
 item-type: "document"
+doi: "10.1007/978-3-031-55281-6_16"
 tags:
   - "notion"
 collections:
@@ -9,7 +10,7 @@ zotero-key: "P63URE8I"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/P63URE8I"
 date-added: "2026-04-17 21:21:00"
-date-modified: "2026-04-17 21:21:00"
+date-modified: "2026-12-10 22:04:14"
 ---
 
 # bibtex
