@@ -18,7 +18,7 @@ zotero-key: "FZZUXBSG"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/FZZUXBSG"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-12-09 16:46:11"
+date-modified: "2026-12-10 21:44:52"
 ---
 
 # Face à l'automatisation des bureaucraties d'État, l'accommodement ou le refus?
