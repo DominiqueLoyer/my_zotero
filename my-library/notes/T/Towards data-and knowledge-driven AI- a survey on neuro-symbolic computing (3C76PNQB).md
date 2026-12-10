@@ -9,6 +9,7 @@ date: "2024"
 year: "2024"
 publication: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
 publisher: "IEEE"
+doi: "10.1109/tpami.2024.3483273"
 tags:
   - "notion"
   - "⛔ No DOI found"
@@ -18,7 +19,7 @@ zotero-key: "3C76PNQB"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/3C76PNQB"
 date-added: "2025-12-30 21:49:11"
-date-modified: "2026-03-25 21:30:49"
+date-modified: "2026-12-10 21:45:19"
 ---
 
 # Towards data-and knowledge-driven AI: a survey on neuro-symbolic computing

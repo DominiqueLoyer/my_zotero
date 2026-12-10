@@ -11,6 +11,7 @@ publication: "Advances in Conceptual Modeling"
 publisher: "Springer Nature"
 pages: "181"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:
@@ -19,7 +20,7 @@ zotero-key: "DJ8N95L7"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/DJ8N95L7"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-03-25 21:30:52"
+date-modified: "2026-12-10 21:45:22"
 ---
 
 # Unpacking trust: An ontological framework
