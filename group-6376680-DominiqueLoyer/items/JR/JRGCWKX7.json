@@ -98,13 +98,17 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-02-26T21:01:07Z",
-		"dateModified": "2026-02-26T21:06:55Z",
+		"dateModified": "2026-12-10T22:11:48Z",
 		"itemType": "conferencePaper",
 		"key": "JRGCWKX7",
 		"language": "fr-CA",
 		"pages": "64",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
