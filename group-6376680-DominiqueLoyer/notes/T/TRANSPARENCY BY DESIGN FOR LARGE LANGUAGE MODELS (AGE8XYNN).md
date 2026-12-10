@@ -11,6 +11,7 @@ language: "en"
 tags:
   - "LLM"
   - "algorithm transparency"
+  - "doi-fix:low-confidence"
   - "notion"
   - "transparency"
   - "⛔ No DOI found"
@@ -23,7 +24,7 @@ zotero-key: "AGE8XYNN"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/AGE8XYNN"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:48"
+date-modified: "2026-12-10 22:10:42"
 ---
 
 # TRANSPARENCY BY DESIGN FOR LARGE LANGUAGE MODELS

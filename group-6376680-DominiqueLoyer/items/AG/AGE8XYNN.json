@@ -51,7 +51,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/AGE8XYNN"
 	},
 	"zotero": {
-		"citationKey": "mahariTRANSPARENCYDESIGNLARGE2023",
+		"citationKey": "mahariTRANSPARENCYDESIGNLARGE2023a",
 		"collections": [
 			"E5BC4NLR",
 			"J6WCHKF9",
@@ -77,7 +77,7 @@
 		],
 		"date": "2023",
 		"dateAdded": "2026-04-17T21:21:41Z",
-		"dateModified": "2026-04-17T21:21:48Z",
+		"dateModified": "2026-12-10T22:10:42Z",
 		"itemType": "journalArticle",
 		"key": "AGE8XYNN",
 		"language": "en",
@@ -89,6 +89,10 @@
 			},
 			{
 				"tag": "algorithm transparency"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

@@ -24,7 +24,7 @@ zotero-key: "ASQ2FU2R"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ASQ2FU2R"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:10:41"
 ---
 
 # The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision

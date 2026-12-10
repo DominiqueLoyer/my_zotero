@@ -13,6 +13,7 @@ publication: "arXiv preprint arXiv:2402.16029"
 url: "https://arxiv.org/abs/2402.16029"
 language: "fr-CA"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:
@@ -21,7 +22,7 @@ zotero-key: "UB3WS8TJ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/UB3WS8TJ"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:54"
+date-modified: "2026-12-10 22:10:47"
 ---
 
 # A survey on explainability of large language models

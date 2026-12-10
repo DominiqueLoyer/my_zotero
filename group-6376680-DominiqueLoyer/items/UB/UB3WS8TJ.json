@@ -83,13 +83,17 @@
 		],
 		"date": "2024",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:54Z",
+		"dateModified": "2026-12-10T22:10:47Z",
 		"itemType": "journalArticle",
 		"key": "UB3WS8TJ",
 		"language": "fr-CA",
 		"publicationTitle": "arXiv preprint arXiv:2402.16029",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},

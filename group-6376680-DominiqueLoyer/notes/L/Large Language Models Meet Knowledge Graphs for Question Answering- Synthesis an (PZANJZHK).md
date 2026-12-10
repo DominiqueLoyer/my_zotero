@@ -7,6 +7,7 @@ authors:
   - "Wu, Tianxing"
   - "Khan, Arijit"
   - "Wang, Haofen"
+doi: "10.18653/v1/2025.emnlp-main.1249"
 language: "en"
 tags:
   - "notion"
@@ -16,7 +17,7 @@ zotero-key: "PZANJZHK"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/PZANJZHK"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:23:30"
+date-modified: "2026-12-10 22:10:43"
 ---
 
 # Large Language Models Meet Knowledge Graphs for Question Answering: Synthesis and Opportunities
