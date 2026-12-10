@@ -15,6 +15,7 @@ tags:
   - "TAL"
   - "Traduction Automatique Neuronale"
   - "Transformateurs"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "completeLoyer_100126"
@@ -22,7 +23,7 @@ zotero-key: "44R3UXLA"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/44R3UXLA"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:12:16"
 ---
 
 # Developpement et evaluation d'un systeme de traduction automatique neuronale anglais-russe

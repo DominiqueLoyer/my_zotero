@@ -17,12 +17,13 @@ tags:
   - "Recherche information"
   - "TALN"
   - "TREC"
+  - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "6IHDWJ9N"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/6IHDWJ9N"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-03-08 21:45:50"
+date-modified: "2026-12-10 22:12:13"
 ---
 
 # Évaluation de modèles de pondération pour la recherche d’information sur TREC AP 88-90

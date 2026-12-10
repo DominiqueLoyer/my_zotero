@@ -21,6 +21,7 @@ tags:
   - "RM3."
   - "Stemming"
   - "TREC"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "My papers (English)"
@@ -31,7 +32,7 @@ zotero-key: "N5WNK8U9"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/N5WNK8U9"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-01-09 20:19:09"
+date-modified: "2026-12-10 22:12:18"
 ---
 
 # Evaluation of Information Retrieval Models and Query Expansion on the TREC AP 88-90 Collection

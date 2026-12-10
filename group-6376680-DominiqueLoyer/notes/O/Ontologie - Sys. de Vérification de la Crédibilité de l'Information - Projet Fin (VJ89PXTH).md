@@ -9,6 +9,7 @@ year: "2025"
 url: "10.13140/RG.2.2.25249.72807"
 language: "fr"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "ontology, fact cheking"
 collections:
@@ -17,7 +18,7 @@ zotero-key: "VJ89PXTH"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/VJ89PXTH"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:12:22"
 ---
 
 # Ontologie - Sys. de Vérification de la Crédibilité de l'Information - Projet Final présenté à Petko Valchev, DIC-9335 Sciences du Web

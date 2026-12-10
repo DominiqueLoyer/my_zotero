@@ -67,7 +67,7 @@
 		],
 		"date": "30 avril 2025",
 		"dateAdded": "2026-01-09T20:19:09Z",
-		"dateModified": "2026-02-26T21:06:55Z",
+		"dateModified": "2026-12-10T22:12:17Z",
 		"extra": "ORCID=\"0009-0003-9713-7109\"",
 		"itemType": "journalArticle",
 		"key": "JBCEANGE",
@@ -87,6 +87,10 @@
 			},
 			{
 				"tag": "TREC, Pyserini, BM25, QLD, Stemming, Expansion de Requêtes, RM3"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

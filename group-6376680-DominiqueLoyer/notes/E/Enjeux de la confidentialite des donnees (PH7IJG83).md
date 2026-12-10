@@ -14,6 +14,7 @@ tags:
   - "Confidentialite des Donnees"
   - "Protection des Donnees"
   - "RGPD"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "completeLoyer_100126"
@@ -21,7 +22,7 @@ zotero-key: "PH7IJG83"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/PH7IJG83"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:12:15"
 ---
 
 # Enjeux de la confidentialite des donnees

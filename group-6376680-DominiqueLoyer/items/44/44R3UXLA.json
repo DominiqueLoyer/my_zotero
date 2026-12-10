@@ -115,7 +115,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-02-26T21:01:07Z",
-		"dateModified": "2026-02-26T21:01:07Z",
+		"dateModified": "2026-12-10T22:12:16Z",
 		"extra": "ISBN: 978-1-0699945-6-1\ntitleTranslation: Development and Evaluation of an English-Russian Neural Machine Translation System",
 		"itemType": "journalArticle",
 		"key": "44R3UXLA",
@@ -137,6 +137,10 @@
 			},
 			{
 				"tag": "Transformateurs"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

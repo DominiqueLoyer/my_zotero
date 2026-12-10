@@ -57,7 +57,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-01-09T20:19:09Z",
-		"dateModified": "2026-03-08T21:45:50Z",
+		"dateModified": "2026-12-10T22:12:13Z",
 		"itemType": "conferencePaper",
 		"key": "6IHDWJ9N",
 		"language": "Français",
@@ -83,6 +83,10 @@
 			},
 			{
 				"tag": "TREC"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

@@ -13,6 +13,7 @@ tags:
   - "RechercheInformation"
   - "TALN;TREC;NLP;Information Retrieval;TALN; Recherche information; RM3;"
   - "TREC, Pyserini, BM25, QLD, Stemming, Expansion de Requêtes, RM3"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "mes papiers et beamers"
@@ -20,7 +21,7 @@ zotero-key: "JBCEANGE"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/JBCEANGE"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:12:17"
 ---
 
 # Évaluation de Modèles de Recherche d’Information et d’Expansion de Requêtes sur la Collection TREC AP 88-90

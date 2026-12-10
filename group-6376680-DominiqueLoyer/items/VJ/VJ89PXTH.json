@@ -66,7 +66,7 @@
 		],
 		"date": "30 avril 2025",
 		"dateAdded": "2026-02-26T21:01:07Z",
-		"dateModified": "2026-02-26T21:06:55Z",
+		"dateModified": "2026-12-10T22:12:22Z",
 		"extra": "ORCID=\"0009-0003-9713-7109\"",
 		"itemType": "presentation",
 		"key": "VJ89PXTH",
@@ -75,6 +75,10 @@
 		"presentationType": "Diapositives",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},

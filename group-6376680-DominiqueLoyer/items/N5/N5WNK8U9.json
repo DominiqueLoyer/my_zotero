@@ -100,7 +100,7 @@
 		],
 		"date": "april 2025",
 		"dateAdded": "2026-01-09T20:19:09Z",
-		"dateModified": "2026-01-09T20:19:09Z",
+		"dateModified": "2026-12-10T22:12:18Z",
 		"extra": "ORCID=\"0009-0003-9713-7109\"",
 		"itemType": "journalArticle",
 		"key": "N5WNK8U9",
@@ -139,6 +139,10 @@
 			},
 			{
 				"tag": "TREC"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"
