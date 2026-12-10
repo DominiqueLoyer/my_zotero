@@ -46,7 +46,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/JUWVHMMW"
 	},
 	"zotero": {
-		"citationKey": "Schneider2019",
+		"citationKey": "schneiderjanandvlachosmichalisPersonalizedExplanationsMachine2019b",
 		"collections": [
 			"KRMD3KDT"
 		],
@@ -58,12 +58,16 @@
 		],
 		"date": "2019",
 		"dateAdded": "2026-03-08T21:46:46Z",
-		"dateModified": "2026-03-08T21:46:46Z",
+		"dateModified": "2026-12-10T22:07:07Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "JUWVHMMW",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

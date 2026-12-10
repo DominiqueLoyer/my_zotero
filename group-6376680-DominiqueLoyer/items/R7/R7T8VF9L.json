@@ -83,13 +83,17 @@
 		],
 		"date": "2023",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:20:12Z",
+		"dateModified": "2026-12-10T22:07:05Z",
 		"itemType": "conferencePaper",
 		"key": "R7T8VF9L",
 		"language": "fr-CA",
 		"proceedingsTitle": "Proceedings of the 31st european conference on information systems (ECIS)",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},

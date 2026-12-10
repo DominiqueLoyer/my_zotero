@@ -7,7 +7,7 @@ authors:
   - "Birch, Alexandra"
 date: "2016-06-03"
 year: "2016"
-doi: "10.48550/arXiv.1511.06709"
+doi: "10.18653/v1/p16-1009"
 url: "http://arxiv.org/abs/1511.06709"
 tags:
   - "Computer Science - Computation and Language"
@@ -18,7 +18,7 @@ zotero-key: "6G8JM7L3"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/6G8JM7L3"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:07:02"
 ---
 
 # Improving Neural Machine Translation Models with Monolingual Data
@@ -32,6 +32,7 @@ Neural Machine Translation (NMT) has obtained state-of-the art performance for s
 ## Extra
 
 arXiv:1511.06709 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.1511.06709
 
 ## Notes
 

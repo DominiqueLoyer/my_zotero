@@ -18,6 +18,7 @@ tags:
   - "Computer Science - Machine Learning"
   - "Computer Science - Social and Information Networks"
   - "Statistics - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/beamer_modelisation_030326/PDFs"
@@ -27,7 +28,7 @@ zotero-key: "8YZ5IG9B"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/8YZ5IG9B"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-11-17 14:47:24"
+date-modified: "2026-12-10 22:06:56"
 ---
 
 # Combating Fake News: A Survey on Identification and Mitigation Techniques

@@ -93,7 +93,7 @@
 		],
 		"date": "2019-01-18",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-12-10T21:58:06Z",
+		"dateModified": "2026-12-10T22:06:58Z",
 		"extra": "arXiv:1901.06437 [cs]",
 		"itemType": "preprint",
 		"key": "CDNPF7C6",
@@ -116,6 +116,10 @@
 			},
 			{
 				"tag": "Statistics - Machine Learning",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{

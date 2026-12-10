@@ -9,6 +9,7 @@ year: "2019"
 publication: "Proceedings of the 27th european conference on information systems (ECIS)"
 url: "https://aisel.aisnet.org/ecis2019_rp/156/"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:

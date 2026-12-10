@@ -7,7 +7,7 @@ authors:
   - "Attar, Vahida"
 date: "2025-01-05"
 year: "2025"
-doi: "10.48550/arXiv.2501.02482"
+doi: "10.1145/3711542.3711601"
 url: "http://arxiv.org/abs/2501.02482"
 language: "en"
 tags:
@@ -22,7 +22,7 @@ zotero-key: "SREJDAX3"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/SREJDAX3"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 22:00:11"
+date-modified: "2026-12-10 22:07:01"
 ---
 
 # Decoding News Bias: Multi Bias Detection in News Articles
@@ -36,6 +36,7 @@ News Articles provides crucial information about various events happening in the
 ## Extra
 
 arXiv:2501.02482 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2501.02482
 
 ## Attachments
 

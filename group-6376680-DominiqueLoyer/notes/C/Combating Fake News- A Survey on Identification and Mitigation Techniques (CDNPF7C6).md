@@ -17,6 +17,7 @@ tags:
   - "Computer Science - Machine Learning"
   - "Computer Science - Social and Information Networks"
   - "Statistics - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/ontoCRED_030326/PDFs"
@@ -24,7 +25,7 @@ zotero-key: "CDNPF7C6"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/CDNPF7C6"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:06:58"
 ---
 
 # Combating Fake News: A Survey on Identification and Mitigation Techniques

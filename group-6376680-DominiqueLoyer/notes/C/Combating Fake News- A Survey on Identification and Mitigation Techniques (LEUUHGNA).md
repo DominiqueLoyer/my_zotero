@@ -18,6 +18,7 @@ tags:
   - "Computer Science - Machine Learning"
   - "Computer Science - Social and Information Networks"
   - "Statistics - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/beamer_modelisation_030326/PDFs"
@@ -25,7 +26,7 @@ zotero-key: "LEUUHGNA"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/LEUUHGNA"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:06:59"
 ---
 
 # Combating Fake News: A Survey on Identification and Mitigation Techniques
