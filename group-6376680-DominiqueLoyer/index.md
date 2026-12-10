@@ -1,6 +1,6 @@
 # DominiqueLoyer
 
-902 item(s) in 52 collection(s).
+901 item(s) in 52 collection(s).
 
 ## (No collection)
 
@@ -353,7 +353,6 @@
 - [The Principles of Scientific Management](notes/T/The%20Principles%20of%20Scientific%20Management%20(K3L3Z8Z6).md) — Taylor, Frederick Winslow, 1993
 - [The Principles of Scientific Management](notes/T/The%20Principles%20of%20Scientific%20Management%20(WJ2IVEVA).md) — Taylor, Frederick Winslow, 1993
 - [The Theory of Parsing, Translation and Compiling](notes/T/The%20Theory%20of%20Parsing%2C%20Translation%20and%20Compiling%20(GZHBQR9C).md) — Alfred V. Aho and Jeffrey D. Ullman, 1974
-- [The Theory of Parsing, Translation and Compiling](notes/T/The%20Theory%20of%20Parsing%2C%20Translation%20and%20Compiling%20(Q6BQF22L).md) — Alfred V. Aho and Jeffrey D. Ullman, 1974
 - [The algorithmic bureaucrat: The role of data professionals in public sector algorithmic decision-making](notes/T/The%20algorithmic%20bureaucrat-%20The%20role%20of%20data%20professionals%20in%20public%20sector%20algo%20(569N4XUL).md) — Fest, F. and Klievink, B., 2023
 - [The algorithmic bureaucrat: The role of data professionals in public sector algorithmic decision-making](notes/T/The%20algorithmic%20bureaucrat-%20The%20role%20of%20data%20professionals%20in%20public%20sector%20algo%20(GT3D8Z9E).md) — Fest, F. and Klievink, B., 2023
 - [The algorithmic professional: The new rules of the game](notes/T/The%20algorithmic%20professional-%20The%20new%20rules%20of%20the%20game%20(SMBLW6FK).md) — Busuioc, Mădălina, 2020
