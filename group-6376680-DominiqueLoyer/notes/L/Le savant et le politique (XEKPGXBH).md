@@ -6,6 +6,7 @@ authors:
 date: "1959"
 year: "1959"
 publisher: "Plon"
+doi: "10.1522/cla.wem.sav"
 language: "fr-CA"
 tags:
   - "notion"
@@ -15,7 +16,7 @@ zotero-key: "XEKPGXBH"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/XEKPGXBH"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:05:10"
 ---
 
 # Le savant et le politique

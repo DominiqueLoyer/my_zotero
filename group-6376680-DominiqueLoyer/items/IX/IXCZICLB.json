@@ -74,7 +74,7 @@
 		],
 		"date": "1922",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:05:15Z",
 		"itemType": "book",
 		"key": "IXCZICLB",
 		"language": "fr-CA",
@@ -82,6 +82,10 @@
 		"publisher": "Mohr Siebeck",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
