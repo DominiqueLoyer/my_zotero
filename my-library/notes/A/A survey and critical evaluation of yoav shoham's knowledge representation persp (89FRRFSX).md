@@ -31,7 +31,7 @@ zotero-key: "89FRRFSX"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/89FRRFSX"
 date-added: "2026-01-10 20:17:21"
-date-modified: "2026-11-18 01:33:06"
+date-modified: "2026-12-10 21:44:21"
 ---
 
 # A survey and critical evaluation of yoav shoham's knowledge representation perspective
