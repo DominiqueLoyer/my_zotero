@@ -7,6 +7,7 @@ date: "2020"
 year: "2020"
 doi: "10.1080/1369118X.2020.1726493"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -15,7 +16,7 @@ zotero-key: "488GE4WG"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/488GE4WG"
 date-added: "2026-03-08 21:46:46"
-date-modified: "2026-11-17 14:49:19"
+date-modified: "2026-12-10 22:05:41"
 ---
 
 # The Algorithmic Bureaucracy: The new material basis of the state

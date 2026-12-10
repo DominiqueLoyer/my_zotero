@@ -6,6 +6,7 @@ authors:
 date: "2021"
 year: "2021"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -13,7 +14,7 @@ zotero-key: "ANTPXKA5"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ANTPXKA5"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:59:55"
+date-modified: "2026-12-10 22:05:31"
 ---
 
 # Bias bounty hunters find that Twitter’s image-cropping algorithm is biased

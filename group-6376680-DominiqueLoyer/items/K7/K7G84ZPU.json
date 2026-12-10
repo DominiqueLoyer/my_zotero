@@ -29,12 +29,17 @@
 		],
 		"date": "2018",
 		"dateAdded": "2026-02-26T21:04:13Z",
-		"dateModified": "2026-02-26T21:06:51Z",
+		"dateModified": "2026-12-10T22:05:37Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "K7G84ZPU",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			}
+		],
 		"title": "Credibility Signals (Draft Community Group Report)",
 		"url": "https://www.w3.org/2018/10/credibility-tech/"
 	}
