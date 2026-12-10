@@ -14,7 +14,7 @@ zotero-key: "2LCGLDEB"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/2LCGLDEB"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:59:28"
+date-modified: "2026-12-10 22:09:02"
 ---
 
 # Algorithmes: ce sont les individus qu'il faut responsabiliser

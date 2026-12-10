@@ -14,6 +14,7 @@ pages: "1–11"
 url: "https://aclanthology.org/2021.emnlp-main.485/"
 language: "fr-CA"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:
@@ -22,7 +23,7 @@ zotero-key: "INUWMV2K"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/INUWMV2K"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:20:12"
+date-modified: "2026-12-10 22:08:56"
 ---
 
 # Explainable AI: a survey of the state-of-the-art in natural language generation

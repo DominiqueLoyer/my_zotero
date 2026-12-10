@@ -9,6 +9,7 @@ authors:
   - "Gagné, Christian"
 date: "2024-07-22"
 year: "2024"
+doi: "10.52202/079017-0733"
 url: "http://arxiv.org/abs/2406.18451"
 language: "en"
 tags:
@@ -23,7 +24,7 @@ zotero-key: "L9BDLEMM"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/L9BDLEMM"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:09:02"
 ---
 
 # Detecting Brittle Decisions for Free: Leveraging Margin Consistency in Deep Robust Classifiers

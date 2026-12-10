@@ -12,6 +12,7 @@ tags:
   - "Computer Science - Computation and Language"
   - "Computer Science - Information Retrieval"
   - "Computer Science - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/trec_rapport1_030326/PDFs"
@@ -19,7 +20,7 @@ zotero-key: "G2IZ6ZBH"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/G2IZ6ZBH"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:08:57"
 ---
 
 # Passage Re-ranking with BERT

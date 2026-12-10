@@ -20,7 +20,7 @@ zotero-key: "228WMNUZ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/228WMNUZ"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:08:55"
 ---
 
 # Embedding-based news recommendation for millions of users
