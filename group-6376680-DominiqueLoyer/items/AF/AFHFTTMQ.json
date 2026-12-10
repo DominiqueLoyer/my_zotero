@@ -85,11 +85,15 @@
 		],
 		"date": "2024",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:09:32Z",
 		"itemType": "document",
 		"key": "AFHFTTMQ",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

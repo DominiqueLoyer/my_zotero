@@ -73,7 +73,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/MHGJT6GP"
 	},
 	"zotero": {
-		"citationKey": "microsoftEraAIHow2025",
+		"citationKey": "microsoftEraAIHow2025a",
 		"collections": [
 			"QWNSFW73"
 		],
@@ -85,12 +85,16 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:09:28Z",
 		"itemType": "document",
 		"key": "MHGJT6GP",
 		"language": "fr-CA",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

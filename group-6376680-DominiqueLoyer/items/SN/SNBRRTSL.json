@@ -222,7 +222,7 @@
 		],
 		"date": "2013-09-07",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-12-10T22:00:29Z",
+		"dateModified": "2026-12-10T22:09:26Z",
 		"extra": "arXiv:1301.3781 [cs]",
 		"itemType": "preprint",
 		"key": "SNBRRTSL",
@@ -241,6 +241,10 @@
 		"tags": [
 			{
 				"tag": "Computer Science - Computation and Language",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{

@@ -87,7 +87,7 @@
 		],
 		"date": "2013-10-16",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T22:09:25Z",
 		"extra": "arXiv:1310.4546 [cs]",
 		"itemType": "preprint",
 		"key": "MKQ398UU",
@@ -105,6 +105,10 @@
 			},
 			{
 				"tag": "Statistics - Machine Learning",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{

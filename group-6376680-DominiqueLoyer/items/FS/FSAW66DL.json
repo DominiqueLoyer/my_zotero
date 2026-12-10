@@ -46,7 +46,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/FSAW66DL"
 	},
 	"zotero": {
-		"citationKey": "Microsoft2024a",
+		"citationKey": "microsoftResponsibleAIDashboard2024d",
 		"collections": [
 			"KRMD3KDT"
 		],
@@ -58,12 +58,16 @@
 		],
 		"date": "2024",
 		"dateAdded": "2026-03-08T21:46:46Z",
-		"dateModified": "2026-03-08T21:46:46Z",
+		"dateModified": "2026-12-10T22:09:33Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "FSAW66DL",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

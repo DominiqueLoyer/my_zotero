@@ -13,6 +13,7 @@ url: "http://arxiv.org/abs/1301.3781"
 language: "en"
 tags:
   - "Computer Science - Computation and Language"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/beamer_modelisation_030326/PDFs"
@@ -23,7 +24,7 @@ zotero-key: "SNBRRTSL"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/SNBRRTSL"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 22:00:29"
+date-modified: "2026-12-10 22:09:26"
 ---
 
 # Efficient Estimation of Word Representations in Vector Space

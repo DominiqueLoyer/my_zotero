@@ -15,6 +15,7 @@ tags:
   - "Computer Science - Computation and Language"
   - "Computer Science - Machine Learning"
   - "Statistics - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/trec_rapport1_030326/PDFs"
@@ -22,7 +23,7 @@ zotero-key: "MKQ398UU"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/MKQ398UU"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:09:25"
 ---
 
 # Distributed Representations of Words and Phrases and their Compositionality
