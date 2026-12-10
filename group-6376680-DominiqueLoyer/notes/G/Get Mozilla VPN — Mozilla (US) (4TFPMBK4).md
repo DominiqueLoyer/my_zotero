@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://www.mozilla.org/en-US/products/vpn/"
 language: "en"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "mes papiers et beamers"
@@ -11,7 +12,7 @@ zotero-key: "4TFPMBK4"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/4TFPMBK4"
 date-added: "2026-04-17 21:21:17"
-date-modified: "2026-04-17 21:21:17"
+date-modified: "2026-12-10 22:03:47"
 ---
 
 # Get Mozilla VPN — Mozilla (US)

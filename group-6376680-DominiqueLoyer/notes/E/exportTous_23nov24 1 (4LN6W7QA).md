@@ -2,6 +2,7 @@
 title: "exportTous_23nov24 1"
 item-type: "document"
 tags:
+  - "doi-fix:no-doi-found"
   - "notion"
 collections:
   - "myReferences"
@@ -9,7 +10,7 @@ zotero-key: "4LN6W7QA"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/4LN6W7QA"
 date-added: "2026-04-17 21:21:00"
-date-modified: "2026-04-17 21:21:00"
+date-modified: "2026-12-10 22:03:50"
 ---
 
 # exportTous_23nov24 1
