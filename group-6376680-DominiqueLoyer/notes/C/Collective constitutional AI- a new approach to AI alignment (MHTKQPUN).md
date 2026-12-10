@@ -8,6 +8,7 @@ year: "2024"
 url: "https://www.ncdd.org/"
 language: "fr-CA"
 tags:
+  - "doi-fix:no-doi-found"
   - "notion"
 collections:
   - "references_dic9401"
@@ -15,7 +16,7 @@ zotero-key: "MHTKQPUN"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/MHTKQPUN"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:09:05"
 ---
 
 # Collective constitutional AI: a new approach to AI alignment

@@ -46,7 +46,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/ZYX6ZM8J"
 	},
 	"zotero": {
-		"citationKey": "morozov2013real",
+		"citationKey": "morozovevgenyRealPrivacyProblem2013b",
 		"collections": [
 			"KRMD3KDT"
 		],
@@ -58,12 +58,16 @@
 		],
 		"date": "2013",
 		"dateAdded": "2026-03-08T21:46:46Z",
-		"dateModified": "2026-03-08T21:46:46Z",
+		"dateModified": "2026-12-10T22:09:11Z",
 		"extra": "Importé via SysCRED.",
 		"itemType": "journalArticle",
 		"key": "ZYX6ZM8J",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}
