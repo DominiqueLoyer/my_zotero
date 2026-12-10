@@ -11,6 +11,7 @@ publication: "Advances in neural information processing systems 31"
 pages: "2515–2524"
 language: "fr-CA"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:
@@ -19,7 +20,7 @@ zotero-key: "LLI3QIBJ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/LLI3QIBJ"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:20:12"
+date-modified: "2026-12-10 22:08:22"
 ---
 
 # Model agnostic supervised local explanations

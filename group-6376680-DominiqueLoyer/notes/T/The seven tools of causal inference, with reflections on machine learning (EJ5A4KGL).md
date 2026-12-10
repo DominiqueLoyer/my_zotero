@@ -9,7 +9,7 @@ publication: "Communications of the ACM"
 volume: "62"
 issue: "3"
 pages: "54–60"
-doi: "10.1145/3241334"
+doi: "10.1145/3241036"
 language: "fr-CA"
 tags:
   - "notion"
@@ -19,12 +19,16 @@ zotero-key: "EJ5A4KGL"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/EJ5A4KGL"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:08:26"
 ---
 
 # The seven tools of causal inference, with reflections on machine learning
 
 **Pearl, Judea**
+
+## Extra
+
+DOI Fix previous DOI: 10.1145/3241334
 
 ## Attachments
 

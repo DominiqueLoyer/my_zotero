@@ -6,6 +6,7 @@ authors:
 date: "2019"
 year: "2019"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -13,7 +14,7 @@ zotero-key: "R8V727WS"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/R8V727WS"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:08:20"
 ---
 
 # Police prédictive: un cadre et une nécessaire transparence

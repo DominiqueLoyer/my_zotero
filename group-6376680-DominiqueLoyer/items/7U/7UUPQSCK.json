@@ -19,7 +19,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/7UUPQSCK"
 	},
 	"zotero": {
-		"DOI": "10.48550/arXiv.1910.04210",
+		"DOI": "10.18653/v1/d19-1578",
 		"abstractNote": "Data-driven statistical Natural Language Processing (NLP) techniques leverage large amounts of language data to build models that can understand language. However, most language data reflect the public discourse at the time the data was produced, and hence NLP models are susceptible to learning incidental associations around named referents at a particular point in time, in addition to general linguistic meaning. An NLP system designed to model notions such as sentiment and toxicity should ideally produce scores that are independent of the identity of such entities mentioned in text and their social associations. For example, in a general purpose sentiment analysis system, a phrase such as I hate Katy Perry should be interpreted as having the same sentiment as I hate Taylor Swift. Based on this idea, we propose a generic evaluation framework, Perturbation Sensitivity Analysis, which detects unintended model biases related to named entities, and requires no new annotations or corpora. We demonstrate the utility of this analysis by employing it on two different NLP models --- a sentiment model and a toxicity model --- applied on online comments in English language from four different genres.",
 		"accessDate": "2026-03-14T17:35:05Z",
 		"archiveID": "arXiv:1910.04210",
@@ -46,8 +46,8 @@
 		],
 		"date": "2019-10-09",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-12-10T21:58:06Z",
-		"extra": "arXiv:1910.04210 [cs]",
+		"dateModified": "2026-12-10T22:08:17Z",
+		"extra": "arXiv:1910.04210 [cs]\nDOI Fix previous DOI: 10.48550/arXiv.1910.04210",
 		"itemType": "preprint",
 		"key": "7UUPQSCK",
 		"libraryCatalog": "arXiv.org",

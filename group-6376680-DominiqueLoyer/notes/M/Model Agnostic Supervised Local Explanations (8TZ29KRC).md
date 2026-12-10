@@ -5,7 +5,7 @@ authors:
   - "Plumb, Gregory and Molitor, David and Talwalkar, Ameet S."
 date: "2022"
 year: "2022"
-doi: "10.14428/esann/2022.es2022-34"
+doi: "10.14428/esann/2022.ES2022-34"
 tags:
   - "notion"
 collections:
@@ -14,7 +14,7 @@ zotero-key: "8TZ29KRC"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/8TZ29KRC"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:08:21"
 ---
 
 # Model Agnostic Supervised Local Explanations
@@ -24,6 +24,7 @@ date-modified: "2026-12-10 21:58:06"
 ## Extra
 
 Importé via SysCRED.
+DOI Fix previous DOI: 10.14428/esann/2022.es2022-34
 
 ## Attachments
 

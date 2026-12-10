@@ -71,7 +71,7 @@
 		],
 		"date": "2018",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:20:12Z",
+		"dateModified": "2026-12-10T22:08:22Z",
 		"itemType": "conferencePaper",
 		"key": "LLI3QIBJ",
 		"language": "fr-CA",
@@ -79,6 +79,10 @@
 		"proceedingsTitle": "Advances in neural information processing systems 31",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},
