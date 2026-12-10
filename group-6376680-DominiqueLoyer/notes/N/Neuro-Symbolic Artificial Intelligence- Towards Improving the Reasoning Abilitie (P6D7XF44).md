@@ -12,7 +12,7 @@ authors:
   - "Li, Yu-Feng"
 date: "2025-08-19"
 year: "2025"
-doi: "10.48550/arXiv.2508.13678"
+doi: "10.24963/ijcai.2025/1195"
 url: "http://arxiv.org/abs/2508.13678"
 tags:
   - "Computer Science - Artificial Intelligence"
@@ -24,7 +24,7 @@ zotero-key: "P6D7XF44"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/P6D7XF44"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:04:38"
 ---
 
 # Neuro-Symbolic Artificial Intelligence: Towards Improving the Reasoning Abilities of Large Language Models
@@ -38,6 +38,7 @@ Large Language Models (LLMs) have shown promising results across various tasks, 
 ## Extra
 
 arXiv:2508.13678 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2508.13678
 
 ---
 

@@ -22,6 +22,7 @@ tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Computation and Language"
   - "Computer Science - Information Retrieval"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/240226/PDFs"
@@ -31,7 +32,7 @@ zotero-key: "RJPVCUMR"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/RJPVCUMR"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:58"
+date-modified: "2026-12-10 22:04:34"
 ---
 
 # A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models
