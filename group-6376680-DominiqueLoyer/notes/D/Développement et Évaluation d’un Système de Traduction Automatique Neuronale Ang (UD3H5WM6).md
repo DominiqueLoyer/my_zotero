@@ -5,6 +5,7 @@ authors:
   - "Loyer, Dominique S"
 language: "fr"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:
@@ -13,7 +14,7 @@ zotero-key: "UD3H5WM6"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/UD3H5WM6"
 date-added: "2026-04-17 21:21:17"
-date-modified: "2026-04-17 21:21:22"
+date-modified: "2026-12-10 22:12:57"
 ---
 
 # Développement et Évaluation d’un Système de Traduction Automatique Neuronale Anglais–Russe

@@ -113,7 +113,7 @@
 			}
 		],
 		"dateAdded": "2026-04-17T21:21:17Z",
-		"dateModified": "2026-04-17T21:21:22Z",
+		"dateModified": "2026-12-10T22:12:57Z",
 		"extra": "abstractTranslation: This report presents the development and evaluation of an English–Russian neural machine translation (NMT) system (EN→RU). Using the Hugging Face Transformers library (Wolf et al., 2020) and a pre-trained Helsinki-NLP/opus-mt-en-ru model (JunczysDowmunt and Grundkiewicz, 2018) based on the Transformer architecture (Vaswani et al., 2017), we fine-tuned the model on a subset of 10,000 sentence pairs from the opus_books parallel corpus (Tiedemann, 2012). The system was trained for 3 epochs in a Kaggle environment (T4 GPU). Evaluation on a held-out test set from the same corpus yielded SacreBLEU 22.6 and chrF 48.5.",
 		"itemType": "journalArticle",
 		"key": "UD3H5WM6",
@@ -121,6 +121,10 @@
 		"libraryCatalog": "Zotero",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},
