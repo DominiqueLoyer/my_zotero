@@ -1,6 +1,7 @@
 ---
 title: "references copie"
 item-type: "document"
+doi: "10.1163/2214-8264_dutchpamphlets-kb0-kb00232"
 language: "fr-CA"
 tags:
   - "notion"

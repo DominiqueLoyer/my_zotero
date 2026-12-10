@@ -3,6 +3,7 @@ title: "referencesInfo_2005"
 item-type: "document"
 language: "fr-CA"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "myReferences"
@@ -10,7 +11,7 @@ zotero-key: "UPABWJPX"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/UPABWJPX"
 date-added: "2026-04-17 21:21:00"
-date-modified: "2026-04-17 21:21:00"
+date-modified: "2026-12-10 22:03:16"
 ---
 
 # referencesInfo_2005
