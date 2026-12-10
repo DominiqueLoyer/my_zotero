@@ -16,7 +16,7 @@ zotero-key: "DGGDBWJE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/DGGDBWJE"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-12-09 16:40:01"
+date-modified: "2026-12-10 21:44:33"
 ---
 
 # Bullshit jobs
