@@ -15,6 +15,7 @@ tags:
   - "Sequence-a-Sequence"
   - "TAL"
   - "Traduction Automatique"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "completeLoyer_100126"
@@ -22,7 +23,7 @@ zotero-key: "7NG87U4V"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/7NG87U4V"
 date-added: "2026-04-17 21:22:07"
-date-modified: "2026-04-17 21:22:07"
+date-modified: "2026-12-10 22:11:25"
 ---
 
 # Systeme de traduction automatique neuronal du russe vers l'anglais

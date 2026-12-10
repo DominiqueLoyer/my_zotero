@@ -89,7 +89,7 @@
 	"zotero": {
 		"DOI": "10.13140/RG.2.2.21668.18563",
 		"ISBN": "978-1-0699904-9-5",
-		"citationKey": "loyerSystemeTraductionAutomatique2025",
+		"citationKey": "loyerSystemeTraductionAutomatique2025f",
 		"collections": [
 			"RJVJKNN2"
 		],
@@ -102,7 +102,7 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-04-17T21:22:07Z",
-		"dateModified": "2026-04-17T21:22:07Z",
+		"dateModified": "2026-12-10T22:11:25Z",
 		"extra": "titleTranslation: Neural machine translation system from Russian to English",
 		"itemType": "conferencePaper",
 		"key": "7NG87U4V",
@@ -123,6 +123,10 @@
 			},
 			{
 				"tag": "Traduction Automatique"
+			},
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
 			},
 			{
 				"tag": "notion"

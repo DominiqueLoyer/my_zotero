@@ -15,12 +15,13 @@ tags:
   - "Sequence-a-Sequence"
   - "TAL"
   - "Traduction Automatique"
+  - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "MMTQCG9X"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/MMTQCG9X"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:01:07"
+date-modified: "2026-12-10 22:11:29"
 ---
 
 # Systeme de traduction automatique neuronal du russe vers l'anglais
