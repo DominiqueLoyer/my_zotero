@@ -48,7 +48,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/DHHN3PF4"
 	},
 	"zotero": {
-		"citationKey": "siganosExplainingInterpretingBlackbox2017a",
+		"citationKey": "siganosExplainingInterpretingBlackbox2017",
 		"collections": [
 			"QWNSFW73"
 		],
@@ -71,13 +71,17 @@
 		],
 		"date": "2017",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:20:12Z",
+		"dateModified": "2026-12-10T22:06:50Z",
 		"itemType": "journalArticle",
 		"key": "DHHN3PF4",
 		"language": "fr-CA",
 		"publicationTitle": "arXiv preprint arXiv:1711.02222",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			},

@@ -11,7 +11,7 @@ publication: "Work, Employment and Society"
 volume: "35"
 issue: "5"
 pages: "851–870"
-doi: "10.1177/0950017020947198"
+doi: "10.1177/09500170211015067"
 language: "fr-CA"
 tags:
   - "notion"
@@ -21,12 +21,16 @@ zotero-key: "Y9LFD5AV"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/Y9LFD5AV"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:06:48"
 ---
 
 # Alienation is not ‘bullshit’: an empirical critique of Graeber’s theory of BS jobs
 
 **Soffia, Magdalena; Wood, Alex J.; Burchell, Brendan**
+
+## Extra
+
+DOI Fix previous DOI: 10.1177/0950017020947198
 
 ## Attachments
 

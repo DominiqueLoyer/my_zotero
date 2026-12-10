@@ -7,6 +7,7 @@ date: "2022"
 year: "2022"
 doi: "10.1145/3529867"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -15,7 +16,7 @@ zotero-key: "836BSS3F"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/836BSS3F"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:53"
+date-modified: "2026-12-10 22:06:47"
 ---
 
 # A Survey of Explainable AI: A Human-in-the-Loop Perspective

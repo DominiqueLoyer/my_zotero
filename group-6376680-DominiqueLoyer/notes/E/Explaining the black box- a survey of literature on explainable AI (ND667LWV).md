@@ -22,7 +22,7 @@ zotero-key: "ND667LWV"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ND667LWV"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:06:49"
 ---
 
 # Explaining the black box: a survey of literature on explainable AI
