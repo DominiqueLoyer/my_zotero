@@ -7,6 +7,7 @@ date: "2015"
 year: "2015"
 publisher: "Harvard University Press"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "GS_301225.bibtex"
@@ -14,7 +15,7 @@ zotero-key: "TQDZYSRB"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/TQDZYSRB"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-11-17 18:04:40"
+date-modified: "2026-12-10 21:45:16"
 ---
 
 # The black box society: The secret algorithms that control money and information
