@@ -72,7 +72,7 @@
 		],
 		"date": "2023",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:05:51Z",
 		"issue": "1",
 		"itemType": "journalArticle",
 		"key": "9N967XZH",
@@ -81,6 +81,10 @@
 		"publicationTitle": "Artificial Intelligence Review",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

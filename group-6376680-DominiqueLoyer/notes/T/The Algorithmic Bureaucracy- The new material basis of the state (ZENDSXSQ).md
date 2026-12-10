@@ -14,6 +14,7 @@ pages: "1–16"
 doi: "10.1080/1369118X.2020.1726493"
 language: "fr-CA"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "references_dic9401"
@@ -21,7 +22,7 @@ zotero-key: "ZENDSXSQ"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ZENDSXSQ"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:05:48"
 ---
 
 # The Algorithmic Bureaucracy: The new material basis of the state

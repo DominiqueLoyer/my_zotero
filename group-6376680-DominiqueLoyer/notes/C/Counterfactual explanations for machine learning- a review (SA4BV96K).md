@@ -8,6 +8,7 @@ authors:
 date: "2020"
 year: "2020"
 publication: "AAAI workshop on explainable artificial intelligence"
+doi: "10.1145/3677119"
 url: "https://arxiv.org/abs/2007.10427"
 tags:
   - "notion"
