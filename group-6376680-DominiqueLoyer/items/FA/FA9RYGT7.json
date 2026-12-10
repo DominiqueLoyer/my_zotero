@@ -58,12 +58,16 @@
 		],
 		"date": "2021",
 		"dateAdded": "2026-04-17T21:19:41Z",
-		"dateModified": "2026-04-17T21:19:41Z",
+		"dateModified": "2026-12-10T22:06:17Z",
 		"itemType": "document",
 		"key": "FA9RYGT7",
 		"language": "fr-CA",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "doi-fix:low-confidence",
+				"type": 1
+			},
 			{
 				"tag": "notion"
 			}

@@ -14,7 +14,7 @@ zotero-key: "MVV67M6B"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/MVV67M6B"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:06:21"
 ---
 
 # Twitter’s bias bounty shows the value of diverse perspectives in AI

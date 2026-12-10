@@ -5,7 +5,7 @@ authors:
   - "Symbio6"
 date: "2024"
 year: "2024"
-doi: "10.1108/oxan-db287242"
+doi: "10.1108/OXAN-DB287242"
 tags:
   - "notion"
 collections:
@@ -14,7 +14,7 @@ zotero-key: "RB7EFAB4"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/RB7EFAB4"
 date-added: "2026-03-08 21:46:46"
-date-modified: "2026-03-08 21:46:46"
+date-modified: "2026-12-10 22:06:21"
 ---
 
 # EU AI Act Criticism: Key Risks, Challenges \& Industry Concern
@@ -24,6 +24,7 @@ date-modified: "2026-03-08 21:46:46"
 ## Extra
 
 Importé via SysCRED.
+DOI Fix previous DOI: 10.1108/oxan-db287242
 
 ## Attachments
 

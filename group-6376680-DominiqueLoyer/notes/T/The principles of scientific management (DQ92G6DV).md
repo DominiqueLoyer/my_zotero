@@ -6,6 +6,7 @@ authors:
 date: "1911"
 year: "1911"
 publisher: "Harper & Brothers"
+doi: "10.55094/holistence.457"
 language: "fr-CA"
 tags:
   - "notion"
@@ -15,7 +16,7 @@ zotero-key: "DQ92G6DV"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/DQ92G6DV"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:06:14"
 ---
 
 # The principles of scientific management

@@ -14,7 +14,7 @@ zotero-key: "BYGMHP26"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/BYGMHP26"
 date-added: "2026-03-08 21:46:46"
-date-modified: "2026-03-08 21:46:46"
+date-modified: "2026-12-10 22:06:21"
 ---
 
 # Twitter’s bias bounty shows the value of diverse perspectives in AI

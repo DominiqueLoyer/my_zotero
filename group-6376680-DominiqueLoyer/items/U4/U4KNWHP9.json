@@ -75,7 +75,7 @@
 		],
 		"date": "2023-10-31",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-04-17T21:22:52Z",
+		"dateModified": "2026-12-10T22:06:20Z",
 		"extra": "arXiv:2310.20467 [cs]",
 		"itemType": "preprint",
 		"key": "U4KNWHP9",
@@ -90,6 +90,10 @@
 			},
 			{
 				"tag": "Computer Science - Computation and Language",
+				"type": 1
+			},
+			{
+				"tag": "doi-fix:low-confidence",
 				"type": 1
 			},
 			{

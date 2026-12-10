@@ -12,6 +12,7 @@ url: "http://arxiv.org/abs/2310.20467"
 tags:
   - "Computer Science - Artificial Intelligence"
   - "Computer Science - Computation and Language"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/trec_rapport1_030326/PDFs"
@@ -19,7 +20,7 @@ zotero-key: "U4KNWHP9"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/U4KNWHP9"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:06:20"
 ---
 
 # ACL Anthology Helper: A Tool to Retrieve and Manage Literature from ACL Anthology

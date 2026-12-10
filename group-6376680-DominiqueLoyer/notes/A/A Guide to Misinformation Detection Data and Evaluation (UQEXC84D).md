@@ -14,7 +14,7 @@ authors:
   - "Pelrine, Kellin"
 date: "2025-08-02"
 year: "2025"
-doi: "10.48550/arXiv.2411.05060"
+doi: "10.1145/3711896.3737437"
 url: "http://arxiv.org/abs/2411.05060"
 tags:
   - "Computer Science - Computation and Language"
@@ -30,7 +30,7 @@ zotero-key: "UQEXC84D"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/UQEXC84D"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:29"
+date-modified: "2026-12-10 22:06:12"
 ---
 
 # A Guide to Misinformation Detection Data and Evaluation
@@ -44,6 +44,7 @@ Misinformation is a complex societal issue, and mitigating solutions are difficu
 ## Extra
 
 arXiv:2411.05060 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2411.05060
 
 ## Attachments
 
