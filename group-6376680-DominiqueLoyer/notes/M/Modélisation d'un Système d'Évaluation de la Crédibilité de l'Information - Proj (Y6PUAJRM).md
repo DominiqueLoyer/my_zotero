@@ -10,6 +10,7 @@ url: "https://doi.org/10.13140/RG.2.2.11827.95526"
 language: "fr"
 tags:
   - "Modélisation, Système hybride, Crédibilité de l'information,  intelligence artificielle explicable"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "mes papiers et beamers"
@@ -17,7 +18,7 @@ zotero-key: "Y6PUAJRM"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/Y6PUAJRM"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:12:25"
 ---
 
 # Modélisation d'un Système d'Évaluation de la Crédibilité de l'Information - Projet 1 de modélisation, DIC-9251

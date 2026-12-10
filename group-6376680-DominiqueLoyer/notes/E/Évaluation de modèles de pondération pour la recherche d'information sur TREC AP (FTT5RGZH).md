@@ -10,6 +10,7 @@ url: "https://doi.org/10.13140/RG.2.2.21668.18563  ORCID=\"0009-0003-9713-7109\"
 language: "fr"
 tags:
   - "TALN;TREC;NLP;Information Retrieval;TALN; Recherche information; RM3;"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "mes papiers et beamers"
@@ -17,7 +18,7 @@ zotero-key: "FTT5RGZH"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/FTT5RGZH"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-01-09 20:19:09"
+date-modified: "2026-12-10 22:12:29"
 ---
 
 # Évaluation de modèles de pondération pour la recherche d'information sur TREC AP 88-90 - Cours DIC-9345 TALN Présenté à Ngoc Tan Lê
