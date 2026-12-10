@@ -23,7 +23,7 @@ zotero-key: "3LFK5K6G"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/3LFK5K6G"
 date-added: "2025-05-06 20:15:10"
-date-modified: "2026-12-10 21:44:36"
+date-modified: "2026-12-10 21:53:40"
 ---
 
 # Bureaucratie

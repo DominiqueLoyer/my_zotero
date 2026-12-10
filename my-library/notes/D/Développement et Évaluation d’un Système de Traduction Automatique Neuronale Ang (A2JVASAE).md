@@ -17,7 +17,7 @@ zotero-key: "A2JVASAE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/A2JVASAE"
 date-added: "2025-05-01 04:37:08"
-date-modified: "2026-12-10 21:44:39"
+date-modified: "2026-12-10 21:53:40"
 ---
 
 # Développement et Évaluation d’un Système de Traduction Automatique Neuronale Anglais–Russe
