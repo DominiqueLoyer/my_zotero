@@ -8,7 +8,7 @@ authors:
   - "Hitzler, Pascal"
 date: "2021-05-14"
 year: "2021"
-doi: "10.48550/arXiv.2105.05330"
+doi: "10.3233/aic-210084"
 url: "http://arxiv.org/abs/2105.05330"
 tags:
   - "Computer Science - Artificial Intelligence"
@@ -20,7 +20,7 @@ zotero-key: "XVF3ZHCW"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/XVF3ZHCW"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:07:35"
 ---
 
 # Neuro-Symbolic Artificial Intelligence: Current Trends
@@ -34,6 +34,7 @@ Neuro-Symbolic Artificial Intelligence -- the combination of symbolic methods wi
 ## Extra
 
 arXiv:2105.05330 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.2105.05330
 
 ---
 
