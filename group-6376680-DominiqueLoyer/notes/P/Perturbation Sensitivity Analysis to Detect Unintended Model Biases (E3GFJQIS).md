@@ -7,7 +7,7 @@ authors:
   - "Mitchell, Margaret"
 date: "2019-10-09"
 year: "2019"
-doi: "10.48550/arXiv.1910.04210"
+doi: "10.18653/v1/d19-1578"
 url: "http://arxiv.org/abs/1910.04210"
 tags:
   - "Computer Science - Computation and Language"
@@ -18,7 +18,7 @@ zotero-key: "E3GFJQIS"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/E3GFJQIS"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:08:12"
 ---
 
 # Perturbation Sensitivity Analysis to Detect Unintended Model Biases
@@ -32,6 +32,7 @@ Data-driven statistical Natural Language Processing (NLP) techniques leverage la
 ## Extra
 
 arXiv:1910.04210 [cs]
+DOI Fix previous DOI: 10.48550/arXiv.1910.04210
 
 ---
 

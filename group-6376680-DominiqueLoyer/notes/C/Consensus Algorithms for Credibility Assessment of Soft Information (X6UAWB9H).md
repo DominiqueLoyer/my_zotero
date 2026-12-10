@@ -12,7 +12,7 @@ zotero-key: "X6UAWB9H"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/X6UAWB9H"
 date-added: "2026-02-26 21:04:13"
-date-modified: "2026-02-26 21:06:52"
+date-modified: "2026-12-10 22:08:07"
 ---
 
 # Consensus Algorithms for Credibility Assessment of Soft Information

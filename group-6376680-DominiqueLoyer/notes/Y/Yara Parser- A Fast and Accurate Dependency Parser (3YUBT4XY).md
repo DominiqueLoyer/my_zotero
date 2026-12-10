@@ -10,6 +10,7 @@ doi: "10.48550/arXiv.1503.06733"
 url: "http://arxiv.org/abs/1503.06733"
 tags:
   - "Computer Science - Computation and Language"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/dic9401/PDFs"
@@ -17,7 +18,7 @@ zotero-key: "3YUBT4XY"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/3YUBT4XY"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:08:06"
 ---
 
 # Yara Parser: A Fast and Accurate Dependency Parser

@@ -20,6 +20,7 @@ tags:
   - "Computer Science - Computation and Language"
   - "Computer Science - Machine Learning"
   - "Statistics - Machine Learning"
+  - "doi-fix:low-confidence"
   - "notion"
 collections:
   - "_ALL_CIT_140326/NMT_en-ru_040326/PDFs"
@@ -27,7 +28,7 @@ zotero-key: "ADZUF48S"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ADZUF48S"
 date-added: "2026-04-17 21:22:52"
-date-modified: "2026-04-17 21:22:52"
+date-modified: "2026-12-10 22:08:07"
 ---
 
 # Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer
