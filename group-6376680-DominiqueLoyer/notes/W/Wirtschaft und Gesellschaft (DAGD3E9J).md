@@ -14,7 +14,7 @@ zotero-key: "DAGD3E9J"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/DAGD3E9J"
 date-added: "2026-02-26 21:03:22"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:05:03"
 ---
 
 # Wirtschaft und Gesellschaft

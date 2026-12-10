@@ -14,7 +14,7 @@ zotero-key: "CXAG5V8G"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/CXAG5V8G"
 date-added: "2026-03-08 21:47:13"
-date-modified: "2026-12-10 21:58:06"
+date-modified: "2026-12-10 22:05:02"
 ---
 
 # Wirtschaft und Gesellschaft

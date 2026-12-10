@@ -19,6 +19,7 @@ publication: "arXiv preprint arXiv:2302.11382"
 url: "https://arxiv.org/abs/2302.11382"
 language: "fr-CA"
 tags:
+  - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
 collections:
@@ -27,7 +28,7 @@ zotero-key: "5VZDV9IU"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/5VZDV9IU"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:20:13"
+date-modified: "2026-12-10 22:05:02"
 ---
 
 # A prompt pattern catalog to enhance prompt engineering with chatgpt

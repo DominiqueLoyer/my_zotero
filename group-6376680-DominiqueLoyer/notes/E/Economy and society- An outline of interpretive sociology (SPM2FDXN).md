@@ -6,6 +6,7 @@ authors:
 date: "1978"
 year: "1978"
 publisher: "University of California Press"
+doi: "10.1002/9780470755679.ch3"
 language: "fr-CA"
 tags:
   - "notion"
@@ -15,7 +16,7 @@ zotero-key: "SPM2FDXN"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/SPM2FDXN"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:05:06"
 ---
 
 # Economy and society: An outline of interpretive sociology

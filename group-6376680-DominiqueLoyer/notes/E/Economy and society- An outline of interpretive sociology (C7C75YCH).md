@@ -6,6 +6,7 @@ authors:
 date: "1968"
 year: "1968"
 publisher: "Bedminster Press"
+doi: "10.1002/9780470755679.ch3"
 language: "fr-CA"
 tags:
   - "notion"
@@ -15,7 +16,7 @@ zotero-key: "C7C75YCH"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/C7C75YCH"
 date-added: "2026-04-17 21:19:41"
-date-modified: "2026-04-17 21:19:41"
+date-modified: "2026-12-10 22:05:07"
 ---
 
 # Economy and society: An outline of interpretive sociology
