@@ -7,6 +7,7 @@ authors:
   - "Gurevych, Iryna"
 date: "2024-07-16"
 year: "2024"
+doi: "10.18653/v1/2025.acl-long.1404"
 url: "http://arxiv.org/abs/2407.11770"
 language: "en"
 tags:
@@ -21,7 +22,7 @@ zotero-key: "R89VAE4I"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/R89VAE4I"
 date-added: "2026-04-17 21:21:41"
-date-modified: "2026-04-17 21:21:41"
+date-modified: "2026-12-10 22:04:45"
 ---
 
 # Robust Utility-Preserving Text Anonymization Based on Large Language Models

@@ -24,7 +24,7 @@
 		"zoteroURI": "zotero://select/groups/6376680/items/PPAXALQK"
 	},
 	"zotero": {
-		"DOI": "10.48550/arXiv.2508.13678",
+		"DOI": "10.24963/ijcai.2025/1195",
 		"abstractNote": "Large Language Models (LLMs) have shown promising results across various tasks, yet their reasoning capabilities remain a fundamental challenge. Developing AI systems with strong reasoning capabilities is regarded as a crucial milestone in the pursuit of Artificial General Intelligence (AGI) and has garnered considerable attention from both academia and industry. Various techniques have been explored to enhance the reasoning capabilities of LLMs, with neuro-symbolic approaches being a particularly promising way. This paper comprehensively reviews recent developments in neuro-symbolic approaches for enhancing LLM reasoning. We first present a formalization of reasoning tasks and give a brief introduction to the neurosymbolic learning paradigm. Then, we discuss neuro-symbolic methods for improving the reasoning capabilities of LLMs from three perspectives: Symbolic->LLM, LLM->Symbolic, and LLM+Symbolic. Finally, we discuss several key challenges and promising future directions. We have also released a GitHub repository including papers and resources related to this survey: https://github.com/LAMDASZ-ML/Awesome-LLM-Reasoning-with-NeSy.",
 		"accessDate": "2026-03-14T17:34:28Z",
 		"archiveID": "arXiv:2508.13678",
@@ -76,8 +76,8 @@
 		],
 		"date": "2025-08-19",
 		"dateAdded": "2026-04-17T21:22:52Z",
-		"dateModified": "2026-12-10T21:58:06Z",
-		"extra": "arXiv:2508.13678 [cs]",
+		"dateModified": "2026-12-10T22:04:44Z",
+		"extra": "arXiv:2508.13678 [cs]\nDOI Fix previous DOI: 10.48550/arXiv.2508.13678",
 		"itemType": "preprint",
 		"key": "PPAXALQK",
 		"libraryCatalog": "arXiv.org",
