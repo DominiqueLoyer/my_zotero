@@ -24,7 +24,7 @@ OpenAlex: W4226280022
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/2022Recommender-3129fa248c57818bb7adc8b251536223)
+- [Notion](https://app.notion.com/p/Recommender-Systems-Handbook-2022-4399fa248c5781d6a97fc53b403f215a)
 
 ---
 

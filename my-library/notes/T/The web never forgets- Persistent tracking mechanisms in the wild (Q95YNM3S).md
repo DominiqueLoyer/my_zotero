@@ -28,7 +28,7 @@ We present the first large-scale studies of three advanced web tracking mechanis
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/2fb9a1c37b5728ae34de8f689dd3265b3263d735-2e29fa248c57815a8831f9e92c2e5b06)
+- [Notion](https://app.notion.com/p/The-web-never-forgets-Persistent-tracking-mechanisms-in-the-wild-2014-4399fa248c5781fcba24e0ca5c3c9496)
 
 ---
 

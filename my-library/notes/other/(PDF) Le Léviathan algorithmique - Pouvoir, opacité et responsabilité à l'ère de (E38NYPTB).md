@@ -21,7 +21,7 @@ titleTranslation: (PDF) The Algorithmic Leviathan: Power, Opacity, and Responsib
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/PDFLeviathanAlgorithmique-2ea9fa248c57810f9985e496038bb7d2)
+- [Notion](https://app.notion.com/p/PDF-Le-L-viathan-algorithmique-Pouvoir-opacit-et-responsabilit-l-re-de-l-intelligence-artif-4399fa248c5781d5a345daffbec26832)
 
 ---
 

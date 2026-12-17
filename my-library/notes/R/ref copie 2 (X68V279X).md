@@ -18,7 +18,7 @@ date-modified: "2026-11-18 01:59:05"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/RefCopie2-2ea9fa248c57812e8af1e31a174b47c1)
+- [Notion](https://app.notion.com/p/ref-copie-2-4399fa248c5781db8ecada84ce365964)
 - [ref copie 2.bib](../../attachments/HR/HRR7JBLS/ref%20copie%202.bib)
 
 ---

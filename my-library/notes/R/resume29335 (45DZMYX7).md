@@ -17,7 +17,7 @@ date-modified: "2026-11-18 02:00:05"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/Resume29335-2ea9fa248c5781f09a46d2d73040e81a)
+- [Notion](https://app.notion.com/p/resume29335-4399fa248c5781b0b096cb4181b78dc3)
 - [resume29335.bib](../../attachments/3E/3EYUQ89D/resume29335.bib)
 
 ---

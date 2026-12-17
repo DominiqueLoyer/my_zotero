@@ -17,7 +17,7 @@ date-modified: "2026-11-18 01:59:10"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/Ref1308-2ea9fa248c5781fdafb1ddeec39eb23b)
+- [Notion](https://app.notion.com/p/ref1308-4399fa248c57812bb443da40e70a780b)
 - [ref1308.bib](../../attachments/SV/SV26BR27/ref1308.bib)
 
 ---

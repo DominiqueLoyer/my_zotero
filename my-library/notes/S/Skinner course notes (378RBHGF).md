@@ -16,7 +16,7 @@ date-modified: "2026-11-18 13:59:51"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/SkinnerCourseNotes-2e19fa248c57813faf10fd3920551ea6)
+- [Notion](https://app.notion.com/p/Skinner-course-notes-4399fa248c578192b93fe43d4669a2ff)
 - [_.pdf](../../attachments/3Z/3ZCXW7D4/_.pdf)
 
 ---

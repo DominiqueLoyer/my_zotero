@@ -17,7 +17,7 @@ date-modified: "2026-01-27 00:06:27"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/Instant-2f59fa248c57818b9074fcb43a016abf)
+- [Notion](https://app.notion.com/p/Un-instant-4399fa248c5781009dffd5a7c8ef751f)
 
 ---
 

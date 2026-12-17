@@ -17,7 +17,7 @@ date-modified: "2026-11-18 01:59:27"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/RefInfoTrashed20250528-2ea9fa248c57815c880be0940f4ba026)
+- [Notion](https://app.notion.com/p/refInfo-trashed-2025-05-28-14-38-09-2-4399fa248c578115b378cc96cfcb41a9)
 - [refInfo (trashed 2025-05-28 14-38-09) 2.bib](../../attachments/6Q/6QILDZCU/refInfo%20(trashed%202025-05-28%2014-38-09)%202.bib)
 
 ---

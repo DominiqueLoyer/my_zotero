@@ -15,7 +15,7 @@ date-modified: "2025-12-05 22:25:24"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/Thesis30-2c09fa248c578173aba0ca945e6b3389)
+- [Notion](https://app.notion.com/p/Thesis-in-30-4399fa248c57813c9b0ac0d31fa230d2)
 
 ---
 

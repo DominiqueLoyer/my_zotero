@@ -18,7 +18,7 @@ date-modified: "2026-11-18 01:59:23"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/ReferencesVFTrashed20250528-2ea9fa248c578102babbd36ef57b2845)
+- [Notion](https://app.notion.com/p/referencesVF-trashed-2025-05-28-14-37-59-1-at-4399fa248c5781a392ebc2dd507e2579)
 - [referencesVF (trashed 2025-05-28 14-37-59) 1-at.bib](../../attachments/LC/LCEC6Q65/referencesVF%20(trashed%202025-05-28%2014-37-59)%201-at.bib)
 
 ---

@@ -18,7 +18,7 @@ date-modified: "2026-11-18 13:59:56"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/StartZoteroDocumentation-2ea9fa248c5781fa9546dab3192b35a3)
+- [Notion](https://app.notion.com/p/start-Zotero-Documentation-4399fa248c5781f29a87c261eb50f079)
 - [support.html](../../attachments/SI/SIQKGR5H/support.html)
 
 ---

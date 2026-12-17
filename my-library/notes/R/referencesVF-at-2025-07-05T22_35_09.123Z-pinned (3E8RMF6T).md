@@ -18,7 +18,7 @@ date-modified: "2026-11-18 01:59:24"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/ReferencesVFat20250705T22_35_09123Zpinned-2ea9fa248c578110ab5fcfbb26d3a9d5)
+- [Notion](https://app.notion.com/p/referencesVF-at-2025-07-05T22_35_09-123Z-pinned-4399fa248c5781ea9e60e74df502fcf7)
 - [referencesVF-at-2025-07-05T22_35_09.123Z-pinned.bib](../../attachments/6W/6WIRZW7F/referencesVF-at-2025-07-05T22_35_09.123Z-pinned.bib)
 
 ---

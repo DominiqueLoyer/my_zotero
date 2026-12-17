@@ -29,7 +29,7 @@ Page Version ID: 220572048
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/ReconnaissanceDentitesNommees2024-2c09fa248c57813a8213e61a34590697)
+- [Notion](https://app.notion.com/p/Reconnaissance-d-entit-s-nomm-es-2024-4399fa248c5781749e50fd996862c7eb)
 - [Reconnaissance_d'entités_nommées.html](https://fr.wikipedia.org/wiki/Reconnaissance_d%27entit%C3%A9s_nomm%C3%A9es)
 
 ---

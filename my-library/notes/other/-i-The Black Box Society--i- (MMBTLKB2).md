@@ -31,7 +31,7 @@ abstractTranslation: The Black Box Society: The Secret Algorithms That Control M
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/BlackBoxSociety2025-2c09fa248c57819aab3fe49e8f2fec72)
+- [Notion](https://app.notion.com/p/i-The-Black-Box-Society-i-2025-4399fa248c578109b548d1b0b4c77805)
 - [index.html](../../attachments/K3/K3YXL3A5/index.html)
 
 ---

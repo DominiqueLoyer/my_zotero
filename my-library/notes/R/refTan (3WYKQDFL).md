@@ -18,7 +18,7 @@ date-modified: "2026-11-18 01:59:30"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/RefTan-2ea9fa248c5781f08774f810b2642c05)
+- [Notion](https://app.notion.com/p/refTan-4399fa248c57818eae02f8460ccc1e1d)
 - [refTan.bib](../../attachments/LF/LF8EW4C9/refTan.bib)
 
 ---

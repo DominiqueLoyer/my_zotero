@@ -24,7 +24,7 @@ OpenAlex: W2535603283
 ## Attachments
 
 - [graph.html](../../attachments/JZ/JZZBHVGZ/graph.html)
-- [Notion](notion://www.notion.so/OnlineTracking1millionsite-2c09fa248c5781fd8b28e2698554ec5b)
+- [Notion](https://app.notion.com/p/Online-Tracking-A-1-million-site-Measurement-and-Analysis-4399fa248c57817e9de5de35273343b7)
 
 ---
 

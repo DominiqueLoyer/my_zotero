@@ -17,7 +17,7 @@ date-modified: "2025-12-05 22:24:15"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/XAIExplainableArtificial-2c09fa248c5781cb9d30f0c32e2b0d88)
+- [Notion](https://app.notion.com/p/XAI-Explainable-artificial-intelligence-4399fa248c5781cc8bbfce7535839a3a)
 - [graph.html](../../attachments/5T/5TY8X2H9/graph.html)
 
 ---

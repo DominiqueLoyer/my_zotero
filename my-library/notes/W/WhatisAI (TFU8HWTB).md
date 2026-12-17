@@ -16,7 +16,7 @@ date-modified: "2025-12-05 22:24:25"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/WhatisAI-2c09fa248c57811c8b49dcee1ee723a0)
+- [Notion](https://app.notion.com/p/WhatisAI-4399fa248c578131a125c5d3c1dd0d02)
 - [WhatisAI.pdf](../../attachments/D6/D6VWDDK2/WhatisAI.pdf)
 
 ---

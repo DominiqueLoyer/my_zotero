@@ -19,7 +19,7 @@ date-modified: "2026-11-18 01:56:57"
 ## Attachments
 
 - [notebooklm.google.com.html](../../attachments/MQ/MQ2IN7BE/notebooklm.google.com.html)
-- [Notion](notion://www.notion.so/NotebookLM-2c09fa248c5781578188cd456e4a4fb5)
+- [Notion](https://app.notion.com/p/NotebookLM-4399fa248c5781efa003c39a151941ce)
 
 ---
 

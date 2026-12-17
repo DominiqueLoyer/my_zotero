@@ -20,7 +20,7 @@ titleTranslation: seminar Jan 22, 26 Jacob Andreas (good version) - NotebookLM
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/Seminaire22janv26Jacob-2f59fa248c57810a9215f11169d193db)
+- [Notion](https://app.notion.com/p/s-minaire-22janv26-Jacob-Andreas-bonne-version-NotebookLM-4399fa248c5781bab1adf5ce9df8fc45)
 - [1dd77eaf-fcdb-4538-a20b-2ef016459b8d.html](../../attachments/C5/C5SYIAFX/1dd77eaf-fcdb-4538-a20b-2ef016459b8d.html)
 
 ---

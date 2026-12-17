@@ -18,7 +18,7 @@ date-modified: "2026-11-18 01:57:49"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/Papers-2ea9fa248c5781dd854cdeef75d81eb1)
+- [Notion](https://app.notion.com/p/papers-4399fa248c57816eab14f0868c38478e)
 - [papers.bib](../../attachments/NK/NKIBMCC3/papers.bib)
 
 ---

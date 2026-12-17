@@ -17,7 +17,7 @@ date-modified: "2025-12-05 22:25:02"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/ValidationVerificationTest-2c09fa248c5781638624c2cb1c61329d)
+- [Notion](https://app.notion.com/p/Validation-V-rification-et-Test-de-SBC-4399fa248c57819c9be4d5dbf2fe90f0)
 - Validation, Vérification  et Test de SBC.pdf _(file not in repository: missing)_
 
 ---

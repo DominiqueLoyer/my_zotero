@@ -22,7 +22,7 @@ OpenAlex: W4249652418
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/References1-2ea9fa248c578100bf16c05fcb656a99)
+- [Notion](https://app.notion.com/p/references-1-4399fa248c57817b835ec92f146fa746)
 - [references 1.bib](../../attachments/EV/EVWCYSQK/references%201.bib)
 
 ---

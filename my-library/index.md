@@ -1,6 +1,6 @@
 # My Library
 
-2610 item(s) in 174 collection(s).
+2611 item(s) in 174 collection(s).
 
 ## (No collection)
 
@@ -17,6 +17,7 @@
 - [ACL Anthology GitHub Repository](notes/A/ACL%20Anthology%20GitHub%20Repository%20(MQQ72IEH).md) — ACL Anthology Organization, 2025
 - [ACM SIGIR Conference on Research and Development in Information Retrieval](notes/A/ACM%20SIGIR%20Conference%20on%20Research%20and%20Development%20in%20Information%20Retrieval%20(28K2QQQI).md) — ACM Special Interest Group on Information Retrieval (SIGIR), 2018
 - [Advances in Collaborative Filtering](notes/A/Advances%20in%20Collaborative%20Filtering%20(IU388742).md) — Koren, Yehuda and Bell, Robert, 2011
+- [Algorithmic Transparency and Algorithmic Accountability in Organizations](notes/A/Algorithmic%20Transparency%20and%20Algorithmic%20Accountability%20in%20Organizations%20(UFAI9DWK).md) — Tursunbayeva, Aizhan; Virili, Francesco; Braccini, Alessio Maria, 2025
 - [Algorithmic {{Accountability}} and {{Transparency}} in {{Journalism}} :: {{FAT ML](notes/A/Algorithmic%20%7B%7BAccountability%7D%7D%20and%20%7B%7BTransparency%7D%7D%20in%20%7B%7BJournalism%7D%7D%20--%20%7B%7BFAT%20M%20(J54ABZEN).md) — 2025
 - [Articles de dépannage](notes/A/Articles%20de%20d%C3%A9pannage%20(MUCYUCAF).md)
 - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](notes/B/BERT-%20Pre-training%20of%20Deep%20Bidirectional%20Transformers%20for%20Language%20Understanding%20(7SEWT3RR).md) — Devlin, Jacob and Chang, Ming-Wei and Lee, Kenton and Toutanova, Kristina, 2021

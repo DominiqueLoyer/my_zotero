@@ -15,10 +15,37 @@
 			"tags": [],
 			"title": "Snapshot",
 			"url": "https://www.npmjs.com/package/wikidata-taxonomy"
+		},
+		{
+			"accessDate": "2026-12-17T21:13:51Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-12-17T21:13:51Z",
+			"dateModified": "2026-12-17T21:13:51Z",
+			"itemType": "attachment",
+			"key": "VMEAFWHE",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-12-17, 4:13:51 p.m.</p>",
+			"parentItem": "SCYNUZ4V",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/wikidata-taxonomy-2019-4399fa248c57810e9607da4ff26ba2c0"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "VMEAFWHE",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/wikidata-taxonomy-2019-4399fa248c57810e9607da4ff26ba2c0"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": "text/html",
@@ -55,12 +82,16 @@
 		"creators": [],
 		"date": "2019-06-19",
 		"dateAdded": "2026-03-27T16:51:47Z",
-		"dateModified": "2026-03-27T16:51:48Z",
+		"dateModified": "2026-12-17T21:13:51Z",
 		"itemType": "webpage",
 		"key": "SCYNUZ4V",
 		"language": "en",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
 		"title": "wikidata-taxonomy",
 		"url": "https://www.npmjs.com/package/wikidata-taxonomy",
 		"websiteTitle": "npm"

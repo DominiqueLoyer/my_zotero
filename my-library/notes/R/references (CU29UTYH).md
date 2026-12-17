@@ -18,7 +18,7 @@ date-modified: "2026-11-18 01:59:13"
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/References-2ea9fa248c57810c8127ff38b4d14f91)
+- [Notion](https://app.notion.com/p/references-4399fa248c57815c9b20fd14ccb83ae1)
 - [references.bib](../../attachments/FZ/FZVERAWG/references.bib)
 
 ---

@@ -22,7 +22,7 @@ Importé via SysCRED.
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/BiosphereCode2015-3129fa248c578136ab0ddb7f8ca00835)
+- [Notion](https://app.notion.com/p/The-Biosphere-Code-2015-4399fa248c5781a5b749e1bb4e434e7c)
 
 ---
 

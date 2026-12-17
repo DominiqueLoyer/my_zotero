@@ -23,7 +23,7 @@ Importé via SysCRED.
 
 ## Attachments
 
-- [Notion](notion://www.notion.so/2018Owl-31e9fa248c5781e39e2ac31640ab3d99)
+- [Notion](https://app.notion.com/p/OWL-2-Web-Ontology-Language-Primer-2018-4399fa248c57816c892fe0680a2073c3)
 
 ---
 

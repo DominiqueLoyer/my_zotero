@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-17T21:13:48Z",
+			"charset": "",
+			"contentType": "",
+			"dateAdded": "2026-12-17T21:13:48Z",
+			"dateModified": "2026-12-17T21:13:48Z",
+			"itemType": "attachment",
+			"key": "EW9Z8JJ5",
+			"linkMode": "linked_url",
+			"note": "<h2 style=\"background-color: #ff666680;\">Do not modify or delete!</h2>\n<p>This link attachment serves as a reference for\n<a href=\"https://github.com/dvanoni/notero\">Notero</a>\nso that it can properly update the Notion page for this item.</p>\n<p>Last synced: 2026-12-17, 4:13:48 p.m.</p>",
+			"parentItem": "267YD7PZ",
+			"relations": {},
+			"tags": [],
+			"title": "Notion",
+			"url": "https://app.notion.com/p/User-Pid0ry1-sandbox-2026-4399fa248c5781ba8dd2ec2f6eea31fb"
+		},
+		{
 			"accessDate": "2026-03-27T16:51:11Z",
 			"charset": "utf-8",
 			"contentType": "text/html",
@@ -19,6 +35,17 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": null,
+				"filename": null,
+				"files": [],
+				"key": "EW9Z8JJ5",
+				"linkMode": "linked_url",
+				"status": "no-file",
+				"title": "Notion",
+				"url": "https://app.notion.com/p/User-Pid0ry1-sandbox-2026-4399fa248c5781ba8dd2ec2f6eea31fb"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": "text/html",
@@ -54,7 +81,7 @@
 		"creators": [],
 		"date": "2026-03-27T15:02:33Z",
 		"dateAdded": "2026-03-27T16:51:06Z",
-		"dateModified": "2026-03-27T16:51:07Z",
+		"dateModified": "2026-12-17T21:13:48Z",
 		"encyclopediaTitle": "Wikipedia",
 		"extra": "Page Version ID: 1345688557",
 		"itemType": "encyclopediaArticle",
@@ -64,7 +91,11 @@
 		"relations": {},
 		"rights": "Creative Commons Attribution-ShareAlike License",
 		"shortTitle": "User",
-		"tags": [],
+		"tags": [
+			{
+				"tag": "notion"
+			}
+		],
 		"title": "User:~~Pid0ry1~/sandbox",
 		"url": "https://en.wikipedia.org/w/index.php?title=User:~~Pid0ry1~/sandbox&oldid=1345688557#Taxonomie_Wikidata_%E2%80%94_woman_(Q467)"
 	}
