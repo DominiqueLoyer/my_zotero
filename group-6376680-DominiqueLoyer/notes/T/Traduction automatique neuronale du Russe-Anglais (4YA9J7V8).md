@@ -11,13 +11,14 @@ url: "https://rgdoi.net/10.13140/RG.2.2.21668.18563"
 language: "fr"
 tags:
   - "FackChecker"
+  - "doi-fix:low-confidence"
   - "notion"
   - "xAI"
 zotero-key: "4YA9J7V8"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/4YA9J7V8"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-01-09 20:19:09"
+date-modified: "2026-12-10 22:13:13"
 ---
 
 # Traduction automatique neuronale du Russe-Anglais

@@ -18,6 +18,7 @@ tags:
   - "Informatique cognitive"
   - "Max Weber"
   - "Systèmes de recommandation"
+  - "doi-fix:low-confidence"
   - "notion"
   - "xAI"
   - "Éthique de l'intelligence artificielle"
@@ -28,7 +29,7 @@ zotero-key: "ZZFU94QD"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/ZZFU94QD"
 date-added: "2026-02-26 21:01:07"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:13:12"
 ---
 
 # Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l’ère  de l’intelligence artificielle

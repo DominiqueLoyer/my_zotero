@@ -22,7 +22,7 @@ zotero-key: "NUDSE5F8"
 zotero-library: 2
 zotero-uri: "zotero://select/groups/6376680/items/NUDSE5F8"
 date-added: "2026-01-09 20:19:09"
-date-modified: "2026-02-26 21:06:55"
+date-modified: "2026-12-10 22:13:07"
 ---
 
 # Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l'ère de l'intelligence artificielle
