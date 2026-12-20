@@ -8,6 +8,7 @@ year: "2021"
 url: "https://virusland.org/colloque-2/"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "references"

@@ -12,6 +12,7 @@ publication: "Proceedings of the 17th ACM Conference on Recommender Systems"
 pages: "1–5"
 doi: "10.1145/3604915.3610720"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

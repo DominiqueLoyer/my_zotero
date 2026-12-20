@@ -12,6 +12,7 @@ issue: "1"
 pages: "141–166"
 doi: "10.1146/annurev.psych.52.1.141"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

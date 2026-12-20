@@ -10,6 +10,7 @@ year: "2012"
 url: "https://www.semanticscholar.org/paper/96df51029b8f6c936c9909bd45a9b0b8498d1ffa"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 url: "https://virusland.org/colloque-2/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

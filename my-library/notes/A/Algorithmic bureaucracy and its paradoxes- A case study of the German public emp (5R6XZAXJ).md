@@ -7,6 +7,7 @@ date: "1999"
 year: "1999"
 doi: "10.1177/0020852399651002"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

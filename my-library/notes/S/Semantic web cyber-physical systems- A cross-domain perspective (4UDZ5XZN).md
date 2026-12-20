@@ -7,6 +7,7 @@ date: "2020"
 year: "2020"
 doi: "10.3233/sw-190381"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_9335_all"

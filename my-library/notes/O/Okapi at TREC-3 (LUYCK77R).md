@@ -14,6 +14,7 @@ publication: "Proceedings of the third text retrieval conference (TREC-3)"
 pages: "109–126"
 doi: "10.6028/nist.sp.500-236.adhoc-city"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
   - "⛔ No DOI found"
 collections:
