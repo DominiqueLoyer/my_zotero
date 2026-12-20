@@ -11,6 +11,7 @@ issue: "4"
 pages: "560–568"
 doi: "10.2307/2570634"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

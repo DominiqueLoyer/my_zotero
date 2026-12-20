@@ -8,6 +8,7 @@ year: "2025"
 url: "https://www.microsoft.com/en-us/worklab/work-trend-index/"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

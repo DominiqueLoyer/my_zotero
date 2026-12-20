@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 url: "https://blogs.microsoft.com/on-the-issues/2021/02/25/responsible-ai-in-practice/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

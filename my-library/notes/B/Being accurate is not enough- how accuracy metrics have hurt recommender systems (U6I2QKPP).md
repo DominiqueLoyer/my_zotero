@@ -7,6 +7,7 @@ date: "2016"
 year: "2016"
 doi: "10.1109/SRDS.2016.019"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

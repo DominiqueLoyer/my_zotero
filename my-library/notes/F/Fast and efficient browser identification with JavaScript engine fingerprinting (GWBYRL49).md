@@ -12,6 +12,7 @@ year: "2012"
 url: "https://www.semanticscholar.org/paper/4eb24b73879b2a65ea967ff8f15ef0887cf0f9e9"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

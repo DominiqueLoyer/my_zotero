@@ -8,6 +8,7 @@ year: "1934"
 doi: "10.1001/jama.1934.02750020068039"
 url: "https://archive.org/details/humanproblemsofi00mayo"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

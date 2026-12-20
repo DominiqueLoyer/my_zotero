@@ -13,6 +13,7 @@ issue: "4"
 pages: "101614"
 doi: "10.1016/j.giq.2021.101614"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
@@ -20,12 +21,16 @@ zotero-key: "NILVFUM3"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/NILVFUM3"
 date-added: "2025-10-10 19:01:27"
-date-modified: "2026-03-25 21:31:03"
+date-modified: "2026-12-20 23:01:24"
 ---
 
 # The role of human discretion in automated decision-making: A case study of the Dutch childcare allowance scandal
 
 **Nagtegaal, F. M.; van de Wetering, R.; Klievink, B.**
+
+## Extra
+
+OpenAlex: W3186295354
 
 ## Attachments
 

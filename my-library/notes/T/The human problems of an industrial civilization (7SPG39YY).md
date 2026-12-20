@@ -8,6 +8,7 @@ year: "1933"
 publisher: "Macmillan Company"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "references"

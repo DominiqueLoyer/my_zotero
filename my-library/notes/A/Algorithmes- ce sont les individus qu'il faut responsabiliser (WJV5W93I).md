@@ -7,6 +7,7 @@ date: "2018"
 year: "2018"
 url: "https://www.lepoint.fr/editos-du-point/laurence-neuer/algorithmes-ce-sont-les-individus-qu-il-faut-responsabiliser-29-01-2018-2190382_56.php"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

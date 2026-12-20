@@ -11,6 +11,7 @@ publication: "CHI'06 extended abstracts on Human factors in computing systems"
 pages: "1097–1101"
 doi: "10.1145/1125451.1125659"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

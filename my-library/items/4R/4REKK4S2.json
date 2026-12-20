@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-20T23:01:35Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:01:35Z",
+			"dateModified": "2026-12-20T23:01:35Z",
+			"filename": "Michel-Del{'e}tie, Cyprien and Sarker, Md Kamruzzaman - 2024 - Neuro-symbolic methods for trustworthy AI a systematic review.pdf",
+			"itemType": "attachment",
+			"key": "KI8V2R3M",
+			"linkMode": "imported_file",
+			"parentItem": "4REKK4S2",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W7212264579.pdf"
+		},
+		{
 			"accessDate": "2026-03-09T20:32:33Z",
 			"charset": "",
 			"contentType": "",
@@ -19,6 +35,23 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Michel-Del{'e}tie, Cyprien and Sarker, Md Kamruzzaman - 2024 - Neuro-symbolic methods for trustworthy AI a systematic review.pdf",
+				"files": [
+					{
+						"path": "attachments/KI/KI8V2R3M/Michel-Del{'e}tie, Cyprien and Sarker, Md Kamruzzaman - 2024 - Neuro-symbolic methods for trustworthy AI a systematic review.pdf",
+						"size": 535133,
+						"storage": "git"
+					}
+				],
+				"key": "KI8V2R3M",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W7212264579.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -59,8 +92,8 @@
 		],
 		"date": "2024",
 		"dateAdded": "2026-03-08T21:23:54Z",
-		"dateModified": "2026-11-18T01:56:29Z",
-		"extra": "Importé via SysCRED.",
+		"dateModified": "2026-12-20T23:01:35Z",
+		"extra": "Importé via SysCRED.\nOpenAlex: W7212264579",
 		"itemType": "journalArticle",
 		"key": "4REKK4S2",
 		"relations": {},

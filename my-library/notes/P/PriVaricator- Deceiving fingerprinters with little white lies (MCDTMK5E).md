@@ -39,6 +39,7 @@ OpenAlex: W2256284630
 
 ## Attachments
 
+- [Nikiforakis et al. - 2015 - PriVaricator Deceiving fingerprinters with little white lies.pdf](../../attachments/HL/HLMIMWDE/Nikiforakis%20et%20al.%20-%202015%20-%20PriVaricator%20Deceiving%20fingerprinters%20with%20little%20white%20lies.pdf)
 - [Notion](notion://www.notion.so/9eabfa31d96989f7e7611d0f0ac0915c907f09d5-2e29fa248c578101b959d74e9a8f9bed)
 
 ---

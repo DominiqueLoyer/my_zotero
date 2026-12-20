@@ -7,12 +7,13 @@ date: "2004"
 year: "2004"
 doi: "10.21236/ada460118"
 tags:
+  - "No PDF: download failed"
   - "notion"
 zotero-key: "38KZRWEP"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/38KZRWEP"
 date-added: "2026-03-03 23:32:58"
-date-modified: "2026-03-25 21:29:14"
+date-modified: "2026-12-20 23:01:20"
 ---
 
 # UMass at TREC 2004: Novelty and HARD
@@ -22,6 +23,7 @@ date-modified: "2026-03-25 21:29:14"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W2117473841
 
 ## Attachments
 

@@ -6,6 +6,7 @@ authors:
 date: "2001"
 year: "2001"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "AA4V69BE"

@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 url: "https://trec.nist.gov"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Cours H25/Traitement naturel des langues/références pour projet 1 10avril présentation taln"

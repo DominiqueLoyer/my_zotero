@@ -7,6 +7,7 @@ date: "2010"
 year: "2010"
 url: "https://www.iro.umontreal.ca/~nie/IR-book/Preface.html"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

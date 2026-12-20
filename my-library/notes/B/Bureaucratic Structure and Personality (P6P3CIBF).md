@@ -7,6 +7,7 @@ date: "1940"
 year: "1940"
 doi: "10.2307/2570634"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

@@ -7,6 +7,7 @@ date: "2013"
 year: "2013"
 url: "https://www.technologyreview.com/2013/10/21/175051/the-real-privacy-problem/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
