@@ -7,6 +7,7 @@ date: "2022"
 year: "2022"
 doi: "10.1007/978-981-19-0707-4_58"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9251_modelisation_ALL_260226"

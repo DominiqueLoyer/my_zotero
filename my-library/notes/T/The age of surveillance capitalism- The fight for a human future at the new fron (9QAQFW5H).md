@@ -9,6 +9,7 @@ publisher: "PublicAffairs"
 isbn: "978-1-5417-5800-1"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "references"
