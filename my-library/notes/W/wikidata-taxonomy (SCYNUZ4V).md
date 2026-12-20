@@ -6,6 +6,7 @@ year: "2019"
 url: "https://www.npmjs.com/package/wikidata-taxonomy"
 language: "en"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 zotero-key: "SCYNUZ4V"
 zotero-library: 1

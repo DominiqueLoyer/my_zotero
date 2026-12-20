@@ -5,6 +5,7 @@ date: "2002"
 year: "2002"
 doi: "10.1177/016555150202800511"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

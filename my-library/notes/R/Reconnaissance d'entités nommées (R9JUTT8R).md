@@ -7,6 +7,7 @@ doi: "10.2307/jj.17733060.6"
 url: "https://fr.wikipedia.org/w/index.php?title=Reconnaissance_d%27entit%C3%A9s_nomm%C3%A9es&oldid=220572048"
 language: "fr"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Cours H25/Traitement naturel des langues/cours 3-4 RI"
@@ -14,7 +15,7 @@ zotero-key: "R9JUTT8R"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/R9JUTT8R"
 date-added: "2025-04-03 09:13:46"
-date-modified: "2026-11-18 01:59:03"
+date-modified: "2026-12-20 22:53:11"
 ---
 
 # Reconnaissance d'entités nommées
@@ -26,6 +27,7 @@ La reconnaissance d'entités nommées est une sous-tâche de l'activité d'extra
 ## Extra
 
 Page Version ID: 220572048
+OpenAlex: W4401107619
 
 ## Attachments
 

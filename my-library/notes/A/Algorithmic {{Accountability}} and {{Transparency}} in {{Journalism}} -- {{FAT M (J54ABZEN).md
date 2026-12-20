@@ -6,6 +6,7 @@ year: "2025"
 doi: "10.1007/978-3-032-01396-5_8"
 url: "https://www.fatml.org/schedule/2015/presentation/algorithmic-accountability-and-transparency-2016"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 zotero-key: "J54ABZEN"
 zotero-library: 1
