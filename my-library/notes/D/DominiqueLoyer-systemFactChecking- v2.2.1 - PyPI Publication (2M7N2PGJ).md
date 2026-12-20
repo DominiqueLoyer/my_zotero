@@ -8,6 +8,7 @@ year: "2026"
 doi: "10.5281/ZENODO.18436691"
 url: "https://zenodo.org/doi/10.5281/zenodo.18436691"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

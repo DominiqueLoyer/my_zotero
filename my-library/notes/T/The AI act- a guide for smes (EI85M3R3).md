@@ -8,6 +8,7 @@ year: "2024"
 url: "https://www.digitalsme.eu/the-ai-act-a-guide-for-smes/"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "references"

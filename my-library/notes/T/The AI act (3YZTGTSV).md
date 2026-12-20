@@ -8,6 +8,7 @@ year: "2024"
 url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "references_dic9401"

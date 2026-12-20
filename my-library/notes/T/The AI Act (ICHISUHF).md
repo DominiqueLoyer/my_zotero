@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

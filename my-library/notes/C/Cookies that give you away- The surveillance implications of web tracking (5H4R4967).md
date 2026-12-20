@@ -18,6 +18,7 @@ doi: "10.1145/2736277.2741679"
 url: "https://www.semanticscholar.org/paper/f507dd5ca12f937fd4b7995657f5ac972c4d26f3"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "ConnectedPapers-for-The-Web-Never-Forgets_3A-Pe"

@@ -7,6 +7,7 @@ date: "2023"
 year: "2023"
 doi: "10.1163/9789004680944_009"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

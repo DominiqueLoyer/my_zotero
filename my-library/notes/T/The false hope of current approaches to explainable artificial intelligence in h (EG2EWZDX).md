@@ -13,6 +13,7 @@ issue: "11"
 pages: "e745–e750"
 language: "fr-CA"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "references"

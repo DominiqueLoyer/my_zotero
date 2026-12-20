@@ -8,6 +8,7 @@ year: "2005"
 doi: "10.1108/02686900510574610"
 url: "https://www.oreilly.com/library/view/a-practical-guide/9781098133322/"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

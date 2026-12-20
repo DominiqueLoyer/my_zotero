@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 doi: "10.1109/ICCICA67008.2025.11337872"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

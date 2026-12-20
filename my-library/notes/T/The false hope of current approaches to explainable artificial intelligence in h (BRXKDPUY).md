@@ -13,6 +13,7 @@ issue: "11"
 pages: "e745–e750"
 doi: "10.1016/S2589-7500(21)00208-9"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

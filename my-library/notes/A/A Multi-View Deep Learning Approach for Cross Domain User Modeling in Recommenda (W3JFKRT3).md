@@ -12,6 +12,7 @@ publisher: "Association for Computing Machinery"
 pages: "278–288"
 doi: "10.1145/2736277.2741667"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

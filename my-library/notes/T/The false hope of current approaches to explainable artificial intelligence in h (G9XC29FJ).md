@@ -14,6 +14,7 @@ pages: "e745–e750"
 doi: "10.1016/S2589-7500(21)00208-9"
 language: "fr-CA"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "references_dic9401"

@@ -8,6 +8,7 @@ year: "2024"
 url: "https://www.edpb.europa.eu/"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:no-doi-found"
   - "notion"
 collections:

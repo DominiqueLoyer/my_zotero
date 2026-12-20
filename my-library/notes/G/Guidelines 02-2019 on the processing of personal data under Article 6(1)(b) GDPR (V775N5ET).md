@@ -7,6 +7,7 @@ date: "2023"
 year: "2023"
 doi: "10.2139/ssrn.4344712"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

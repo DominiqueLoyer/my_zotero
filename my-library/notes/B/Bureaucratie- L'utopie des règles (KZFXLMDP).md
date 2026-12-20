@@ -8,6 +8,7 @@ year: "2015"
 publisher: "Editions Les liens qui libèrent"
 tags:
   - "No ISBN Found"
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_301225"
 zotero-key: "KZFXLMDP"

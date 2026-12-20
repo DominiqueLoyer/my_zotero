@@ -18,6 +18,7 @@ isbn: "978-3-030-18418-6 978-3-030-18419-3"
 url: "http://link.springer.com/10.1007/978-3-030-18419-3_2"
 language: "en"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Ma thèse"

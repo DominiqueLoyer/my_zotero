@@ -152,8 +152,8 @@
 		],
 		"date": "1998",
 		"dateAdded": "2026-02-26T20:18:23Z",
-		"dateModified": "2026-11-09T14:54:48Z",
-		"extra": "Importé via SysCRED.",
+		"dateModified": "2026-12-20T23:09:13Z",
+		"extra": "Importé via SysCRED.\nOpenAlex: W2003072415",
 		"itemType": "journalArticle",
 		"key": "5PDDJUX7",
 		"relations": {
@@ -172,6 +172,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "notion"
 			}

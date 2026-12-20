@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 url: "https://developers.google.com/custom-search/v1/overview"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:no-doi-found"
   - "notion"
 collections:

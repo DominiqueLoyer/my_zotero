@@ -4,6 +4,7 @@ item-type: "journalArticle"
 authors:
   - "dominiqueloyer.github.io, DS Loyer - 2025 -"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"

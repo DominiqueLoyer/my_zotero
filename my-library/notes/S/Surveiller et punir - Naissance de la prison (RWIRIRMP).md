@@ -9,6 +9,7 @@ publisher: "Gallimard"
 doi: "10.2307/1850892"
 isbn: "978-2-07-029179-3"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

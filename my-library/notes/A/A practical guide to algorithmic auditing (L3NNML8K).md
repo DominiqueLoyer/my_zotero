@@ -8,6 +8,7 @@ year: "2023"
 url: "https://www.oreilly.com/library/view/a-practical-guide/9781098133322/"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

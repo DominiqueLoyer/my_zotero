@@ -7,6 +7,7 @@ date: "1977"
 year: "1977"
 doi: "10.2307/1850892"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

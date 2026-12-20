@@ -12,6 +12,7 @@ issue: "1"
 pages: "1–12"
 doi: "10.1111/puar.13562"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

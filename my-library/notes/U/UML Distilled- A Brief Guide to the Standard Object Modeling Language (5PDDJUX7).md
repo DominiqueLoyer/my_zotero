@@ -7,6 +7,7 @@ date: "1998"
 year: "1998"
 doi: "10.1093/combul/40.5.30-a"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9251_modelisation_ALL_260226"
@@ -16,7 +17,7 @@ zotero-key: "5PDDJUX7"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/5PDDJUX7"
 date-added: "2026-02-26 20:18:23"
-date-modified: "2026-11-09 14:54:48"
+date-modified: "2026-12-20 23:09:13"
 ---
 
 # UML Distilled: A Brief Guide to the Standard Object Modeling Language
@@ -26,6 +27,7 @@ date-modified: "2026-11-09 14:54:48"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W2003072415
 
 ## Attachments
 

@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 url: "https://www.fticonsulting.com/insights/articles/ai-governance-framework-building-trust-mitigating-risks"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:
