@@ -8,6 +8,7 @@ year: "2024"
 url: "https://decode.legal/guides/eu-ai-act-guide/"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "references"

@@ -7,6 +7,7 @@ date: "1637"
 year: "1637"
 publisher: "Jean Maire"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

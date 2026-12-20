@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 doi: "10.1007/978-3-031-99613-9"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

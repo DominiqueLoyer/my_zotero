@@ -60,7 +60,8 @@
 		],
 		"date": "1637",
 		"dateAdded": "2026-01-08T20:10:58Z",
-		"dateModified": "2026-11-18T01:40:59Z",
+		"dateModified": "2026-12-20T23:09:45Z",
+		"extra": "OpenAlex: W4399890713",
 		"itemType": "book",
 		"key": "QBRT2M6H",
 		"language": "fr-CA",
@@ -68,6 +69,9 @@
 		"publisher": "Joannes Maire",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "notion"
 			}
