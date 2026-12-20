@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-20T22:55:51Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:55:51Z",
+			"dateModified": "2026-12-20T22:55:51Z",
+			"filename": "Shoham, Yoav - 2015 - Why Knowledge Representation Matters.pdf",
+			"itemType": "attachment",
+			"key": "F5GAVQXF",
+			"linkMode": "imported_file",
+			"parentItem": "4UT6N6N3",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W2213636084.pdf"
+		},
+		{
 			"accessDate": "2026-03-09T20:35:07Z",
 			"charset": "",
 			"contentType": "",
@@ -19,6 +35,23 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Shoham, Yoav - 2015 - Why Knowledge Representation Matters.pdf",
+				"files": [
+					{
+						"path": "attachments/F5/F5GAVQXF/Shoham, Yoav - 2015 - Why Knowledge Representation Matters.pdf",
+						"size": 1657832,
+						"storage": "git"
+					}
+				],
+				"key": "F5GAVQXF",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W2213636084.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -59,8 +92,8 @@
 		],
 		"date": "2015",
 		"dateAdded": "2026-03-05T00:42:48Z",
-		"dateModified": "2026-03-25T21:29:02Z",
-		"extra": "Importé via SysCRED.",
+		"dateModified": "2026-12-20T22:55:51Z",
+		"extra": "Importé via SysCRED.\nOpenAlex: W2213636084",
 		"itemType": "journalArticle",
 		"key": "4UT6N6N3",
 		"relations": {},

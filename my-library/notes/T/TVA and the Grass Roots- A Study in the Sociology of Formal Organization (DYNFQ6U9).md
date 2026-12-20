@@ -7,6 +7,7 @@ date: "1949"
 year: "1949"
 publisher: "University of California Press"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
@@ -15,12 +16,16 @@ zotero-key: "DYNFQ6U9"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/DYNFQ6U9"
 date-added: "2025-10-10 19:01:28"
-date-modified: "2026-11-09 14:56:47"
+date-modified: "2026-12-20 22:55:58"
 ---
 
 # TVA and the Grass Roots: A Study in the Sociology of Formal Organization
 
 **Selznick, Philip**
+
+## Extra
+
+OpenAlex: W7204356611
 
 ## Attachments
 

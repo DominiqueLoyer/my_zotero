@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 doi: "10.1109/ICOEI51242.2021.9452829"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9251_modelisation_ALL_260226"
