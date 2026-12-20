@@ -30,12 +30,17 @@
 		],
 		"date": "2015",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-20T22:59:14Z",
+		"extra": "OpenAlex: W3157172840",
 		"itemType": "document",
 		"key": "TEM3SAND",
 		"publisher": "Harvard University Press",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			}
+		],
 		"title": "The black box society: The secret algorithms that control money and information"
 	}
 }

@@ -20,10 +20,43 @@
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Pearl2019The-3129fa248c578110a483f7a0beb12b99"
+		},
+		{
+			"accessDate": "2026-12-20T22:59:07Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:59:07Z",
+			"dateModified": "2026-12-20T22:59:07Z",
+			"filename": "Pearl, Judea - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+			"itemType": "attachment",
+			"key": "ZID7ZW3I",
+			"linkMode": "imported_file",
+			"parentItem": "ZWQEXZWU",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W2917286209.pdf"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Pearl, Judea - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+				"files": [
+					{
+						"path": "attachments/ZI/ZID7ZW3I/Pearl, Judea - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+						"size": 6878716,
+						"storage": "git"
+					}
+				],
+				"key": "ZID7ZW3I",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W2917286209.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -64,8 +97,8 @@
 		],
 		"date": "2019",
 		"dateAdded": "2026-02-25T21:43:25Z",
-		"dateModified": "2026-03-25T21:29:40Z",
-		"extra": "Importé via SysCRED.",
+		"dateModified": "2026-12-20T22:59:07Z",
+		"extra": "Importé via SysCRED.\nOpenAlex: W2917286209",
 		"itemType": "journalArticle",
 		"key": "ZWQEXZWU",
 		"relations": {

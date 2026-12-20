@@ -19,10 +19,43 @@
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/Pearl2019-2e29fa248c5781c28137c16e64c83c63"
+		},
+		{
+			"accessDate": "2026-12-20T22:59:10Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:59:09Z",
+			"dateModified": "2026-12-20T22:59:10Z",
+			"filename": "Pearl - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+			"itemType": "attachment",
+			"key": "LBNVGER4",
+			"linkMode": "imported_file",
+			"parentItem": "SLMWT39N",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W2917286209.pdf"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Pearl - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+				"files": [
+					{
+						"path": "attachments/LB/LBNVGER4/Pearl - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+						"size": 6878716,
+						"storage": "git"
+					}
+				],
+				"key": "LBNVGER4",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W2917286209.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -64,7 +97,8 @@
 		],
 		"date": "2019",
 		"dateAdded": "2026-01-08T20:07:33Z",
-		"dateModified": "2026-03-25T21:30:33Z",
+		"dateModified": "2026-12-20T22:59:10Z",
+		"extra": "OpenAlex: W2917286209",
 		"issue": "3",
 		"itemType": "journalArticle",
 		"key": "SLMWT39N",

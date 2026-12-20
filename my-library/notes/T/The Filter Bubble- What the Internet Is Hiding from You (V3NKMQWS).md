@@ -7,6 +7,7 @@ date: "2011"
 year: "2011"
 publisher: "Penguin UK"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

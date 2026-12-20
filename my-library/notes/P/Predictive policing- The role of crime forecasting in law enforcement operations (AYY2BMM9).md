@@ -13,6 +13,7 @@ publisher: "RAND Corporation"
 doi: "10.7249/RR233"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "references_dic9401"

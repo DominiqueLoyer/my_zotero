@@ -7,6 +7,7 @@ date: "2005"
 year: "2005"
 doi: "10.1198/jasa.2005.s38"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

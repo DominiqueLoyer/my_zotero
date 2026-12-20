@@ -15,10 +15,43 @@
 			"tags": [],
 			"title": "Notion",
 			"url": "notion://www.notion.so/pearlSevenToolsCausal2019-2c09fa248c5781a68cbbc31bea2fbd1b"
+		},
+		{
+			"accessDate": "2026-12-20T22:59:11Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:59:11Z",
+			"dateModified": "2026-12-20T22:59:11Z",
+			"filename": "Pearl - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+			"itemType": "attachment",
+			"key": "CM6MSEZC",
+			"linkMode": "imported_file",
+			"parentItem": "II3M99RY",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W2917286209.pdf"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Pearl - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+				"files": [
+					{
+						"path": "attachments/CM/CM6MSEZC/Pearl - 2019 - The seven tools of causal inference, with reflections on machine learning.pdf",
+						"size": 6878716,
+						"storage": "git"
+					}
+				],
+				"key": "CM6MSEZC",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W2917286209.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -60,7 +93,8 @@
 		],
 		"date": "2019",
 		"dateAdded": "2025-10-10T19:01:27Z",
-		"dateModified": "2026-03-25T21:31:02Z",
+		"dateModified": "2026-12-20T22:59:11Z",
+		"extra": "OpenAlex: W2917286209",
 		"issue": "3",
 		"itemType": "journalArticle",
 		"key": "II3M99RY",

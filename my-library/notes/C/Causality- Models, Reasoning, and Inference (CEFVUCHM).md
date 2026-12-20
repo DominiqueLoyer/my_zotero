@@ -8,6 +8,7 @@ year: "2009"
 publisher: "Cambridge University Press"
 doi: "10.2307/3182612"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
