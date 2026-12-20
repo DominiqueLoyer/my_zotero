@@ -12,6 +12,7 @@ publication: "Proceedings of the 23rd ACM SIGKDD International Conference on Kno
 pages: "1933–1942"
 doi: "10.1145/3097983.3098059"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

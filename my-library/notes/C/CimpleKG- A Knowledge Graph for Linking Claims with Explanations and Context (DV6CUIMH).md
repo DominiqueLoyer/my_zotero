@@ -8,6 +8,7 @@ year: "2024"
 doi: "10.1109/TKDE.2024.3365103"
 url: "https://oro.open.ac.uk/101150/1/iswc2024_resources_track_cimplekg_cr.pdf"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9251_modelisation_ALL_260226"

@@ -12,6 +12,7 @@ language: "fre"
 tags:
   - "Dissertations, Academic"
   - "Handbooks, manuals, etc"
+  - "No PDF: no match on OpenAlex"
   - "Persuasion (Rhetoric)"
   - "notion"
 collections:

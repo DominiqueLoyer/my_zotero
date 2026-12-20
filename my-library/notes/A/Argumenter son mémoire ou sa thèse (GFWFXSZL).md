@@ -10,6 +10,7 @@ doi: "10.1353/book15564"
 isbn: "978-2-7605-2630-3"
 language: "fre"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Outils sur rédaction Thèse"
