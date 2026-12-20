@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-20T22:54:26Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:54:26Z",
+			"dateModified": "2026-12-20T22:54:26Z",
+			"filename": "Wu et al. - 2022 - Graph neural networks for recommender systems a survey.pdf",
+			"itemType": "attachment",
+			"key": "BDHWPCBH",
+			"linkMode": "imported_url",
+			"parentItem": "KHVZ8Y6H",
+			"relations": {},
+			"tags": [],
+			"title": "Submitted Version",
+			"url": "https://arxiv.org/pdf/2011.02260"
+		},
+		{
 			"accessDate": "2025-12-05T22:24:16Z",
 			"charset": "",
 			"contentType": "",
@@ -36,6 +52,23 @@
 				"status": "no-file",
 				"title": "Notion",
 				"url": "https://app.notion.com/p/Wu-et-al-2022-4129fa248c578147aa95fc72136c4d21"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Wu et al. - 2022 - Graph neural networks for recommender systems a survey.pdf",
+				"files": [
+					{
+						"path": "attachments/BD/BDHWPCBH/Wu et al. - 2022 - Graph neural networks for recommender systems a survey.pdf",
+						"size": 999987,
+						"storage": "git"
+					}
+				],
+				"key": "BDHWPCBH",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Submitted Version",
+				"url": "https://arxiv.org/pdf/2011.02260"
 			}
 		],
 		"collections": [
@@ -95,8 +128,8 @@
 		],
 		"date": "2022",
 		"dateAdded": "2025-10-10T19:01:29Z",
-		"dateModified": "2026-11-18T01:45:39Z",
-		"extra": "DOI Fix previous DOI: 10.1145/3537142",
+		"dateModified": "2026-12-20T22:54:26Z",
+		"extra": "DOI Fix previous DOI: 10.1145/3537142\nOpenAlex: W3097300053",
 		"issue": "5",
 		"itemType": "journalArticle",
 		"key": "KHVZ8Y6H",

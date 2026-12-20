@@ -7,6 +7,7 @@ date: "2020"
 year: "2020"
 doi: "10.1504/IJIIDS.2020.109457"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
