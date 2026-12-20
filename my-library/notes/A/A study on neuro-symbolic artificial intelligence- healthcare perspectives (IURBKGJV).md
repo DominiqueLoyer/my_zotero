@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 doi: "10.1016/C2023-0-51972-X"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

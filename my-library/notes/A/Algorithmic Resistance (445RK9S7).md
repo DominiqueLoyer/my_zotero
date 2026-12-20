@@ -6,6 +6,7 @@ authors:
 date: "2024"
 year: "2024"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:no-doi-found"
   - "notion"
 collections:

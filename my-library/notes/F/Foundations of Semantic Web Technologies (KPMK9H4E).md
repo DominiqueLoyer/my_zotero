@@ -7,6 +7,7 @@ date: "2010"
 year: "2010"
 doi: "10.5860/choice.48-0914"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_9335_all"

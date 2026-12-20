@@ -8,6 +8,7 @@ year: "2024"
 url: "https://huggingface.co/docs/hub/en/eu-ai-act"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "references_dic9401"

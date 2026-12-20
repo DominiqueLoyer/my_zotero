@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 doi: "10.1109/ICRAIE65839.2025.11239329"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

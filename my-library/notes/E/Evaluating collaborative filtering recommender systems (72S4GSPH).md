@@ -7,6 +7,7 @@ date: "2004"
 year: "2004"
 doi: "10.1145/963770.963772"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

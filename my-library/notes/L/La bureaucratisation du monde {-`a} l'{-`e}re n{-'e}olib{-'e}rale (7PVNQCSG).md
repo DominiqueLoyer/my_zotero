@@ -7,6 +7,7 @@ date: "2012"
 year: "2012"
 doi: "10.4000/lectures.9684"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

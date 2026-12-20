@@ -7,6 +7,7 @@ date: "2022-02-21"
 year: "2022"
 url: "https://www.technologyreview.com/2022/02/21/1045753/dutch-tax-scandal-ai/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

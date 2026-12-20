@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-20T23:08:41Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:08:41Z",
+			"dateModified": "2026-12-20T23:08:41Z",
+			"filename": "He et al. - 2017 - Neural collaborative filtering.pdf",
+			"itemType": "attachment",
+			"key": "3MMTC3TU",
+			"linkMode": "imported_file",
+			"parentItem": "SN7UEMNW",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W2605350416.pdf"
+		},
+		{
 			"accessDate": "2026-01-08T20:33:27Z",
 			"charset": "",
 			"contentType": "",
@@ -19,6 +35,23 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "He et al. - 2017 - Neural collaborative filtering.pdf",
+				"files": [
+					{
+						"path": "attachments/3M/3MMTC3TU/He et al. - 2017 - Neural collaborative filtering.pdf",
+						"size": 928024,
+						"storage": "git"
+					}
+				],
+				"key": "3MMTC3TU",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W2605350416.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,

@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 doi: "10.37307/j.2701-7605.2024.06.03"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

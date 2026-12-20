@@ -35,6 +35,7 @@ OpenAlex: W2605350416
 
 ## Attachments
 
+- [He et al. - 2017 - Neural collaborative filtering.pdf](../../attachments/3M/3MMTC3TU/He%20et%20al.%20-%202017%20-%20Neural%20collaborative%20filtering.pdf)
 - [Notion](notion://www.notion.so/He2017-2e29fa248c5781b0828fcac07ec601e0)
 
 ---

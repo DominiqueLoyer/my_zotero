@@ -7,6 +7,7 @@ date: "2012"
 year: "2012"
 publisher: "La Découverte"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

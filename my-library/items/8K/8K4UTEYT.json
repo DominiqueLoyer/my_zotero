@@ -1,7 +1,42 @@
 {
-	"children": [],
+	"children": [
+		{
+			"accessDate": "2026-12-20T23:08:12Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:08:12Z",
+			"dateModified": "2026-12-20T23:08:12Z",
+			"filename": "Hitzler and Sarker - 2022 - Neuro-symbolic artificial intelligence The state of the art.pdf",
+			"itemType": "attachment",
+			"key": "TZYDGXZQ",
+			"linkMode": "imported_url",
+			"parentItem": "8K4UTEYT",
+			"relations": {},
+			"tags": [],
+			"title": "Submitted Version",
+			"url": "https://www.gbv.de/dms/tib-ub-hannover/1786636506.pdf"
+		}
+	],
 	"meta": {
-		"attachments": [],
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Hitzler and Sarker - 2022 - Neuro-symbolic artificial intelligence The state of the art.pdf",
+				"files": [
+					{
+						"path": "attachments/TZ/TZYDGXZQ/Hitzler and Sarker - 2022 - Neuro-symbolic artificial intelligence The state of the art.pdf",
+						"size": 128195,
+						"storage": "git"
+					}
+				],
+				"key": "TZYDGXZQ",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Submitted Version",
+				"url": "https://www.gbv.de/dms/tib-ub-hannover/1786636506.pdf"
+			}
+		],
 		"collections": [
 			"GS_301225"
 		],
@@ -36,7 +71,8 @@
 		],
 		"date": "2022",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-20T23:08:12Z",
+		"extra": "OpenAlex: W4206078757",
 		"itemType": "journalArticle",
 		"key": "8K4UTEYT",
 		"publisher": "IOS press",

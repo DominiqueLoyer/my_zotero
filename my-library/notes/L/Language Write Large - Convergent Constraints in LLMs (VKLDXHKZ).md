@@ -9,6 +9,7 @@ date: "25 janvier 2024"
 year: "2024"
 url: "https://youtu.be/HSYWo9mHfyY"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "llm understanting"
   - "llms"
   - "notion"

@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 url: "https://huggingface.co/docs/hub/en/eu-ai-act"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
