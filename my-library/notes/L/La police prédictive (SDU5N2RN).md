@@ -15,12 +15,16 @@ zotero-key: "SDU5N2RN"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/SDU5N2RN"
 date-added: "2025-10-10 19:01:25"
-date-modified: "2026-11-18 01:51:25"
+date-modified: "2026-12-20 23:12:53"
 ---
 
 # La police prédictive
 
 **Chambon, Margot**
+
+## Extra
+
+OpenAlex: W7152119397
 
 ## Notes
 
@@ -34,6 +38,7 @@ Thèse en préparation
 
 ## Attachments
 
+- [Chambon - 2018 - La police prédictive.pdf](../../attachments/VH/VHBYP5L7/Chambon%20-%202018%20-%20La%20police%20pr%C3%A9dictive.pdf)
 - [Notion](notion://www.notion.so/chambonPolicePredictive2018-2c09fa248c57813fae49d7f24ce2c928)
 
 ---

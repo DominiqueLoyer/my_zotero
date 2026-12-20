@@ -34,6 +34,22 @@
 			"url": "notion://www.notion.so/chambonPolicePredictive2018-2c09fa248c57813fae49d7f24ce2c928"
 		},
 		{
+			"accessDate": "2026-12-20T23:12:53Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:12:52Z",
+			"dateModified": "2026-12-20T23:12:53Z",
+			"filename": "Chambon - 2018 - La police prédictive.pdf",
+			"itemType": "attachment",
+			"key": "VHBYP5L7",
+			"linkMode": "imported_file",
+			"parentItem": "SDU5N2RN",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W7152119397.pdf"
+		},
+		{
 			"dateAdded": "2026-01-08T20:07:30Z",
 			"dateModified": "2026-11-09T15:00:19Z",
 			"itemType": "note",
@@ -50,6 +66,23 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Chambon - 2018 - La police prédictive.pdf",
+				"files": [
+					{
+						"path": "attachments/VH/VHBYP5L7/Chambon - 2018 - La police prédictive.pdf",
+						"size": 4058709,
+						"storage": "git"
+					}
+				],
+				"key": "VHBYP5L7",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W7152119397.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -102,7 +135,8 @@
 		],
 		"date": "2018",
 		"dateAdded": "2025-10-10T19:01:25Z",
-		"dateModified": "2026-11-18T01:51:25Z",
+		"dateModified": "2026-12-20T23:12:53Z",
+		"extra": "OpenAlex: W7152119397",
 		"itemType": "thesis",
 		"key": "SDU5N2RN",
 		"relations": {

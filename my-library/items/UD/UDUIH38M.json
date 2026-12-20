@@ -1,7 +1,42 @@
 {
-	"children": [],
+	"children": [
+		{
+			"accessDate": "2026-12-20T23:12:58Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:12:58Z",
+			"dateModified": "2026-12-20T23:12:58Z",
+			"filename": "Calegari et al. - 2020 - Logic-Based Technologies for Intelligent Systems State of the Art and Perspectives.pdf",
+			"itemType": "attachment",
+			"key": "PKIR8RF5",
+			"linkMode": "imported_url",
+			"parentItem": "UDUIH38M",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://www.mdpi.com/2078-2489/11/3/167/pdf?version=1584866952"
+		}
+	],
 	"meta": {
-		"attachments": [],
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Calegari et al. - 2020 - Logic-Based Technologies for Intelligent Systems State of the Art and Perspectives.pdf",
+				"files": [
+					{
+						"path": "attachments/PK/PKIR8RF5/Calegari et al. - 2020 - Logic-Based Technologies for Intelligent Systems State of the Art and Perspectives.pdf",
+						"size": 2541386,
+						"storage": "git"
+					}
+				],
+				"key": "PKIR8RF5",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://www.mdpi.com/2078-2489/11/3/167/pdf?version=1584866952"
+			}
+		],
 		"collections": [
 			"GS_301225"
 		],
@@ -50,7 +85,8 @@
 		],
 		"date": "2020-03-22",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:34:22Z",
+		"dateModified": "2026-12-20T23:12:58Z",
+		"extra": "OpenAlex: W3012567678",
 		"issue": "3",
 		"itemType": "journalArticle",
 		"journalAbbreviation": "Information",

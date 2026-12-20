@@ -15,6 +15,7 @@ doi: "10.1109/JPROC.2016.2637878"
 url: "https://www.semanticscholar.org/paper/413a468c37edf2c198be3b32fef0dd5097aaa611"
 language: "fr-CA"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "ConnectedPapers-for-The-Web-Never-Forgets_3A-Pe"

@@ -7,6 +7,7 @@ date: "2019"
 year: "2019"
 doi: "10.1177/0275074019856123"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

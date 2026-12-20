@@ -11,6 +11,7 @@ doi: "10.14722/NDSS.2017.23152"
 url: "https://www.semanticscholar.org/paper/a155264f143aafd380f40fd0167c9b7960f64ea2"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "ConnectedPapers-for-The-Web-Never-Forgets_3A-Pe"

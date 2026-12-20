@@ -12,6 +12,7 @@ pages: "586–590"
 doi: "10.1111/puar.13063"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "references_dic9401"

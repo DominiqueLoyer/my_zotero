@@ -1,7 +1,42 @@
 {
-	"children": [],
+	"children": [
+		{
+			"accessDate": "2026-12-20T23:13:01Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:13:01Z",
+			"dateModified": "2026-12-20T23:13:01Z",
+			"filename": "Burkart and Huber - 2021 - A Survey on the Explainability of Supervised Machine Learning.pdf",
+			"itemType": "attachment",
+			"key": "WZTF3GGF",
+			"linkMode": "imported_url",
+			"parentItem": "SK6L4Y9K",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://jair.org/index.php/jair/article/download/12228/26647"
+		}
+	],
 	"meta": {
-		"attachments": [],
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Burkart and Huber - 2021 - A Survey on the Explainability of Supervised Machine Learning.pdf",
+				"files": [
+					{
+						"path": "attachments/WZ/WZTF3GGF/Burkart and Huber - 2021 - A Survey on the Explainability of Supervised Machine Learning.pdf",
+						"size": 865325,
+						"storage": "git"
+					}
+				],
+				"key": "WZTF3GGF",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://jair.org/index.php/jair/article/download/12228/26647"
+			}
+		],
 		"collections": [
 			"GS_301225"
 		],
@@ -38,7 +73,8 @@
 		],
 		"date": "2021-01-19",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:42Z",
+		"dateModified": "2026-12-20T23:13:01Z",
+		"extra": "OpenAlex: W3101981467",
 		"itemType": "journalArticle",
 		"key": "SK6L4Y9K",
 		"pages": "245-317",

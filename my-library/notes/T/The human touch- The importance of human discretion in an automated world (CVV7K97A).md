@@ -11,6 +11,7 @@ issue: "4"
 pages: "586–590"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "references"

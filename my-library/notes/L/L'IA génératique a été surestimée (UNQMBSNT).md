@@ -9,6 +9,7 @@ publication: "L'Express"
 issue: "3819"
 pages: "58-60"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"

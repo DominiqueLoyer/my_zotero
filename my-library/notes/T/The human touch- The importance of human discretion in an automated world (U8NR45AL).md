@@ -11,6 +11,7 @@ issue: "4"
 pages: "586–590"
 doi: "10.1111/puar.13063"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

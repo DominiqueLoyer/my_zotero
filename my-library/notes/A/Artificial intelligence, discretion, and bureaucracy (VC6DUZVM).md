@@ -12,6 +12,7 @@ pages: "543–548"
 doi: "10.1177/0275074019856123"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "references_dic9401"
