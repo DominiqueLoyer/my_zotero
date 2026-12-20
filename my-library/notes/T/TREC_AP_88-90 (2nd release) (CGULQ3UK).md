@@ -9,6 +9,7 @@ publication: "Open MIND"
 doi: "10.5281/zenodo.17943728"
 tags:
   - "Context (archaeology)"
+  - "No PDF: no match on OpenAlex"
   - "Perspective (graphical)"
   - "Process (computing)"
   - "Qualitative research"

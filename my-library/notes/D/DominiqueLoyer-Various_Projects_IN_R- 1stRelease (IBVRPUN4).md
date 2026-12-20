@@ -7,6 +7,7 @@ date: "2025-01-01"
 year: "2025"
 publication: "Open MIND"
 tags:
+  - "No PDF: download failed"
   - "Perspective (graphical)"
   - "Qualitative research"
   - "Work (physics)"

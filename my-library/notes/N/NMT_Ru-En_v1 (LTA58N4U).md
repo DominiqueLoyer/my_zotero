@@ -13,6 +13,7 @@ tags:
   - "Artificial neural network"
   - "Feature (linguistics)"
   - "Interpretation (philosophy)"
+  - "No PDF: download failed"
   - "Translation (biology)"
   - "doi-fix:low-confidence"
 collections:
