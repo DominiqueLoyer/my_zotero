@@ -7,6 +7,7 @@ date: "2001"
 year: "2001"
 doi: "10.1145/371920.372071"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
