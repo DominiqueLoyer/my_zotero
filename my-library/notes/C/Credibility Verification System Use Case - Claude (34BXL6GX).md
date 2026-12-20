@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://claude.ai/share/42d8a8a1-e5f2-4304-b70e-0fb545c08dac?__cf_chl_tk=a1whJfrl2oJVOIe4wfjGyjVefPSWjEGIAD0lW08vpnI-1768149396-1.0.1.1-8AFsH1X9FQXa26wJFYjsbXxhnwhKUWfsOBiZqkU6pRY"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

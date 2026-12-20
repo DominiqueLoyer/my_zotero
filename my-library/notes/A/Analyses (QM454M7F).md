@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://www.erudit.org/fr/revues/analyses/"
 language: "fr"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

@@ -4,6 +4,7 @@ item-type: "webpage"
 doi: "10.1515/9781501519741"
 url: "https://gemini.google.com/app/665dba6ad67626d6"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/Beamer_18-19nov25_dic9401"
@@ -11,14 +12,14 @@ zotero-key: "8NBIPZ26"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/8NBIPZ26"
 date-added: "2025-11-22 01:39:14"
-date-modified: "2026-11-18 01:45:32"
+date-modified: "2026-12-20 22:53:51"
 ---
 
 # Google Gemini
 
 ## Extra
 
-OpenAlex: W7226011467
+OpenAlex: W4392958571
 
 ## Attachments
 

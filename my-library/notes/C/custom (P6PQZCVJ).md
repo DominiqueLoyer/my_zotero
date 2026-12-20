@@ -3,6 +3,7 @@ title: "custom"
 item-type: "document"
 doi: "10.5040/9781623562953.01927"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "myReferences"

@@ -31,10 +31,43 @@
 			"tags": [],
 			"title": "NotebookLM",
 			"url": "https://notebooklm.google.com/"
+		},
+		{
+			"accessDate": "2026-12-20T22:53:50Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:53:50Z",
+			"dateModified": "2026-12-20T22:53:50Z",
+			"filename": "NotebookLM.pdf",
+			"itemType": "attachment",
+			"key": "X3JTKHWA",
+			"linkMode": "imported_url",
+			"parentItem": "JU6CEJID",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://tesl-ej.org/pdf/ej118/m1.pdf"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "NotebookLM.pdf",
+				"files": [
+					{
+						"path": "attachments/X3/X3JTKHWA/NotebookLM.pdf",
+						"size": 701509,
+						"storage": "git"
+					}
+				],
+				"key": "X3JTKHWA",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://tesl-ej.org/pdf/ej118/m1.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": "text/html",
@@ -85,7 +118,8 @@
 		],
 		"creators": [],
 		"dateAdded": "2024-12-09T13:12:40Z",
-		"dateModified": "2026-11-18T01:56:57Z",
+		"dateModified": "2026-12-20T22:53:50Z",
+		"extra": "OpenAlex: W7172422789",
 		"itemType": "webpage",
 		"key": "JU6CEJID",
 		"relations": {},

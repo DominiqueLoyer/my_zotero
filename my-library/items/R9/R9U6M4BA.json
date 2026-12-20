@@ -86,7 +86,8 @@
 		],
 		"creators": [],
 		"dateAdded": "2026-01-08T22:57:51Z",
-		"dateModified": "2026-11-18T01:57:49Z",
+		"dateModified": "2026-12-20T22:53:48Z",
+		"extra": "OpenAlex: W4386133139",
 		"itemType": "document",
 		"key": "R9U6M4BA",
 		"language": "fr-CA",
@@ -96,6 +97,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: download failed"
+			},
 			{
 				"tag": "notion"
 			}

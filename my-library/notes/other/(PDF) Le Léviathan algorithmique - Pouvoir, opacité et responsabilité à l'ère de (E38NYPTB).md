@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://www.researchgate.net/publication/398154003_Le_Leviathan_algorithmique_Pouvoir_opacite_et_responsabilite_a_l'ere_de_l'intelligence_artificielle_ISBN_978-1-0699904-7-1"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "E38NYPTB"

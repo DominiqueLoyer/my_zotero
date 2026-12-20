@@ -3,6 +3,7 @@ title: "2014 :: FAT ML"
 item-type: "webpage"
 url: "https://www.fatml.org/schedule/2014"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "algorithm transparency"
   - "doi-fix:low-confidence"
   - "notion"

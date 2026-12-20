@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://gemini.google.com/share/9eeac164ca06"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "gemini"
   - "notion"

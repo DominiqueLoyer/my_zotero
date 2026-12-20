@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://www.linkedin.com/posts/dominique-loyer-456ab739b_knowledge-representation-activity-7413320309962919936-hfuB"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "RNZBL3H9"

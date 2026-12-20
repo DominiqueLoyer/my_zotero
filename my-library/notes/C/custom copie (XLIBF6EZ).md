@@ -3,6 +3,7 @@ title: "custom copie"
 item-type: "document"
 doi: "10.1163/2214-8264_dutchpamphlets-kb0-kb00232"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "myReferences"

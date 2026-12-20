@@ -3,6 +3,7 @@ title: "‎Gemini - direct access to Google AI"
 item-type: "webpage"
 url: "https://gemini.google.com/share/ab51fc7071a7"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "2BBN6UYF"

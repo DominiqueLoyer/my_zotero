@@ -2,6 +2,7 @@
 title: "exportTous_23nov24 1"
 item-type: "document"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:no-doi-found"
   - "notion"
 collections:

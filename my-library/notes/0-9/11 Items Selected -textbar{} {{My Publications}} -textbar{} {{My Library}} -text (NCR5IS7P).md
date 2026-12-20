@@ -3,6 +3,7 @@ title: "11 Items Selected \\textbar{} {{My Publications}} \\textbar{} {{My Libra
 item-type: "journalArticle"
 url: "https://www.zotero.org/dominiqueloyer/publications/items/2WKAJ6F7,JK9LEAN5,VSVFT4RC,ZEVEKDWF,UTYV45G4,AD967TE9,QY2Q2C8R,MK5ZVGBU,K9QVVWXD,YXDI2C53,AZGXKT7K/item-list"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "NCR5IS7P"

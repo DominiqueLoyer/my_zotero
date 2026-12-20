@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://www.connectedpapers.com/main/6b7c85a798c338dfb939bd0a2d88a6af3adacd01/Privacy-and-Transparency-in-an-AI%20driven-World%3A-Does-Algorithmic-Transparency-Fit-on-Data-Privacy-Under-GDPR%3F/graph"
 language: "en"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

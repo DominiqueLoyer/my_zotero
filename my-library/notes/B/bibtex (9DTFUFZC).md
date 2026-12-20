@@ -3,6 +3,7 @@ title: "bibtex"
 item-type: "document"
 doi: "10.1007/978-3-031-55281-6_16"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "myReferences"

@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://www.fatml.org/schedule/2015/presentation/algorithmic-accountability-and-transparency-2016"
 tags:
   - "Algorithmic accountability"
+  - "No PDF: no match on OpenAlex"
   - "accountability"
   - "algorithm transparency"
   - "doi-fix:low-confidence"

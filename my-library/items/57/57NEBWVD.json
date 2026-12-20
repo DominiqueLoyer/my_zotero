@@ -31,10 +31,43 @@
 			"tags": [],
 			"title": "Notion",
 			"url": "https://app.notion.com/p/PrintempsDeLaRecherche-Wikip-dia-4399fa248c578121b8b8ec219c45e08d"
+		},
+		{
+			"accessDate": "2026-12-20T22:53:47Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:53:47Z",
+			"dateModified": "2026-12-20T22:53:47Z",
+			"filename": "PrintempsDeLaRecherche — Wikipédia.pdf",
+			"itemType": "attachment",
+			"key": "S92RPGUF",
+			"linkMode": "imported_url",
+			"parentItem": "57NEBWVD",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://periodicos.fgv.br/gvexecutivo/article/download/34606/33408"
 		}
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "PrintempsDeLaRecherche — Wikipédia.pdf",
+				"files": [
+					{
+						"path": "attachments/S9/S92RPGUF/PrintempsDeLaRecherche — Wikipédia.pdf",
+						"size": 102244,
+						"storage": "git"
+					}
+				],
+				"key": "S92RPGUF",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://periodicos.fgv.br/gvexecutivo/article/download/34606/33408"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -81,7 +114,8 @@
 		"collections": [],
 		"creators": [],
 		"dateAdded": "2026-03-27T16:50:36Z",
-		"dateModified": "2026-12-17T21:14:22Z",
+		"dateModified": "2026-12-20T22:53:47Z",
+		"extra": "OpenAlex: W4213036646",
 		"itemType": "webpage",
 		"key": "57NEBWVD",
 		"relations": {},

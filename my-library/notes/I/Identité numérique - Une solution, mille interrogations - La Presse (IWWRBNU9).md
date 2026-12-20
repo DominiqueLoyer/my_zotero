@@ -3,6 +3,7 @@ title: "Identité numérique | Une solution, mille interrogations | La Presse"
 item-type: "webpage"
 url: "https://www.lapresse.ca/contexte/2022-11-20/identite-numerique/une-solution-mille-interrogations.php"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

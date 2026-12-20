@@ -86,7 +86,8 @@
 		],
 		"creators": [],
 		"dateAdded": "2026-01-08T22:57:43Z",
-		"dateModified": "2026-11-18T01:59:04Z",
+		"dateModified": "2026-12-20T22:53:43Z",
+		"extra": "OpenAlex: W4256410609",
 		"itemType": "document",
 		"key": "7D9RE452",
 		"relations": {
@@ -95,6 +96,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "notion"
 			}
