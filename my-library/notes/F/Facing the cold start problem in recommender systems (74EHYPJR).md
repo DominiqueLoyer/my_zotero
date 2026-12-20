@@ -10,6 +10,7 @@ year: "2014"
 publication: "Proceedings of the 8th Hellenic Conference on Artificial Intelligence"
 doi: "10.1145/2645791.2645811"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

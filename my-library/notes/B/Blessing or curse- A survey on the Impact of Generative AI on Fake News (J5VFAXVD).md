@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 doi: "10.4018/979-8-3373-5616-7.ch009"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 zotero-key: "J5VFAXVD"
 zotero-library: 1

@@ -13,6 +13,7 @@ issue: "1"
 pages: "3–18"
 doi: "10.3233/IP-190182"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

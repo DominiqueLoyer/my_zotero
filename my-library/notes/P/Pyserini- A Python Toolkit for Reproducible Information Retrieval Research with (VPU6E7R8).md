@@ -28,6 +28,7 @@ OpenAlex: W3180230246
 ## Attachments
 
 - [Notion](notion://www.notion.so/Lin2021Pyserini-31e9fa248c578108b99bf042fd6df1d4)
+- [Lin, Jimmy and Ma, Xueguang and Macdonald, Craig and Nogueira, Rodrigo - 2021 - Pyserini A Python Toolkit for Reproducible Information Retrieval Research with Sparse and Dense Rep.pdf](../../attachments/RZ/RZI82RWW/Lin%2C%20Jimmy%20and%20Ma%2C%20Xueguang%20and%20Macdonald%2C%20Craig%20and%20Nogueira%2C%20Rodrigo%20-%202021%20-%20Pyserini%20A%20Python%20Toolkit%20for%20Reproducible%20Information%20Retrieval%20Research%20with%20Sparse%20and%20Dense%20Rep.pdf)
 
 ---
 

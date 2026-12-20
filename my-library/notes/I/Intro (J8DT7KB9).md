@@ -6,6 +6,7 @@ authors:
 date: "mars 2025"
 year: "2025"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Cours H25/Modélisation"

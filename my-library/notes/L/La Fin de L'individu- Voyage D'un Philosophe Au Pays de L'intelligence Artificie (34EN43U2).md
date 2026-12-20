@@ -7,6 +7,7 @@ date: "2019"
 year: "2019"
 publisher: "Éditions de l'Observatoire"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

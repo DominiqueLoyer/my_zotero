@@ -15,6 +15,7 @@ publisher: "Springer US"
 pages: "145–186"
 doi: "10.1007/978-0-387-85820-3_5"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

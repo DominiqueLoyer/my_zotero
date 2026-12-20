@@ -9,6 +9,7 @@ publication: "Lectures"
 publisher: "Liens Socio"
 doi: "10.4000/lectures.21365"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "GS_301225.bibtex"

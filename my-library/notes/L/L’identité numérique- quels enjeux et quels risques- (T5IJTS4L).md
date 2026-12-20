@@ -7,6 +7,7 @@ date: "2022-06-10"
 year: "2022"
 url: "https://www.journaldemontreal.com/2022/06/10/lidentite-numerique-quels-enjeux-et-quels-risques"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

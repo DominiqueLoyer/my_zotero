@@ -7,6 +7,8 @@ date: "2016"
 year: "2016"
 publication: "Lectures"
 publisher: "Liens Socio"
+tags:
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_301225"
 zotero-key: "XAZJY428"

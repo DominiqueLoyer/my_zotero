@@ -7,6 +7,7 @@ date: "2003"
 year: "2003"
 doi: "10.1109/mic.2003.1167344"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

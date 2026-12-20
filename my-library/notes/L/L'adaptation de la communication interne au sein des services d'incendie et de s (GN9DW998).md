@@ -13,6 +13,7 @@ language: "fr"
 tags:
   - "Art"
   - "Humanities"
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
 collections:
   - "works-ris-mLe7JLvNH2FvzENyBfxeRk"

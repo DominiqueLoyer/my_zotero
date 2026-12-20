@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 doi: "10.1007/978-3-476-05723-5_20"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

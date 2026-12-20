@@ -13,6 +13,7 @@ issue: "1"
 pages: "76–80"
 doi: "10.1109/MIC.2003.1167344"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

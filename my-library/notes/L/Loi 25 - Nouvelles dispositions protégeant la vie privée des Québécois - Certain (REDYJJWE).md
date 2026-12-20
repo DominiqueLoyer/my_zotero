@@ -6,6 +6,7 @@ authors:
 url: "https://www.newswire.ca/fr/news-releases/loi-25-nouvelles-dispositions-protegeant-la-vie-privee-des-quebecois-certaines-dispositions-entrent-en-vigueur-aujourd-hui-850231083.html"
 language: "fr"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

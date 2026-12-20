@@ -7,6 +7,7 @@ date: "2018"
 year: "2018"
 doi: "10.51926/ISTE.9781784055264"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9251_modelisation_ALL_260226"

@@ -11,6 +11,7 @@ year: "2016"
 url: "https://www.semanticscholar.org/paper/d896fe7a868a10efade1ed9f55f68db2a80574fa"
 language: "fr-CA"
 tags:
+  - "No PDF: download failed"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

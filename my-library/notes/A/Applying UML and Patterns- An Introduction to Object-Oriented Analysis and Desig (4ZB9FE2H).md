@@ -7,6 +7,7 @@ date: "2004"
 year: "2004"
 doi: "10.1007/978-1-4302-0712-2_1"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9251_modelisation_ALL_260226"

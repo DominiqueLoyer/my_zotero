@@ -7,6 +7,7 @@ date: "2014"
 year: "2014"
 doi: "10.1016/j.eswa.2013.09.005"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

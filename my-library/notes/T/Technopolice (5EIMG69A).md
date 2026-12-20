@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 url: "https://technopolice.fr/"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "references_dic9401"

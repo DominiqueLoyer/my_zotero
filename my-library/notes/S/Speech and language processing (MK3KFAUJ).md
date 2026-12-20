@@ -9,6 +9,7 @@ year: "2023"
 publisher: "Online"
 url: "https://web.stanford.edu/~jurafsky/slp3/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

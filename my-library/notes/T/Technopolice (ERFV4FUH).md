@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 url: "https://technopolice.fr/"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

@@ -8,6 +8,7 @@ year: "1979"
 publisher: "Insel Verlag"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:
