@@ -11,6 +11,7 @@ tags:
   - "Automation"
   - "Field (mathematics)"
   - "Key (lock)"
+  - "No PDF: no open-access copy"
   - "Work (physics)"
   - "notion"
 collections:
@@ -20,7 +21,7 @@ zotero-key: "K6C5DHD2"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/K6C5DHD2"
 date-added: "2026-03-06 17:07:41"
-date-modified: "2026-11-09 14:56:44"
+date-modified: "2026-12-20 23:02:47"
 ---
 
 # Twelve Lessons in Machine Learning: A Survey of Complex
@@ -30,6 +31,7 @@ date-modified: "2026-11-09 14:56:44"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W7123534406
 
 ## Attachments
 

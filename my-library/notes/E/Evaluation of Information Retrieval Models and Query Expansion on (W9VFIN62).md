@@ -8,6 +8,7 @@ year: "2018"
 doi: "10.1007/978-1-4614-8265-9_947"
 url: "https://www.researchgate.net/doi/10.13140/RG.2.2.22608.62721"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_9335_all"
@@ -16,7 +17,7 @@ zotero-key: "W9VFIN62"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/W9VFIN62"
 date-added: "2026-03-04 20:27:37"
-date-modified: "2026-11-18 01:43:59"
+date-modified: "2026-12-20 23:02:42"
 ---
 
 # Evaluation of Information Retrieval Models and Query Expansion on
@@ -26,6 +27,7 @@ date-modified: "2026-11-18 01:43:59"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W4302372504
 
 ## Attachments
 

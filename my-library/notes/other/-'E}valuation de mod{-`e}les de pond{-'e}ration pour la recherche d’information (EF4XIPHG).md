@@ -7,6 +7,7 @@ date: "2006"
 year: "2006"
 doi: "10.7202/012249ar"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

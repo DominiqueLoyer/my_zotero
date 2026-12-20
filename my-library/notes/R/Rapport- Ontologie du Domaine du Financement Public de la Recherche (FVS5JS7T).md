@@ -7,6 +7,7 @@ date: "2018"
 year: "2018"
 doi: "10.2307/j.ctv1n35c2m.14"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 zotero-key: "FVS5JS7T"
 zotero-library: 1
