@@ -28,6 +28,7 @@ OpenAlex: W1139185857
 
 ## Attachments
 
+- [Isinkaye, F. O. and Folajimi, Y. O. and Ojokoh, B. A. - 2015 - Recommendation systems Principles, methods and evaluation.pdf](../../attachments/UF/UFS6PMU6/Isinkaye%2C%20F.%20O.%20and%20Folajimi%2C%20Y.%20O.%20and%20Ojokoh%2C%20B.%20A.%20-%202015%20-%20Recommendation%20systems%20Principles%2C%20methods%20and%20evaluation.pdf)
 - [Notion](notion://www.notion.so/Isinkaye2015Recommendation-3129fa248c578106a664e6d79a24dc1f)
 
 ---

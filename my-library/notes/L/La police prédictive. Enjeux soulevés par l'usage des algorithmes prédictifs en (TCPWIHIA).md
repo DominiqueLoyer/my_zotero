@@ -8,6 +8,7 @@ year: "2019"
 doi: "10.64628/AAK.n9ymswkgc"
 url: "https://www.institutparisregion.fr/nos-travaux/publications/la-police-predictive/"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

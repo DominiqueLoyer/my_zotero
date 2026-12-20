@@ -8,6 +8,7 @@ year: "2019"
 url: "https://www.institutparisregion.fr/nos-travaux/publications/la-police-predictive/"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

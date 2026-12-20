@@ -9,6 +9,7 @@ publication: "The Oxford Handbook of Happiness"
 pages: "213–225"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:
