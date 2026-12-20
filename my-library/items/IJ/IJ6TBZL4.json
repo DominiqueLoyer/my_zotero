@@ -34,7 +34,11 @@
 		"itemType": "journalArticle",
 		"key": "IJ6TBZL4",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Algorithmes, big data et intelligence artificielle: Généalogie du pouvoir et transformation de l’espace public"
 	}
 }

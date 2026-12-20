@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 doi: "10.2139/ssrn.4895062"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "_gs_080326"

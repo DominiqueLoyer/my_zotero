@@ -12,6 +12,7 @@ publisher: "Association for Computing Machinery"
 pages: "1135–1144"
 doi: "10.1145/2939672.2939778"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
@@ -19,12 +20,16 @@ zotero-key: "E9UAJEWI"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/E9UAJEWI"
 date-added: "2025-10-10 19:01:28"
-date-modified: "2026-03-25 21:31:01"
+date-modified: "2026-12-20 22:58:37"
 ---
 
 # "Why Should I Trust You?": Explaining the Predictions of Any Classifier
 
 **Ribeiro, Marco Tulio; Singh, Sameer; Guestrin, Carlos**
+
+## Extra
+
+OpenAlex: W2282821441
 
 ## Attachments
 

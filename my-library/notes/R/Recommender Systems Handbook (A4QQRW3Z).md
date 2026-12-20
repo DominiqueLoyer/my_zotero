@@ -11,6 +11,7 @@ year: "2011"
 publisher: "Springer"
 doi: "10.1007/978-0-387-85820-3"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

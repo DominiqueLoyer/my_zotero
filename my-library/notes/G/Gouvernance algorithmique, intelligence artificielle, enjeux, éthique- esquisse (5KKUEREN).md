@@ -10,6 +10,7 @@ publisher: "Éditions Nota bene"
 volume: "23"
 issue: "2"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"

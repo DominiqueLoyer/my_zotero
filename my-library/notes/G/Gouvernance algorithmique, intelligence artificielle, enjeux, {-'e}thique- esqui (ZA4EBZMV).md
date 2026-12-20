@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 doi: "10.4000/ethiquepublique.6418"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "_gs_080326"

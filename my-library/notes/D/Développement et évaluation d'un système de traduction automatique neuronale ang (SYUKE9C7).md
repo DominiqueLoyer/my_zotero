@@ -4,6 +4,7 @@ item-type: "journalArticle"
 authors:
   - "researchgate.net, DS Loyer -"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
@@ -13,7 +14,7 @@ zotero-key: "SYUKE9C7"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/SYUKE9C7"
 date-added: "2026-04-17 21:00:08"
-date-modified: "2026-12-09 16:42:59"
+date-modified: "2026-12-20 22:58:41"
 ---
 
 # Développement et évaluation d'un système de traduction automatique neuronale anglais–russe
@@ -23,6 +24,7 @@ date-modified: "2026-12-09 16:42:59"
 ## Extra
 
 tex.researchrabbitid: 3b9cef09-3c77-41bb-856c-53b682955189
+OpenAlex: W6941209133
 
 ## Attachments
 

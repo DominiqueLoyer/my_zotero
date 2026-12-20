@@ -5,6 +5,8 @@ authors:
   - "RENZO, ANTOINE"
 date: "2021"
 year: "2021"
+tags:
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_301225"
 zotero-key: "IJ6TBZL4"

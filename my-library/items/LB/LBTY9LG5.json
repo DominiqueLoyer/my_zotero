@@ -58,8 +58,8 @@
 			}
 		],
 		"dateAdded": "2026-04-17T21:00:08Z",
-		"dateModified": "2026-12-09T16:45:38Z",
-		"extra": "tex.researchrabbitid: 8d661977-1512-4d15-a00b-8ee567fa94ee",
+		"dateModified": "2026-12-20T22:58:40Z",
+		"extra": "tex.researchrabbitid: 8d661977-1512-4d15-a00b-8ee567fa94ee\nOpenAlex: W6903957560",
 		"itemType": "journalArticle",
 		"key": "LBTY9LG5",
 		"relations": {
@@ -76,6 +76,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1

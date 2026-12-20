@@ -9,6 +9,8 @@ publication: "Éthique publique. Revue internationale d’éthique sociétale et
 publisher: "Éditions Nota bene"
 volume: "23"
 issue: "2"
+tags:
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_301225"
 zotero-key: "EA6GCWBR"
