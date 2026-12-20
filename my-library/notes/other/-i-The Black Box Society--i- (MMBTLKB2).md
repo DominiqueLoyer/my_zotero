@@ -6,6 +6,7 @@ year: "2025"
 url: "https://en.wikipedia.org/w/index.php?title=The_Black_Box_Society&oldid=1294568481"
 language: "en"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/littératures"
