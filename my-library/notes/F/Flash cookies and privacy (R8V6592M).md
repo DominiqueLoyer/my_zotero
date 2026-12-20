@@ -12,6 +12,7 @@ year: "2009"
 doi: "10.2139/SSRN.1446862"
 url: "https://www.semanticscholar.org/paper/a1b2b348e71569ca9b1663b045cae7c194b34044"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "ConnectedPapers-for-The-Web-Never-Forgets_3A-Pe"

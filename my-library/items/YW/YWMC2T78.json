@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-20T22:55:35Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:55:35Z",
+			"dateModified": "2026-12-20T22:55:35Z",
+			"filename": "Taylor - 1911 - The Principles of Scientific Management.pdf",
+			"itemType": "attachment",
+			"key": "GZ4G6NHD",
+			"linkMode": "imported_url",
+			"parentItem": "YWMC2T78",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.2307%252F2221826.zip/10.2307%252F2221959.pdf"
+		},
+		{
 			"accessDate": "2025-12-05T22:25:24Z",
 			"charset": "",
 			"contentType": "",
@@ -19,6 +35,23 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Taylor - 1911 - The Principles of Scientific Management.pdf",
+				"files": [
+					{
+						"path": "attachments/GZ/GZ4G6NHD/Taylor - 1911 - The Principles of Scientific Management.pdf",
+						"size": 744001,
+						"storage": "git"
+					}
+				],
+				"key": "GZ4G6NHD",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.2307%252F2221826.zip/10.2307%252F2221959.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,
@@ -59,7 +92,8 @@
 		],
 		"date": "1911",
 		"dateAdded": "2025-10-10T19:01:28Z",
-		"dateModified": "2026-03-25T21:30:58Z",
+		"dateModified": "2026-12-20T22:55:35Z",
+		"extra": "OpenAlex: W2322532428",
 		"itemType": "book",
 		"key": "YWMC2T78",
 		"place": "New York, NY",

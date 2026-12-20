@@ -14,7 +14,7 @@ zotero-key: "AXVBJ47K"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/AXVBJ47K"
 date-added: "2026-02-25 21:51:49"
-date-modified: "2026-03-25 21:29:36"
+date-modified: "2026-12-20 22:55:31"
 ---
 
 # The Principles of Scientific Management
@@ -24,9 +24,11 @@ date-modified: "2026-03-25 21:29:36"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W1762094362
 
 ## Attachments
 
+- [Taylor, Frederick Winslow - 1993 - The Principles of Scientific Management.pdf](../../attachments/5B/5BFKPGXJ/Taylor%2C%20Frederick%20Winslow%20-%201993%20-%20The%20Principles%20of%20Scientific%20Management.pdf)
 - [Notion](notion://www.notion.so/Taylor1993The-3129fa248c57818e8f98df73d5210fa8)
 
 ---

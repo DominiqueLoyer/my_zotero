@@ -7,6 +7,7 @@ date: "1996"
 year: "1996"
 doi: "10.1007/978-3-642-61062-2_6"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

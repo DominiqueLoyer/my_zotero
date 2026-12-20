@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 url: "https://symbio6.nl/en/blog/criticism-of-eu-ai-act"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:no-doi-found"
   - "notion"
 collections:

@@ -7,6 +7,7 @@ date: "2016"
 year: "2016"
 url: "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1162/syllabus.shtml"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

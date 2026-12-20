@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-20T22:55:43Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:55:43Z",
+			"dateModified": "2026-12-20T22:55:43Z",
+			"filename": "Su and Khoshgoftaar - 2009 - A Survey of Collaborative Filtering Techniques.pdf",
+			"itemType": "attachment",
+			"key": "M3IUCACN",
+			"linkMode": "imported_file",
+			"parentItem": "JM4N4EFK",
+			"relations": {},
+			"tags": [],
+			"title": "Full Text",
+			"url": "https://content.openalex.org/works/W2100235918.pdf"
+		},
+		{
 			"accessDate": "2025-12-05T22:25:36Z",
 			"charset": "",
 			"contentType": "",
@@ -26,6 +42,23 @@
 	],
 	"meta": {
 		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Su and Khoshgoftaar - 2009 - A Survey of Collaborative Filtering Techniques.pdf",
+				"files": [
+					{
+						"path": "attachments/M3/M3IUCACN/Su and Khoshgoftaar - 2009 - A Survey of Collaborative Filtering Techniques.pdf",
+						"size": 1084561,
+						"storage": "git"
+					}
+				],
+				"key": "M3IUCACN",
+				"linkMode": "imported_file",
+				"status": "ok",
+				"title": "Full Text",
+				"url": "https://content.openalex.org/works/W2100235918.pdf"
+			},
 			{
 				"annotationCount": 0,
 				"contentType": null,

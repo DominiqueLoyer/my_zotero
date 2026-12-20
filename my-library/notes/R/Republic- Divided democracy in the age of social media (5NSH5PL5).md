@@ -7,6 +7,7 @@ date: "2018"
 year: "2018"
 publisher: "Princeton University Press"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

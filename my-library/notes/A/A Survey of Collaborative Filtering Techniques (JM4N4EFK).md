@@ -33,6 +33,7 @@ OpenAlex: W2100235918
 
 ## Attachments
 
+- [Su and Khoshgoftaar - 2009 - A Survey of Collaborative Filtering Techniques.pdf](../../attachments/M3/M3IUCACN/Su%20and%20Khoshgoftaar%20-%202009%20-%20A%20Survey%20of%20Collaborative%20Filtering%20Techniques.pdf)
 - [Notion](https://app.notion.com/p/Su-and-Khoshgoftaar-2009-4129fa248c578116b41ac7ff03f9a8ac)
 
 ---
