@@ -7,6 +7,7 @@ date: "2019"
 year: "2019"
 url: "https://aisel.aisnet.org/ecis2019_rp/156/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

@@ -9,6 +9,7 @@ year: "2019"
 publication: "Proceedings of the 27th European Conference on Information Systems (ECIS)"
 url: "https://aisel.aisnet.org/ecis2019_rp/156/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"

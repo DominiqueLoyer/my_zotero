@@ -12,6 +12,7 @@ publication: "Proceedings of the 24th International Conference on World Wide Web
 pages: "111–112"
 doi: "10.1145/2740908.2742726"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

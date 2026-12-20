@@ -12,6 +12,7 @@ year: "2023"
 publication: "Proceedings of the 31st European Conference on Information Systems (ECIS)"
 url: "https://aisel.aisnet.org/ecis2023_rp/310/"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
