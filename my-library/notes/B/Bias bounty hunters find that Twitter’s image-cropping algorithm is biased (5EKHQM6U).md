@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 url: "https://www.protocol.com/bulletins/twitter-bias-bounty-results"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

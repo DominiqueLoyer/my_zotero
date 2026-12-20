@@ -12,6 +12,7 @@ issue: "4"
 pages: "101602"
 doi: "10.1016/j.giq.2021.101602"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

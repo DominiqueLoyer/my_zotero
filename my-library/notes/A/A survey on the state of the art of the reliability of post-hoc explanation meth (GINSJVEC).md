@@ -13,6 +13,7 @@ issue: "1"
 pages: "1–43"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

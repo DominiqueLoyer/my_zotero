@@ -10,6 +10,7 @@ year: "2014"
 url: "https://www.semanticscholar.org/paper/34c6ca0071068a45283de21383cbcd60166b90d0"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "ConnectedPapers-for-The-Web-Never-Forgets_3A-Pe"

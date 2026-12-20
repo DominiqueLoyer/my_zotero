@@ -7,6 +7,7 @@ date: "2020"
 year: "2020"
 doi: "10.61737/NICJ7555"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

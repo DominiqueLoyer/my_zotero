@@ -1,7 +1,42 @@
 {
-	"children": [],
+	"children": [
+		{
+			"accessDate": "2026-12-20T22:54:54Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T22:54:54Z",
+			"dateModified": "2026-12-20T22:54:54Z",
+			"filename": "Wang et al. - 2024 - Towards data-and knowledge-driven AI a survey on neuro-symbolic computing.pdf",
+			"itemType": "attachment",
+			"key": "PAIA66Y3",
+			"linkMode": "imported_url",
+			"parentItem": "GQ9EUWCR",
+			"relations": {},
+			"tags": [],
+			"title": "Submitted Version",
+			"url": "https://arxiv.org/pdf/2210.15889"
+		}
+	],
 	"meta": {
-		"attachments": [],
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Wang et al. - 2024 - Towards data-and knowledge-driven AI a survey on neuro-symbolic computing.pdf",
+				"files": [
+					{
+						"path": "attachments/PA/PAIA66Y3/Wang et al. - 2024 - Towards data-and knowledge-driven AI a survey on neuro-symbolic computing.pdf",
+						"size": 2388043,
+						"storage": "git"
+					}
+				],
+				"key": "PAIA66Y3",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Submitted Version",
+				"url": "https://arxiv.org/pdf/2210.15889"
+			}
+		],
 		"collections": [
 			"GS_301225"
 		],
@@ -42,7 +77,8 @@
 		],
 		"date": "2024",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-20T22:54:54Z",
+		"extra": "OpenAlex: W4403511268",
 		"itemType": "journalArticle",
 		"key": "GQ9EUWCR",
 		"publicationTitle": "IEEE Transactions on Pattern Analysis and Machine Intelligence",

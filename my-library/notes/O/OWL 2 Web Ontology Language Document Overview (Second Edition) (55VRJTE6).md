@@ -8,6 +8,7 @@ year: "2011"
 doi: "10.1007/978-3-642-15970-1_5"
 url: "https://www.w3.org/TR/owl2-overview/"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"
