@@ -42,7 +42,11 @@
 		"pages": "arXiv–2012",
 		"publicationTitle": "arXiv e-prints",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Neurosymbolic AI: the 3rd wave"
 	}
 }

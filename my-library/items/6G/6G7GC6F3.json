@@ -64,8 +64,8 @@
 		],
 		"date": "1977",
 		"dateAdded": "2026-02-25T20:55:43Z",
-		"dateModified": "2026-11-18T01:50:33Z",
-		"extra": "Importé via SysCRED.",
+		"dateModified": "2026-12-20T23:10:03Z",
+		"extra": "Importé via SysCRED.\nOpenAlex: W4252926784",
 		"itemType": "journalArticle",
 		"key": "6G7GC6F3",
 		"relations": {
@@ -75,6 +75,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: download failed"
+			},
 			{
 				"tag": "notion"
 			}

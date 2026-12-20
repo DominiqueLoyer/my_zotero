@@ -9,6 +9,7 @@ year: "1977"
 publisher: "Éditions du Seuil"
 doi: "10.2307/40176734"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

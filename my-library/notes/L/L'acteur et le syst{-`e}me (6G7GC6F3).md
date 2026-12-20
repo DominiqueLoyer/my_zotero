@@ -7,6 +7,7 @@ date: "1977"
 year: "1977"
 doi: "10.2307/40176734"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -14,7 +15,7 @@ zotero-key: "6G7GC6F3"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/6G7GC6F3"
 date-added: "2026-02-25 20:55:43"
-date-modified: "2026-11-18 01:50:33"
+date-modified: "2026-12-20 23:10:03"
 ---
 
 # L'acteur et le syst{\`e}me
@@ -24,6 +25,7 @@ date-modified: "2026-11-18 01:50:33"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W4252926784
 
 ## Attachments
 

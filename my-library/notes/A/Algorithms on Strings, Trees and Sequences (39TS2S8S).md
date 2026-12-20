@@ -7,6 +7,7 @@ date: "2000"
 year: "2000"
 doi: "10.1016/s0097-8485(00)80014-5"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

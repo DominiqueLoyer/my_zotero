@@ -7,6 +7,7 @@ date: "1967"
 year: "1967"
 doi: "10.2307/3499545"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

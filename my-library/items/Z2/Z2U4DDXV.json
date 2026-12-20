@@ -69,7 +69,8 @@
 		],
 		"date": "1963",
 		"dateAdded": "2025-10-10T19:01:25Z",
-		"dateModified": "2026-11-18T01:53:30Z",
+		"dateModified": "2026-12-20T23:10:09Z",
+		"extra": "OpenAlex: W2321471801",
 		"itemType": "book",
 		"key": "Z2U4DDXV",
 		"place": "Paris",
@@ -83,6 +84,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: download failed"
+			},
 			{
 				"tag": "notion"
 			}

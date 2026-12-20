@@ -1,7 +1,42 @@
 {
-	"children": [],
+	"children": [
+		{
+			"accessDate": "2026-12-20T23:10:12Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:10:12Z",
+			"dateModified": "2026-12-20T23:10:12Z",
+			"filename": "Colelough and Regli - 2025 - Neuro-symbolic AI in 2024 A systematic review.pdf",
+			"itemType": "attachment",
+			"key": "N24FQLB7",
+			"linkMode": "imported_url",
+			"parentItem": "IRQKJXVG",
+			"relations": {},
+			"tags": [],
+			"title": "Submitted Version",
+			"url": "https://arxiv.org/pdf/2501.05435"
+		}
+	],
 	"meta": {
-		"attachments": [],
+		"attachments": [
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Colelough and Regli - 2025 - Neuro-symbolic AI in 2024 A systematic review.pdf",
+				"files": [
+					{
+						"path": "attachments/N2/N24FQLB7/Colelough and Regli - 2025 - Neuro-symbolic AI in 2024 A systematic review.pdf",
+						"size": 1130658,
+						"storage": "git"
+					}
+				],
+				"key": "N24FQLB7",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Submitted Version",
+				"url": "https://arxiv.org/pdf/2501.05435"
+			}
+		],
 		"collections": [
 			"GS_301225"
 		],
@@ -36,7 +71,8 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-20T23:10:12Z",
+		"extra": "OpenAlex: W4406273454",
 		"itemType": "journalArticle",
 		"key": "IRQKJXVG",
 		"publicationTitle": "arXiv preprint arXiv:2501.05435",

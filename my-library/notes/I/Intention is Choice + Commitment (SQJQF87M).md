@@ -7,6 +7,7 @@ date: "1990"
 year: "1990"
 doi: "10.1016/0004-3702(90)90055-5"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

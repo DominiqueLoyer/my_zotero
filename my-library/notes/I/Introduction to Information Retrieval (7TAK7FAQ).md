@@ -8,6 +8,7 @@ year: "2008"
 doi: "10.1017/cbo9780511809071"
 url: "https://nlp.stanford.edu/IR-book/"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 zotero-key: "7TAK7FAQ"
 zotero-library: 1

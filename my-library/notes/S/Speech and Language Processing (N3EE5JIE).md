@@ -8,6 +8,7 @@ year: "2024"
 doi: "10.4324/9781003475194"
 url: "https://web.stanford.edu/~jurafsky/slp3/"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 zotero-key: "N3EE5JIE"
 zotero-library: 1

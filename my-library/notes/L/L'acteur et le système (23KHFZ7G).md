@@ -6,6 +6,7 @@ authors:
 date: "1977"
 year: "1977"
 tags:
+  - "No PDF: download failed"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

@@ -7,6 +7,7 @@ date: "2021-07-29"
 year: "2021"
 url: "https://blog.twitter.com/engineering/en_us/topics/insights/2021/introducing-the-industrys-first-ever-algorithmic-bias-bounty"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:
