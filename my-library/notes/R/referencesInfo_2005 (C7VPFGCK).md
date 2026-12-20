@@ -3,6 +3,7 @@ title: "referencesInfo_2005"
 item-type: "document"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

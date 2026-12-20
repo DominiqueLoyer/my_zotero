@@ -3,6 +3,7 @@ title: "Un instant…"
 item-type: "webpage"
 url: "https://www.researchgate.net/publication/392329827_Hybrid_System_for_Verifying_the_Credibility_of_Information_Sources_An_Ontology_ISBN_978-1-0699904-3-3_DOI_1013140RG222292647680"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "My papers (English)"

@@ -3,6 +3,7 @@ title: "referencesVF-at-2025-07-05T22_35_09.123Z-pinned"
 item-type: "document"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

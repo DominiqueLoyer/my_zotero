@@ -4,6 +4,7 @@ item-type: "document"
 doi: "10.2307/2931137"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "myReferences"
@@ -11,14 +12,14 @@ zotero-key: "D9Z2EQV9"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/D9Z2EQV9"
 date-added: "2026-01-08 22:57:45"
-date-modified: "2026-11-18 01:59:13"
+date-modified: "2026-12-20 22:53:39"
 ---
 
 # references 1
 
 ## Extra
 
-OpenAlex: W4249652418
+OpenAlex: W4244991053
 
 ## Attachments
 

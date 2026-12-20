@@ -4,6 +4,7 @@ item-type: "webpage"
 url: "https://notebooklm.google.com/notebook/1dd77eaf-fcdb-4538-a20b-2ef016459b8d"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 zotero-key: "I34YNTSH"
 zotero-library: 1

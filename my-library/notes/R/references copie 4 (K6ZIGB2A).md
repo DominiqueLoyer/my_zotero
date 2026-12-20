@@ -4,6 +4,7 @@ item-type: "document"
 doi: "10.1163/2214-8264_dutchpamphlets-kb0-kb00232"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "myReferences"
@@ -11,10 +12,14 @@ zotero-key: "K6ZIGB2A"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/K6ZIGB2A"
 date-added: "2026-01-08 22:57:42"
-date-modified: "2026-11-18 01:59:20"
+date-modified: "2026-12-20 22:53:36"
 ---
 
 # references copie 4
+
+## Extra
+
+OpenAlex: W4253192206
 
 ## Attachments
 

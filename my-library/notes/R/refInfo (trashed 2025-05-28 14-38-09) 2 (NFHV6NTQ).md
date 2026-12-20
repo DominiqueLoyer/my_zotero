@@ -2,6 +2,7 @@
 title: "refInfo (trashed 2025-05-28 14-38-09) 2"
 item-type: "document"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

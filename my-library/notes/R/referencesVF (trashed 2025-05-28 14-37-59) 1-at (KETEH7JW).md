@@ -3,6 +3,7 @@ title: "referencesVF (trashed 2025-05-28 14-37-59) 1-at"
 item-type: "document"
 language: "fr-CA"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

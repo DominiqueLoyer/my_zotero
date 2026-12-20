@@ -4,6 +4,7 @@ item-type: "document"
 doi: "10.1163/2214-8264_dutchpamphlets-kb0-kb00232"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "myReferences"
@@ -11,10 +12,14 @@ zotero-key: "N3ENWPL7"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/N3ENWPL7"
 date-added: "2026-01-08 22:57:45"
-date-modified: "2026-11-18 01:59:04"
+date-modified: "2026-12-20 22:53:43"
 ---
 
 # ref copie
+
+## Extra
+
+OpenAlex: W4253192206
 
 ## Attachments
 
