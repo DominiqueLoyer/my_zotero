@@ -8,6 +8,7 @@ year: "2021"
 doi: "10.54678/ytsa7796"
 url: "https://www.unesco.org/en/artificial-intelligence/ethics"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
@@ -17,12 +18,16 @@ zotero-key: "GPLCP5JF"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/GPLCP5JF"
 date-added: "2025-10-10 19:01:28"
-date-modified: "2026-11-18 01:58:59"
+date-modified: "2026-12-20 22:55:13"
 ---
 
 # Recommendation on the Ethics of Artificial Intelligence
 
 **UNESCO**
+
+## Extra
+
+OpenAlex: W4386939520
 
 ## Attachments
 

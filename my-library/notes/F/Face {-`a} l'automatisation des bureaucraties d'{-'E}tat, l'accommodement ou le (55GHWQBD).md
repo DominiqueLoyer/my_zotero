@@ -7,6 +7,7 @@ date: "2016"
 year: "2016"
 doi: "10.3917/phimag.099.0022"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

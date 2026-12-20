@@ -97,7 +97,8 @@
 		],
 		"date": "2021",
 		"dateAdded": "2025-10-10T19:01:28Z",
-		"dateModified": "2026-11-18T01:58:59Z",
+		"dateModified": "2026-12-20T22:55:13Z",
+		"extra": "OpenAlex: W4386939520",
 		"itemType": "document",
 		"key": "GPLCP5JF",
 		"relations": {
@@ -110,6 +111,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "notion"
 			}

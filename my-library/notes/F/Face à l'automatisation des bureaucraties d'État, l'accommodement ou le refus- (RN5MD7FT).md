@@ -8,6 +8,8 @@ year: "2022"
 publication: "L'État digital: numérisation de l'administration publique et administration publique du numérique"
 publisher: "Berger-Levrault"
 pages: "337–356"
+tags:
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_301225"
 zotero-key: "RN5MD7FT"
