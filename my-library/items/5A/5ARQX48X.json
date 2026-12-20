@@ -59,12 +59,15 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-03-06T17:07:01Z",
-		"dateModified": "2026-11-18T01:39:33Z",
-		"extra": "Importé via SysCRED.",
+		"dateModified": "2026-12-20T23:03:00Z",
+		"extra": "Importé via SysCRED.\nOpenAlex: W6904038215",
 		"itemType": "journalArticle",
 		"key": "5ARQX48X",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1

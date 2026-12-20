@@ -8,6 +8,7 @@ year: "2025"
 publication: "https://doi.org/10.13140/RG.2.2.21668.18563. |. ISBN : 978-1-0699904-9-5"
 url: "https://doi.org/10.13140/RG.2.2.21668.18563"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "⛔ No DOI found"
 collections:

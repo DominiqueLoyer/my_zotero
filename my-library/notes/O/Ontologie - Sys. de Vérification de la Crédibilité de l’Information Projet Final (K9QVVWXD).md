@@ -13,13 +13,14 @@ url: "https://rgdoi.net/10.13140/RG.2.2.25249.72807"
 language: "fr"
 tags:
   - "Fact Checker, xAI, AI Transparency, AI accountability, Intelligence artificielle explicable"
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "K9QVVWXD"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/K9QVVWXD"
 date-added: "2025-10-05 18:57:05"
-date-modified: "2026-11-18 01:57:23"
+date-modified: "2026-12-20 23:03:48"
 ---
 
 # Ontologie - Sys. de Vérification de la Crédibilité de l’Information Projet Final présenté à Petko Valchev, DIC-9335 Sciences du Web
@@ -43,6 +44,7 @@ Besoin de transparence et d’explicabilité des systèmes IA, notamment les LLM
 
 abstractTranslation: Exponential proliferation of online information (Zhou and Zafarani 2020; Viviani and Pasi 2017). Increasing difficulty for users to assess the reliability of sources and content (Metzger, Flanagin, and Medders 2010; Rieh 2010). Major societal impact of disinformation (misinformation, fake news) (Sharma et al. 2019; Souza et al. 2020; Oshikawa, Qian, and Wang 2020). Increased complexity due to generative AI (GenAI) capable of creating realistic synthetic content (K. Chen and Shu 2023; Loth, Kappes, and Pahl 2024). Need for transparency and explainability of AI systems, particularly LLMs (Liao2024; Mahari2023; Zou2023; Chaudhary2024; DiakopoulosND).
 titleTranslation: Ontology - Information Credibility Verification System Final Project presented to Petko Valchev, DIC-9335 Web Sciences
+OpenAlex: W6903755746
 
 ## Attachments
 

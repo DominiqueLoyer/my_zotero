@@ -57,8 +57,8 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-01-09T19:13:09Z",
-		"dateModified": "2026-11-18T01:43:03Z",
-		"extra": "abstractTranslation: Information Retrieval (IR): Finding relevant information in the vast TREC AP 88-90 collection. Challenge: 243k documents individually compressed in GunZip->.gz within a wrapping file->.tar. Long sequential processing vs. parallel processing. Python does not support the XML file encoding type -> conversion to .JSON. Main Objective: Implement and evaluate a monolingual (English) IR system on the collection. Course Relevance: Practical application of NLP concepts seen in DIC-9345 course such as: (IR models, indexing, evaluation, improvement).",
+		"dateModified": "2026-12-20T23:03:36Z",
+		"extra": "abstractTranslation: Information Retrieval (IR): Finding relevant information in the vast TREC AP 88-90 collection. Challenge: 243k documents individually compressed in GunZip->.gz within a wrapping file->.tar. Long sequential processing vs. parallel processing. Python does not support the XML file encoding type -> conversion to .JSON. Main Objective: Implement and evaluate a monolingual (English) IR system on the collection. Course Relevance: Practical application of NLP concepts seen in DIC-9345 course such as: (IR models, indexing, evaluation, improvement).\nOpenAlex: W6941215316",
 		"itemType": "conferencePaper",
 		"key": "8G9TZQKN",
 		"language": "fr-CA",
@@ -71,6 +71,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1

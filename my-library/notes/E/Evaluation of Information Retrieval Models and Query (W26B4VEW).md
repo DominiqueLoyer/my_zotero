@@ -8,6 +8,7 @@ year: "1985"
 doi: "10.1016/0306-4573(85)90054-8"
 url: "https://doi.org/10.13140/RG.2.2.22608.62721"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

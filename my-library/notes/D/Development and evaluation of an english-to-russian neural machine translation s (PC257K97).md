@@ -8,6 +8,8 @@ year: "2025"
 publication: "https://doi.org/10.13140/RG.2.2.17980.55687. |. ISBN : 978-1-0699904-4-0"
 pages: "8"
 url: "https://doi.org/10.13140/RG.2.2.17980.55687"
+tags:
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_MyPapers_020126 2026-12-10, 4:32:48 p.m."
 zotero-key: "PC257K97"

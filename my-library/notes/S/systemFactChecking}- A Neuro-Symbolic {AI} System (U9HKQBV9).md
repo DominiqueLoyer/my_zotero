@@ -8,6 +8,7 @@ year: "2026"
 doi: "10.5281/zenodo.17943226"
 url: "https://doi.org/10.5281/zenodo.17943226"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "_gs_080326"

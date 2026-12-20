@@ -12,6 +12,7 @@ language: "fr-CA"
 tags:
   - "Apprentissage Federe"
   - "Confidentialite des Donnees"
+  - "No PDF: no match on OpenAlex"
   - "Protection des Donnees"
   - "RGPD"
   - "doi-fix:low-confidence"

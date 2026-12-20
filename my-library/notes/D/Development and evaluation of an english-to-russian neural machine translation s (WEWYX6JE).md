@@ -19,6 +19,7 @@ tags:
   - "Neural Machine"
   - "Neural Machine Translation"
   - "Neural Machine;Translation ENRU;"
+  - "No PDF: no open-access copy"
   - "SacreBLEU"
   - "Transformer"
   - "Transformer;Fine-tuning;SacreBLEU;chrF"
@@ -39,7 +40,7 @@ zotero-key: "WEWYX6JE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/WEWYX6JE"
 date-added: "2026-01-10 20:17:21"
-date-modified: "2026-12-10 21:44:39"
+date-modified: "2026-12-20 23:03:41"
 ---
 
 # Development and evaluation of an english-to-russian neural machine translation system
@@ -51,6 +52,7 @@ date-modified: "2026-12-10 21:44:39"
 https://orcid.org/0009-0003-9713-7109
 
 titleTranslation: Development and evaluation of an English-to-Russian neural machine translation system
+OpenAlex: W6904038215
 
 ## Notes
 

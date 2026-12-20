@@ -7,6 +7,7 @@ date: "2025"
 year: "2025"
 publication: "https://doi.org/10.13140/RG.2.2.22926.47680. |. ISBN : 978-1-0699904-3-3"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"

@@ -57,7 +57,8 @@
 		],
 		"date": "2025",
 		"dateAdded": "2025-10-05T18:50:48Z",
-		"dateModified": "2026-11-18T01:50:27Z",
+		"dateModified": "2026-12-20T23:03:50Z",
+		"extra": "OpenAlex: W6885001750",
 		"itemType": "journalArticle",
 		"key": "7T7Y5XB7",
 		"language": "fr",
@@ -65,6 +66,9 @@
 		"publisher": "Unpublished",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1

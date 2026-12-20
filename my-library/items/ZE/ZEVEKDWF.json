@@ -65,8 +65,8 @@
 		],
 		"date": "2025",
 		"dateAdded": "2025-10-06T16:22:10Z",
-		"dateModified": "2026-11-18T01:42:54Z",
-		"extra": "abstractTranslation: Information Retrieval (IR): Finding relevant information in the vast TREC AP 88-90 collection. Challenge: 243k documents compressed individually with GunZip to .gz within a .tar file as wrappers. Long sequential processing versus parallel processing. XML file encoding type is not supported by Python; conversion to .JSON. Main Objective: Implement and evaluate a monolingual (English) IR system on the collection. Course Relevance: Practical application of NLP concepts seen in DIC-9345 course such as: (IR models, indexing, evaluation, improvement).\ntitleTranslation: Evaluation of weighting models for information retrieval on TREC AP 88-90",
+		"dateModified": "2026-12-20T23:03:38Z",
+		"extra": "abstractTranslation: Information Retrieval (IR): Finding relevant information in the vast TREC AP 88-90 collection. Challenge: 243k documents compressed individually with GunZip to .gz within a .tar file as wrappers. Long sequential processing versus parallel processing. XML file encoding type is not supported by Python; conversion to .JSON. Main Objective: Implement and evaluate a monolingual (English) IR system on the collection. Course Relevance: Practical application of NLP concepts seen in DIC-9345 course such as: (IR models, indexing, evaluation, improvement).\ntitleTranslation: Evaluation of weighting models for information retrieval on TREC AP 88-90\nOpenAlex: W6941215316",
 		"inPublications": true,
 		"itemType": "conferencePaper",
 		"key": "ZEVEKDWF",
@@ -93,6 +93,9 @@
 			},
 			{
 				"tag": "NLP"
+			},
+			{
+				"tag": "No PDF: no open-access copy"
 			},
 			{
 				"tag": "RM3"

@@ -12,6 +12,7 @@ url: "https://www.researchgate.net/publication/392330408_Modelisation_d%27un_sys
 language: "fr-CA"
 tags:
   - "Modélisation, Système hybride, Crédibilité de l'information,  intelligence artificielle explicable"
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
   - "vérification des faits"
@@ -21,7 +22,7 @@ zotero-key: "QY2Q2C8R"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/QY2Q2C8R"
 date-added: "2025-10-06 16:22:09"
-date-modified: "2026-11-18 01:55:01"
+date-modified: "2026-12-20 23:03:25"
 ---
 
 # Modélisation d'un système hybride d'évaluation de crédibilité des sources d'information (système AI/NLP et système à base de règles logiques)
@@ -43,6 +44,7 @@ Illustration tragique lors de la pandémie de COVID-19. Loth et al.
 
 abstractTranslation: Massive increase in information ("infobesity"). Growing difficulty in distinguishing reliable information. Polarization of opinions fueled by disinformation. Metzger et al. Need for tools to aid critical evaluation. Proliferation of disinformation, misinformation, and "fake news." Oshikawa et al. ; Zhou and Zafarani ; Pescuma et al. Negative impact on public opinion, trust, and democracy. Loth et al. ; Zhou and Zafarani Tragic illustration during the COVID-19 pandemic. Loth et al. ); Chen and Shu Metzger et al.
 titleTranslation: Modelling a hybrid system for information source credibility assessment (AI/NLP system and logical rule-based system)
+OpenAlex: W6885001750
 
 ## Attachments
 

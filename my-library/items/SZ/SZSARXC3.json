@@ -35,7 +35,11 @@
 		"itemType": "document",
 		"key": "SZSARXC3",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Le Léviathan algorithmique : pouvoir, opacité et responsabilité à l'ère de l'intelligence artificielle"
 	}
 }

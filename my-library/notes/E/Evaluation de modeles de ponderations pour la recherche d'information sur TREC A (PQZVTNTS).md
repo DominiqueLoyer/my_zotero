@@ -13,6 +13,7 @@ language: "fr-CA"
 tags:
   - "BM25"
   - "Modeles de Ranking"
+  - "No PDF: no match on OpenAlex"
   - "Ponderations"
   - "Recherche d'Information"
   - "TF-IDF"

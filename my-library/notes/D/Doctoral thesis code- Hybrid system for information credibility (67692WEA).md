@@ -10,6 +10,7 @@ url: "https://zenodo.org/record/17943227"
 tags:
   - "Machine Learning"
   - "Neuro-Symbolic AI"
+  - "No PDF: no match on OpenAlex"
   - "OWL"
   - "Ontology"
   - "notion"

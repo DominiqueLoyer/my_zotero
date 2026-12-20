@@ -14,6 +14,7 @@ tags:
   - "Ethique IA"
   - "Intelligence Artificielle"
   - "Machine Learning"
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
 collections:
   - "completeLoyer_100126 2026-11-12, 5:14:18 p.m."

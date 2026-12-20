@@ -31,12 +31,16 @@
 		],
 		"date": "2026-04-05",
 		"dateAdded": "2026-04-17T20:25:49Z",
-		"dateModified": "2026-04-17T20:25:51Z",
-		"extra": "Publication Title: Hugging Face",
+		"dateModified": "2026-12-20T23:04:02Z",
+		"extra": "Publication Title: Hugging Face\nOpenAlex: W7150079666",
 		"itemType": "dataset",
 		"key": "VJJSAIQJ",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: download failed"
+			}
+		],
 		"title": "TREC_AP_88-90",
 		"url": "https://doi.org/10.57967/hf/8271"
 	}

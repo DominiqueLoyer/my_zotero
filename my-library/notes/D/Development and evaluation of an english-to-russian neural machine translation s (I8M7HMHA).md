@@ -14,6 +14,7 @@ tags:
   - "EN-RU Translation"
   - "NLP"
   - "Neural Machine Translation"
+  - "No PDF: no open-access copy"
   - "Transformer"
   - "doi-fix:low-confidence"
   - "notion"
@@ -23,7 +24,7 @@ zotero-key: "I8M7HMHA"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/I8M7HMHA"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-11-18 14:04:45"
+date-modified: "2026-12-20 23:03:41"
 ---
 
 # Development and evaluation of an english-to-russian neural machine translation system
@@ -33,6 +34,7 @@ date-modified: "2026-11-18 14:04:45"
 ## Extra
 
 ISBN: 978-1-0699904-4-0
+OpenAlex: W6904038215
 
 ## Notes
 

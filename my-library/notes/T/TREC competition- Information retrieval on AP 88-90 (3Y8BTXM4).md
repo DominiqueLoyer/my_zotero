@@ -10,6 +10,7 @@ url: "https://zenodo.org/record/17943728"
 tags:
   - "BM25"
   - "Information Retrieval"
+  - "No PDF: no match on OpenAlex"
   - "Python"
   - "TF-IDF"
   - "TREC"

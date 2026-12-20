@@ -165,8 +165,8 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-01-10T20:17:21Z",
-		"dateModified": "2026-12-10T21:44:39Z",
-		"extra": "https://orcid.org/0009-0003-9713-7109\n\ntitleTranslation: Development and evaluation of an English-to-Russian neural machine translation system",
+		"dateModified": "2026-12-20T23:03:41Z",
+		"extra": "https://orcid.org/0009-0003-9713-7109\n\ntitleTranslation: Development and evaluation of an English-to-Russian neural machine translation system\nOpenAlex: W6904038215",
 		"itemType": "journalArticle",
 		"key": "WEWYX6JE",
 		"language": "fr-CA",
@@ -216,6 +216,9 @@
 			},
 			{
 				"tag": "Neural Machine;Translation ENRU;"
+			},
+			{
+				"tag": "No PDF: no open-access copy"
 			},
 			{
 				"tag": "SacreBLEU"

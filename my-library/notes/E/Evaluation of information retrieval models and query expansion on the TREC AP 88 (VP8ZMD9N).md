@@ -12,6 +12,7 @@ tags:
   - "Information Retrieval"
   - "MAP"
   - "NDCG"
+  - "No PDF: no open-access copy"
   - "Query Expansion"
   - "TF-IDF"
   - "TREC"
@@ -24,7 +25,7 @@ zotero-key: "VP8ZMD9N"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/VP8ZMD9N"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-12-08 21:43:17"
+date-modified: "2026-12-20 23:03:33"
 ---
 
 # Evaluation of information retrieval models and query expansion on the TREC AP 88-90 collection
@@ -34,6 +35,7 @@ date-modified: "2026-12-08 21:43:17"
 ## Extra
 
 ISBN: 978-1-0699904-5-7
+OpenAlex: W6941592214
 
 ## Notes
 

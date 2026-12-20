@@ -11,6 +11,7 @@ tags:
   - "AI Reasoning"
   - "Formal Logic"
   - "Knowledge Representation"
+  - "No PDF: no open-access copy"
   - "Ontologies"
   - "Yoav Shoham"
   - "doi-fix:low-confidence"
@@ -21,7 +22,7 @@ zotero-key: "N4CFMLIN"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/N4CFMLIN"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-11-18 14:01:51"
+date-modified: "2026-12-20 23:03:42"
 ---
 
 # A survey and critical evaluation of yoav shoham's knowledge representation perspective
@@ -31,6 +32,7 @@ date-modified: "2026-11-18 14:01:51"
 ## Extra
 
 ISBN: 978-1-0699904-6-4
+OpenAlex: W7084761474
 
 ## Notes
 

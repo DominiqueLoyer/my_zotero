@@ -35,7 +35,11 @@
 		"itemType": "document",
 		"key": "4F9IJRJE",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Évaluation de modèles de pondération pour la recherche d'information sur TREC AP 88-90"
 	}
 }

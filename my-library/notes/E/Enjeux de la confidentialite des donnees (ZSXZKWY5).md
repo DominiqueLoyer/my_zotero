@@ -11,6 +11,7 @@ url: "https://www.researchgate.net/doi/10.13140/RG.2.2.29876.43200"
 tags:
   - "Apprentissage Federe"
   - "Confidentialite des Donnees"
+  - "No PDF: no match on OpenAlex"
   - "Protection des Donnees"
   - "RGPD"
   - "doi-fix:low-confidence"

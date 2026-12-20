@@ -11,6 +11,7 @@ url: "https://www.researchgate.net/doi/10.13140/RG.2.2.22926.47680"
 tags:
   - "Information Verification"
   - "Knowledge Representation"
+  - "No PDF: no open-access copy"
   - "OWL Ontology"
   - "RDF"
   - "Web Science"
@@ -22,7 +23,7 @@ zotero-key: "3ED2M4F8"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/3ED2M4F8"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-12-08 21:44:32"
+date-modified: "2026-12-20 23:03:32"
 ---
 
 # Hybrid system ontology for information source verification: An OWL-based knowledge representation
@@ -32,6 +33,7 @@ date-modified: "2026-12-08 21:44:32"
 ## Extra
 
 ISBN: 978-1-0699945-1-6
+OpenAlex: W6940965564
 
 ## Notes
 

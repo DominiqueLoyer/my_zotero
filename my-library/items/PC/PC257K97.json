@@ -36,7 +36,11 @@
 		"pages": "8",
 		"publicationTitle": "https://doi.org/10.13140/RG.2.2.17980.55687. |. ISBN : 978-1-0699904-4-0",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Development and evaluation of an english-to-russian neural machine translation system",
 		"url": "https://doi.org/10.13140/RG.2.2.17980.55687"
 	}

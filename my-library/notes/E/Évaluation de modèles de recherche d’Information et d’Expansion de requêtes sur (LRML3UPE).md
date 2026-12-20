@@ -4,6 +4,7 @@ item-type: "journalArticle"
 authors:
   - "Loyer, Dominique S"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"
@@ -13,12 +14,16 @@ zotero-key: "LRML3UPE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/LRML3UPE"
 date-added: "2025-12-30 21:49:10"
-date-modified: "2026-12-10 21:53:43"
+date-modified: "2026-12-20 23:03:55"
 ---
 
 # Évaluation de modèles de recherche d’Information et d’Expansion de requêtes sur la collection TREC AP 88-90
 
 **Loyer, Dominique S**
+
+## Extra
+
+OpenAlex: W6903957560
 
 ## Attachments
 

@@ -1,6 +1,22 @@
 {
 	"children": [
 		{
+			"accessDate": "2026-12-20T23:03:03Z",
+			"charset": "",
+			"contentType": "application/pdf",
+			"dateAdded": "2026-12-20T23:03:03Z",
+			"dateModified": "2026-12-20T23:03:03Z",
+			"filename": "Loyer, Dominique - 2018 - Modeling a Hybrid System (predicate-logic-based + {MLAI}).pdf",
+			"itemType": "attachment",
+			"key": "CRYENNQ8",
+			"linkMode": "imported_url",
+			"parentItem": "T8EXTIVZ",
+			"relations": {},
+			"tags": [],
+			"title": "Submitted Version",
+			"url": "https://arxiv.org/pdf/1401.6312"
+		},
+		{
 			"accessDate": "2026-03-09T20:33:40Z",
 			"charset": "",
 			"contentType": "",
@@ -29,6 +45,23 @@
 				"status": "no-file",
 				"title": "Notion",
 				"url": "notion://www.notion.so/Loyer2018Modeling-31e9fa248c578194b854f946777aad5b"
+			},
+			{
+				"annotationCount": 0,
+				"contentType": "application/pdf",
+				"filename": "Loyer, Dominique - 2018 - Modeling a Hybrid System (predicate-logic-based + {MLAI}).pdf",
+				"files": [
+					{
+						"path": "attachments/CR/CRYENNQ8/Loyer, Dominique - 2018 - Modeling a Hybrid System (predicate-logic-based + {MLAI}).pdf",
+						"size": 488512,
+						"storage": "git"
+					}
+				],
+				"key": "CRYENNQ8",
+				"linkMode": "imported_url",
+				"status": "ok",
+				"title": "Submitted Version",
+				"url": "https://arxiv.org/pdf/1401.6312"
 			}
 		],
 		"collections": [

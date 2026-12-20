@@ -13,6 +13,7 @@ tags:
   - "Information Credibility"
   - "Machine Learning"
   - "Neuro-Symbolic AI"
+  - "No PDF: no open-access copy"
   - "Predicate Logic"
   - "doi-fix:low-confidence"
 collections:
@@ -21,7 +22,7 @@ zotero-key: "UDGJR3EQ"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/UDGJR3EQ"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-11-18 01:54:43"
+date-modified: "2026-12-20 23:03:26"
 ---
 
 # Modeling a hybrid system (predicate-logic-based + ML/AI) for verifying the credibility of information sources
@@ -31,6 +32,7 @@ date-modified: "2026-11-18 01:54:43"
 ## Extra
 
 ISBN: 978-1-0699945-0-9
+OpenAlex: W6941056503
 
 ## Notes
 

@@ -11,13 +11,14 @@ doi: "10.13140/RG.2.2.18312.74244"
 url: "https://www.researchgate.net/publication/392330408_Modelisation_d%27un_systeme_hybride_d%27evaluation_de_credibilite_des_sources_d%27information_systeme_AINLP_et_systeme_a_base_de_regles_logiques?channel=doi&linkId=683df5ab6b5a287c3048cb20&showFulltext=true"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "EEM7GC2A"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/EEM7GC2A"
 date-added: "2026-01-09 18:32:40"
-date-modified: "2026-11-18 01:55:04"
+date-modified: "2026-12-20 23:03:24"
 ---
 
 # Modélisation d'un système hybride d'évaluation de crédibilité des sources d'information (système AI/NLP et système à base de règles logiques)
@@ -39,6 +40,7 @@ Illustration tragique lors de la pandémie de COVID-19. Loth et al.
 
 abstractTranslation: Massive increase in information ("information overload"). Growing difficulty in distinguishing reliable information. Polarization of opinions fueled by disinformation. Metzger et al. Need for tools to aid critical evaluation. Proliferation of disinformation, misinformation, and "fake news". Oshikawa et al.; Zhou and Zafarani; Pescuma et al. Negative impact on public opinion, trust, and democracy. Loth et al.; Zhou and Zafarani Tragic illustration during the COVID-19 pandemic. Loth et al.); Chen and Shu Metzger et al.
 titleTranslation: Modeling a hybrid system for evaluating the credibility of information sources (AI/NLP system and logical rule-based system)
+OpenAlex: W6885001750
 
 ## Attachments
 

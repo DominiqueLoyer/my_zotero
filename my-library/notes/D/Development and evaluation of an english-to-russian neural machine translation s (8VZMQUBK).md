@@ -9,6 +9,7 @@ publication: "https://doi.org/10.13140/RG.2.2.17980.55687. |. ISBN : 978-1-06999
 pages: "8"
 url: "https://doi.org/10.13140/RG.2.2.17980.55687"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "⛔ No DOI found"

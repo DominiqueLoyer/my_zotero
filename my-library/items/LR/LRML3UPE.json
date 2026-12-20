@@ -58,11 +58,15 @@
 			}
 		],
 		"dateAdded": "2025-12-30T21:49:10Z",
-		"dateModified": "2026-12-10T21:53:43Z",
+		"dateModified": "2026-12-20T23:03:55Z",
+		"extra": "OpenAlex: W6903957560",
 		"itemType": "journalArticle",
 		"key": "LRML3UPE",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1

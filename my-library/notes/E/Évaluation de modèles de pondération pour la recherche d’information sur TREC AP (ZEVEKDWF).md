@@ -13,6 +13,7 @@ language: "fr-CA"
 tags:
   - "Information Retrieval"
   - "NLP"
+  - "No PDF: no open-access copy"
   - "RM3"
   - "Recherche information"
   - "TALN"
@@ -25,7 +26,7 @@ zotero-key: "ZEVEKDWF"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/ZEVEKDWF"
 date-added: "2025-10-06 16:22:10"
-date-modified: "2026-11-18 01:42:54"
+date-modified: "2026-12-20 23:03:38"
 ---
 
 # Évaluation de modèles de pondération pour la recherche d’information sur TREC AP 88-90
@@ -50,6 +51,7 @@ vus dans le cours DIC-9345 tels que : (modèles RI, indexation,
 
 abstractTranslation: Information Retrieval (IR): Finding relevant information in the vast TREC AP 88-90 collection. Challenge: 243k documents compressed individually with GunZip to .gz within a .tar file as wrappers. Long sequential processing versus parallel processing. XML file encoding type is not supported by Python; conversion to .JSON. Main Objective: Implement and evaluate a monolingual (English) IR system on the collection. Course Relevance: Practical application of NLP concepts seen in DIC-9345 course such as: (IR models, indexing, evaluation, improvement).
 titleTranslation: Evaluation of weighting models for information retrieval on TREC AP 88-90
+OpenAlex: W6941215316
 
 ## Attachments
 

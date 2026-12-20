@@ -10,6 +10,7 @@ isbn: "978-1-0699904-9-5"
 url: "https://www.researchgate.net/doi/10.13140/RG.2.2.21668.18563"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "RU-EN"
   - "Reseaux Neuronaux"
   - "Sequence-a-Sequence"
@@ -23,7 +24,7 @@ zotero-key: "K2N4JGCE"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/K2N4JGCE"
 date-added: "2026-01-10 20:17:21"
-date-modified: "2026-11-18 14:00:23"
+date-modified: "2026-12-20 23:03:19"
 ---
 
 # Systeme de traduction automatique neuronal du russe vers l'anglais
@@ -33,6 +34,7 @@ date-modified: "2026-11-18 14:00:23"
 ## Extra
 
 titleTranslation: Neural machine translation system from Russian to English
+OpenAlex: W6941215316
 
 ## Notes
 

@@ -14,6 +14,7 @@ tags:
   - "BM25;QLD;Stemming;Query Expansion;RM3."
   - "Expansion"
   - "Modeles Vectoriels"
+  - "No PDF: no open-access copy"
   - "RI"
   - "Recherche d'Information"
   - "Recherche information"
@@ -30,7 +31,7 @@ zotero-key: "WZHGAS9X"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/WZHGAS9X"
 date-added: "2026-01-10 20:17:21"
-date-modified: "2026-11-18 01:43:55"
+date-modified: "2026-12-20 23:03:34"
 ---
 
 # Evaluation de modeles de recherche d'Information et d'Expansion de requetes sur la collection TREC AP 88-90
@@ -41,6 +42,7 @@ date-modified: "2026-11-18 01:43:55"
 
 ISBN: 978-1-0699945-5-4
 titleTranslation: Evaluation of Information Retrieval and Query Expansion Models on the TREC AP 88-90 Collection
+OpenAlex: W6903957560
 
 ## Notes
 

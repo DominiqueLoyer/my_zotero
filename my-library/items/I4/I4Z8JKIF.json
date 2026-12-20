@@ -30,13 +30,18 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-12-10T21:32:48Z",
-		"dateModified": "2026-12-10T21:32:48Z",
+		"dateModified": "2026-12-20T23:03:14Z",
+		"extra": "OpenAlex: W6941209133",
 		"itemType": "journalArticle",
 		"key": "I4Z8JKIF",
 		"pages": "5",
 		"publicationTitle": "https://doi.org/10.13140/RG.2.2.13505.67685 | SBN : 978-1-0699945-6-1",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			}
+		],
 		"title": "Développement et évaluation d’un système de traduction automatique neuronale anglais–russe"
 	}
 }

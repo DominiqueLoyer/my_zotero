@@ -35,7 +35,11 @@
 		"key": "IZAC26B2",
 		"publicationTitle": "https://doi.org/10.13140/rg.2.2.36348.24961. |. ISBN : 978-1-0699904-2-6",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Modeling an hybrid system (predicate-logic-based+ ML/AI) for verifying the credibility of information sources"
 	}
 }

@@ -3,6 +3,8 @@ title: "Evaluation of information retrieval models and query expansion on the TR
 item-type: "journalArticle"
 authors:
   - "Loyer, Dominique S"
+tags:
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_301225"
 zotero-key: "XCCYIJUG"

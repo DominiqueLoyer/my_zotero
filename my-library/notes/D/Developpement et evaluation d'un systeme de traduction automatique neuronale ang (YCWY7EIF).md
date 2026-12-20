@@ -11,6 +11,7 @@ url: "https://www.researchgate.net/doi/10.13140/RG.2.2.13505.67685"
 tags:
   - "EN-RU"
   - "Mecanismes d'Attention"
+  - "No PDF: no open-access copy"
   - "TAL"
   - "Traduction Automatique Neuronale"
   - "Transformateurs"
@@ -22,7 +23,7 @@ zotero-key: "YCWY7EIF"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/YCWY7EIF"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-11-18 14:04:52"
+date-modified: "2026-12-20 23:03:39"
 ---
 
 # Developpement et evaluation d'un systeme de traduction automatique neuronale anglais-russe
@@ -32,6 +33,7 @@ date-modified: "2026-11-18 14:04:52"
 ## Extra
 
 ISBN: 978-1-0699945-6-1
+OpenAlex: W6941209133
 
 ## Notes
 

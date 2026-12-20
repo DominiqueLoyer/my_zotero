@@ -29,11 +29,16 @@
 			}
 		],
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-20T23:03:56Z",
+		"extra": "OpenAlex: W6941209133",
 		"itemType": "journalArticle",
 		"key": "H9WBGSBC",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			}
+		],
 		"title": "Développement et évaluation d’un système de traduction automatique neuronale anglais–russe"
 	}
 }

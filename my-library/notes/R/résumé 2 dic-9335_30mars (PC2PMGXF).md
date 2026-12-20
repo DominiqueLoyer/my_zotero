@@ -6,6 +6,7 @@ authors:
 date: "avril 2025"
 year: "2025"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
   - "web sémantique;dic9335"

@@ -12,6 +12,7 @@ url: "https://www.researchgate.net/doi/10.13140/RG.2.2.18538.84164"
 tags:
   - "BM25"
   - "Modeles de Ranking"
+  - "No PDF: no match on OpenAlex"
   - "Ponderations"
   - "Recherche d'Information"
   - "TF-IDF"

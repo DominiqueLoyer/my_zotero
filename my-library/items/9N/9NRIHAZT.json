@@ -34,7 +34,11 @@
 		"itemType": "journalArticle",
 		"key": "9NRIHAZT",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Hybrid system for verifying the credibility of information sources: An ontology"
 	}
 }

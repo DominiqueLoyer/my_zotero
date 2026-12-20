@@ -8,6 +8,7 @@ year: "2025"
 doi: "10.13140/RG.2.2.21668.18563"
 url: "https://doi.org/10.13140/RG.2.2.21668.18563"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 collections:
@@ -16,7 +17,7 @@ zotero-key: "UQA6VPQU"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/UQA6VPQU"
 date-added: "2026-03-06 17:07:37"
-date-modified: "2026-11-18 14:00:14"
+date-modified: "2026-12-20 23:02:54"
 ---
 
 # Syst\`eme de traduction automatique neuronal du
@@ -26,6 +27,7 @@ date-modified: "2026-11-18 14:00:14"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W6941215316
 
 ## Attachments
 

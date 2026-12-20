@@ -12,6 +12,7 @@ tags:
   - "BM25"
   - "Expansion"
   - "Modeles Vectoriels"
+  - "No PDF: no open-access copy"
   - "Recherche d'Information"
   - "TF-IDF"
   - "TREC"
@@ -23,7 +24,7 @@ zotero-key: "XI3AYF5A"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/XI3AYF5A"
 date-added: "2026-11-12 22:14:19"
-date-modified: "2026-12-08 21:43:14"
+date-modified: "2026-12-20 23:03:34"
 ---
 
 # Evaluation de modeles de recherche d'Information et d'Expansion de requetes sur la collection TREC AP 88-90
@@ -33,6 +34,7 @@ date-modified: "2026-12-08 21:43:14"
 ## Extra
 
 ISBN: 978-1-0699945-5-4
+OpenAlex: W6903957560
 
 ## Notes
 

@@ -11,12 +11,13 @@ doi: "10.13140/RG.2.2.21668.18563"
 url: "https://rgdoi.net/10.13140/RG.2.2.21668.18563"
 language: "fr"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 zotero-key: "ZG34DD5M"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/ZG34DD5M"
 date-added: "2026-01-09 19:13:27"
-date-modified: "2026-01-16 16:34:44"
+date-modified: "2026-12-20 23:03:58"
 ---
 
 # Traduction automatique neuronale du Russe-Anglais
@@ -30,6 +31,7 @@ Système de traduction automatique neuronal du russe vers l'anglais. Importance 
 ## Extra
 
 abstractTranslation: Neural Machine Translation System from Russian to English. Growing importance of machine translation (multilingual content). Revolution of NMT vs. previous approaches (SMT). Dominant architecture: Transformer (Vaswani et al., 2017). Project Objectives: 1 Develop an NMT system for English -> Russian. 2 Use open-source tools (Hugging Face) and public data (opus_books). 3 Fine-tune a pre-trained model (Helsinki-NLP). 4 Evaluate (BLEU, chrF) and compare to the state-of-the-art. 1. This model is based on the Transformer architecture and implemented using the MarianMT framework. SMT -> NMT passage (RNNs (Bahdanau et al., 2015) -> Transformer (Vaswani et al., 2017)). Importance of parallel data (WMT (Ng et al., 2019), OPUS (Tiedemann, 2012)). Bilingual pre-trained models: MarianMT (Helsinki-NLP) 2 (Junczys-Dowmunt et al., 2018) on OPUS. Solid base for fine-tuning. Massive multilingual models: NLLB (Costa-Jussa et al., 2022) often dominates, EN-RU BLEU scores > 40 on WMT benchmarks (Ng et al., 2019; Costa-Jussa et al., 2022). 2. Helsinki-NLP/opus-mt-en-ru is a pre-trained model specifically for English to Russian translation.
+OpenAlex: W6941215316
 
 ## Attachments
 

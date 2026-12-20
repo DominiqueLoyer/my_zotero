@@ -10,6 +10,7 @@ url: "https://doi.org/10.5281/zenodo.19411257"
 language: "en"
 tags:
   - "Focus (optics)"
+  - "No PDF: download failed"
   - "Stylistics"
   - "Transformer"
   - "Transliteration"

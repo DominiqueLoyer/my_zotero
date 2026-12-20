@@ -12,6 +12,7 @@ language: "fr-CA"
 tags:
   - "EN-RU"
   - "Mecanismes d'Attention"
+  - "No PDF: no open-access copy"
   - "TAL"
   - "Traduction Automatique Neuronale"
   - "Transformateurs"
@@ -25,7 +26,7 @@ zotero-key: "I2GPS9JN"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/I2GPS9JN"
 date-added: "2026-01-10 20:17:21"
-date-modified: "2026-11-18 01:40:12"
+date-modified: "2026-12-20 23:03:40"
 ---
 
 # Developpement et evaluation d'un systeme de traduction automatique neuronale anglais-russe
@@ -36,6 +37,7 @@ date-modified: "2026-11-18 01:40:12"
 
 ISBN: 978-1-0699945-6-1
 titleTranslation: Development and Evaluation of an English-Russian Neural Machine Translation System
+OpenAlex: W6941209133
 
 ## Notes
 

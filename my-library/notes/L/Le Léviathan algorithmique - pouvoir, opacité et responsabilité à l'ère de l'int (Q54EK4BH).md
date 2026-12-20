@@ -11,6 +11,7 @@ doi: "10.13140/RG.2.2.28011.20002"
 issn: "ISBN 978-1-0699904-0-2"
 language: "fr"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 zotero-key: "Q54EK4BH"

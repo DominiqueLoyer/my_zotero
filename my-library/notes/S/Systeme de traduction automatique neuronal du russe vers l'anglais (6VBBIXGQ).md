@@ -10,6 +10,7 @@ isbn: "978-1-0699904-9-5"
 url: "https://www.researchgate.net/doi/10.13140/RG.2.2.21668.18563"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "RU-EN"
   - "Reseaux Neuronaux"
   - "Sequence-a-Sequence"
@@ -23,12 +24,16 @@ zotero-key: "6VBBIXGQ"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/6VBBIXGQ"
 date-added: "2026-01-08 20:00:28"
-date-modified: "2026-11-18 14:00:16"
+date-modified: "2026-12-20 23:03:20"
 ---
 
 # Systeme de traduction automatique neuronal du russe vers l'anglais
 
 **Loyer, Dominique S.**
+
+## Extra
+
+OpenAlex: W6941215316
 
 ## Notes
 

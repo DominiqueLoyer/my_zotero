@@ -34,7 +34,11 @@
 		"itemType": "journalArticle",
 		"key": "YHS57UBQ",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Modeling an hybrid system (predicate-logic-based+ ML/AI) for verifying the credibility of information sources"
 	}
 }

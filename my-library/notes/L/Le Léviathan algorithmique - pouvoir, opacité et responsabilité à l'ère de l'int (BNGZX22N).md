@@ -9,6 +9,7 @@ publication: "Doi: 10.13140/rg.2.2.19196.60806. | Isbn : 978-1-0699904-7-1"
 publisher: "Présentation (Beamer) lors de mon examen de synthèse doctoral à l'UQAM"
 pages: "64"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "⛔ No DOI found"
 collections:

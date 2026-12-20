@@ -15,6 +15,7 @@ tags:
   - "Ethique IA"
   - "Intelligence Artificielle"
   - "Machine Learning"
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

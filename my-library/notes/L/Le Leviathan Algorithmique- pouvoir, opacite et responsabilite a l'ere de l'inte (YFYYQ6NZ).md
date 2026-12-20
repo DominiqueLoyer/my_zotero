@@ -8,6 +8,7 @@ year: "2025"
 doi: "10.13140/RG.2.2.28011.20002"
 url: "https://www.researchgate.net/doi/10.13140/RG.2.2.28011.20002"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
 collections:
   - "completeLoyer_100126 2026-11-12, 5:14:18 p.m."

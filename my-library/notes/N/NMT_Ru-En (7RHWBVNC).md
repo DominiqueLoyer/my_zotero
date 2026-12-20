@@ -8,6 +8,7 @@ year: "2026"
 doi: "10.57967/hf/8295"
 url: "https://doi.org/10.57967/hf/8295"
 tags:
+  - "No PDF: download failed"
   - "doi-fix:low-confidence"
 collections:
   - "works-ris-mLe7JLvNH2FvzENyBfxeRk"

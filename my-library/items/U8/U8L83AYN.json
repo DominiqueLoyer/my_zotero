@@ -34,7 +34,11 @@
 		"itemType": "journalArticle",
 		"key": "U8L83AYN",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "A survey and critical evaluation of yoav shoham’s knowledge representation perspective"
 	}
 }

@@ -5,6 +5,8 @@ authors:
   - "LOYER, Loyer, DOMINIQUE S"
 date: "2025"
 year: "2025"
+tags:
+  - "No PDF: no match on OpenAlex"
 collections:
   - "GS_MyPapers_020126 2026-12-10, 4:32:48 p.m."
 zotero-key: "4F9IJRJE"

@@ -33,7 +33,11 @@
 		"itemType": "journalArticle",
 		"key": "TCCZGFP2",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Development and evaluation of an english-to-russian neural machine translation system"
 	}
 }

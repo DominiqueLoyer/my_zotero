@@ -59,7 +59,8 @@
 		],
 		"date": "avril 2025",
 		"dateAdded": "2025-06-15T18:26:05Z",
-		"dateModified": "2026-12-09T16:45:29Z",
+		"dateModified": "2026-12-20T23:03:51Z",
+		"extra": "OpenAlex: W6903957560",
 		"itemType": "journalArticle",
 		"key": "DYD49SWB",
 		"language": "fr",
@@ -67,6 +68,9 @@
 		"pages": "7",
 		"relations": {},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "doi-fix:low-confidence",
 				"type": 1

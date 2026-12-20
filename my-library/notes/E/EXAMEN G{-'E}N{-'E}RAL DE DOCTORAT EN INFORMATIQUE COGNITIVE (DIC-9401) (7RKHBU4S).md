@@ -7,6 +7,7 @@ date: "2021"
 year: "2021"
 doi: "10.48556/SIF.1024.17.5"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "_gs_080326"

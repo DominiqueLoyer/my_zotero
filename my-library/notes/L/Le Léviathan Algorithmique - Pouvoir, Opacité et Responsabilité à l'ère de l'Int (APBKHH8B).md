@@ -7,6 +7,7 @@ date: "2024"
 year: "2024"
 doi: "10.3917/rfe.242.0059"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

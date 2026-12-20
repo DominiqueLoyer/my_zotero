@@ -29,11 +29,16 @@
 			}
 		],
 		"dateAdded": "2026-12-10T21:33:08Z",
-		"dateModified": "2026-12-10T21:33:08Z",
+		"dateModified": "2026-12-20T23:03:53Z",
+		"extra": "OpenAlex: W6903957560",
 		"itemType": "journalArticle",
 		"key": "3BVW9XFG",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			}
+		],
 		"title": "Évaluation de modèles de recherche d’Information et d’Expansion de requêtes sur la collection TREC AP 88-90"
 	}
 }

@@ -8,6 +8,7 @@ year: "1990"
 doi: "10.1051/lhb/1990015"
 url: "https://doi.org/10.13140/RG.2.2.18538.84162"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

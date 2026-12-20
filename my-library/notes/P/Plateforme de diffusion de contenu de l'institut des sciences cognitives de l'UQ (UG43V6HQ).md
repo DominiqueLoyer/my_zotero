@@ -14,6 +14,7 @@ tags:
   - "Animal model"
   - "Diabetes mellitus"
   - "Disease"
+  - "No PDF: download failed"
   - "doi-fix:low-confidence"
 collections:
   - "works-ris-mLe7JLvNH2FvzENyBfxeRk"
