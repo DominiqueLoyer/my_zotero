@@ -34,7 +34,11 @@
 		"itemType": "journalArticle",
 		"key": "YFY5PICC",
 		"relations": {},
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no match on OpenAlex"
+			}
+		],
 		"title": "Examen général de doctorat en informatique cognitive (dic-9401)"
 	}
 }

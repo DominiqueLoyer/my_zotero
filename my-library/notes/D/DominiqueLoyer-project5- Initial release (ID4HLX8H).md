@@ -11,6 +11,7 @@ tags:
   - "Component (thermodynamics)"
   - "Context (archaeology)"
   - "Data collection"
+  - "No PDF: download failed"
   - "Process (computing)"
   - "doi-fix:low-confidence"
   - "notion"

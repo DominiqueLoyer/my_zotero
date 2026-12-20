@@ -9,6 +9,7 @@ publication: "Open MIND"
 tags:
   - "Data collection"
   - "MEDLINE"
+  - "No PDF: download failed"
   - "Perspective (graphical)"
   - "Qualitative research"
   - "doi-fix:low-confidence"

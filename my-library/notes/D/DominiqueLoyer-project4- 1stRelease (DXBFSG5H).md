@@ -9,6 +9,7 @@ publication: "Open MIND"
 tags:
   - "Census"
   - "Data collection"
+  - "No PDF: download failed"
   - "Qualitative research"
   - "Statistical analysis"
   - "doi-fix:no-doi-found"
