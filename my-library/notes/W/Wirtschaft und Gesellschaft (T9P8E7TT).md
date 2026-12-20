@@ -7,6 +7,7 @@ date: "1927"
 year: "1927"
 doi: "10.1007/978-3-7091-5913-2_5"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -14,7 +15,7 @@ zotero-key: "T9P8E7TT"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/T9P8E7TT"
 date-added: "2026-02-25 20:54:38"
-date-modified: "2026-11-09 14:56:24"
+date-modified: "2026-12-20 22:54:40"
 ---
 
 # Wirtschaft und Gesellschaft
@@ -24,6 +25,7 @@ date-modified: "2026-11-09 14:56:24"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W2484530350
 
 ## Attachments
 

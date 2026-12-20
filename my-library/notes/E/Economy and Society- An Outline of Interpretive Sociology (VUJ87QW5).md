@@ -7,6 +7,7 @@ date: "2002"
 year: "2002"
 doi: "10.1002/9780470755679.ch3"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

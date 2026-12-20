@@ -7,6 +7,7 @@ date: "2007"
 year: "2007"
 doi: "10.4324/9780203964330-9"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "_gs_080326"

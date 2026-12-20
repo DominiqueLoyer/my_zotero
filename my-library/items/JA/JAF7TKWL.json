@@ -90,7 +90,8 @@
 		],
 		"date": "1978",
 		"dateAdded": "2025-10-10T19:01:29Z",
-		"dateModified": "2026-11-18T01:41:57Z",
+		"dateModified": "2026-12-20T22:54:41Z",
+		"extra": "OpenAlex: W2165468268",
 		"itemType": "book",
 		"key": "JAF7TKWL",
 		"publisher": "University of California Press",
@@ -104,6 +105,9 @@
 			]
 		},
 		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			},
 			{
 				"tag": "notion"
 			}

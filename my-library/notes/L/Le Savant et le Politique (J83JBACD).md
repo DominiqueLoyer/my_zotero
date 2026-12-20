@@ -7,6 +7,7 @@ date: "1960"
 year: "1960"
 doi: "10.2307/3320085"
 tags:
+  - "No PDF: download failed"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

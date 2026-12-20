@@ -7,6 +7,7 @@ date: "1922"
 year: "1922"
 publisher: "Mohr Siebeck"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

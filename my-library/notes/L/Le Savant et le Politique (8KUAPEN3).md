@@ -8,6 +8,7 @@ year: "1959"
 publisher: "Plon"
 doi: "10.1522/cla.wem.sav"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
@@ -17,7 +18,7 @@ zotero-key: "8KUAPEN3"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/8KUAPEN3"
 date-added: "2025-10-10 19:01:29"
-date-modified: "2026-11-18 01:53:33"
+date-modified: "2026-12-20 22:54:43"
 ---
 
 # Le Savant et le Politique
@@ -26,7 +27,7 @@ date-modified: "2026-11-18 01:53:33"
 
 ## Extra
 
-OpenAlex: W3171214682
+OpenAlex: W2503096931
 
 ## Notes
 

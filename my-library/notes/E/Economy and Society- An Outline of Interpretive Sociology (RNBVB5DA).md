@@ -8,6 +8,7 @@ year: "1968"
 publisher: "Bedminster Press"
 doi: "10.1002/9780470755679.ch3"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"
@@ -17,7 +18,7 @@ zotero-key: "RNBVB5DA"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/RNBVB5DA"
 date-added: "2025-10-10 19:01:29"
-date-modified: "2026-11-18 01:41:57"
+date-modified: "2026-12-20 22:54:42"
 ---
 
 # Economy and Society: An Outline of Interpretive Sociology
@@ -26,7 +27,7 @@ date-modified: "2026-11-18 01:41:57"
 
 ## Extra
 
-OpenAlex: W2049812561
+OpenAlex: W2165468268
 
 ## Notes
 
