@@ -7,6 +7,7 @@ date: "2012"
 year: "2012"
 doi: "10.14264/158010"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"

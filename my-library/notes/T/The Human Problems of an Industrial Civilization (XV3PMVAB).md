@@ -7,6 +7,7 @@ date: "1933"
 year: "1933"
 publisher: "Macmillan Company"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "Examen doctoral 9401(été25)/9401_101025"

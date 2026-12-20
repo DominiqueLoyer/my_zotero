@@ -9,6 +9,7 @@ publisher: "Macmillan Company"
 url: "https://archive.org/details/humanproblemsofi00mayo"
 language: "fr-CA"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "references_dic9401"

@@ -60,7 +60,8 @@
 		],
 		"date": "2025",
 		"dateAdded": "2026-12-17T21:14:25Z",
-		"dateModified": "2026-12-17T21:14:25Z",
+		"dateModified": "2026-12-20T23:02:03Z",
+		"extra": "OpenAlex: W4415341135",
 		"itemType": "bookSection",
 		"key": "UFAI9DWK",
 		"language": "en",
@@ -70,7 +71,11 @@
 		"publisher": "Springer Nature Switzerland",
 		"relations": {},
 		"series": "Lecture Notes in Information Systems and Organisation",
-		"tags": [],
+		"tags": [
+			{
+				"tag": "No PDF: no open-access copy"
+			}
+		],
 		"title": "Algorithmic Transparency and Algorithmic Accountability in Organizations",
 		"url": "https://link.springer.com/10.1007/978-3-032-01396-5_8",
 		"volume": "79"

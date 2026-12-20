@@ -11,6 +11,7 @@ issue: "6"
 pages: "701–716"
 doi: "10.1177/0163443712448931"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "doi-fix:low-confidence"
   - "notion"
 collections:
