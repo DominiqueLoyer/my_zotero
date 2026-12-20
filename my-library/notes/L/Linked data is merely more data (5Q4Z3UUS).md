@@ -6,6 +6,7 @@ authors:
 date: "2010"
 year: "2010"
 tags:
+  - "No PDF: no open-access copy"
   - "doi-fix:low-confidence"
   - "notion"
 collections:

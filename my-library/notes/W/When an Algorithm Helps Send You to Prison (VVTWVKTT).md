@@ -8,6 +8,7 @@ year: "2022"
 doi: "10.1201/9781003334828-30"
 url: "https://www.nytimes.com/2017/10/26/opinion/algorithm-compas-sentencing-bias.html"
 tags:
+  - "No PDF: no open-access copy"
   - "notion"
 collections:
   - "9401_bibtex_all_250226"
@@ -15,7 +16,7 @@ zotero-key: "VVTWVKTT"
 zotero-library: 1
 zotero-uri: "zotero://select/library/items/VVTWVKTT"
 date-added: "2026-02-25 21:38:52"
-date-modified: "2026-03-25 21:29:45"
+date-modified: "2026-12-20 23:06:23"
 ---
 
 # When an Algorithm Helps Send You to Prison
@@ -25,6 +26,7 @@ date-modified: "2026-03-25 21:29:45"
 ## Extra
 
 Importé via SysCRED.
+OpenAlex: W4311398649
 
 ## Attachments
 

@@ -8,6 +8,7 @@ year: "2017"
 publication: "The New York Times"
 url: "https://www.nytimes.com/2017/10/26/opinion/algorithm-compas-sentencing-bias.html"
 tags:
+  - "No PDF: no match on OpenAlex"
   - "notion"
   - "⛔ No DOI found"
 collections:
