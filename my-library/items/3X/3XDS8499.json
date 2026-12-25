@@ -85,7 +85,7 @@
 		"DOI": "10.3115/v1/D14-1218",
 		"abstractNote": "Coherence is what makes a multi-sentence text meaningful, both logically and syntactically. To solve the challenge of ordering a set of sentences into coherent order, existing approaches focus mostly on deﬁning and using sophisticated features to capture the cross-sentence argumentation logic and syntactic relationships. But both argumentation semantics and crosssentence syntax (such as coreference and tense rules) are very hard to formalize. In this paper, we introduce a neural network model for the coherence task based on distributed sentence representation. The proposed approach learns a syntacticosemantic representation for sentences automatically, using either recurrent or recursive neural networks. The architecture obviated the need for feature engineering, and learns sentence representations, which are to some extent able to capture the ‘rules’ governing coherent sentence structure. The proposed approach outperforms existing baselines and generates the stateof-art performance in standard coherence evaluation tasks1.",
 		"accessDate": "2026-03-14T17:35:31Z",
-		"citationKey": "liModelCoherenceBased2014a",
+		"citationKey": "liModelCoherenceBased2014d",
 		"collections": [
 			"6ZWL4EBC"
 		],

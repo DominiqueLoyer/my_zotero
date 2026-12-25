@@ -86,7 +86,7 @@
 	"zotero": {
 		"DOI": "10.1145/371920.372071",
 		"abstractNote": "Recommender systems apply knowledge discovery techniques to the problem of making personalized recommendations for information, products or services during a live interaction. These systems, especially the k-nearest neighbor collaborative ltering based ones, are achieving widespread success on the Web. The tremendous growth in the amount of available information and the number of visitors to Web sites in recent years poses some key challenges for recommender systems. These are: producing high quality recommendations, performing many recommendations per second for millions of users and items and achieving high coverage in the face of data sparsity. In traditional collaborative ltering systems the amount of work increases with the number of participants in the system. New recommender system technologies are needed that can quickly produce high quality recommendations, even for very large-scale problems. To address these issues we have explored item-based collaborative ltering techniques. Item-based techniques rst analyze the user-item matrix to identify relationships between di erent items, and then use these relationships to indirectly compute recommendations for users.",
-		"citationKey": "sarwarItemBasedCollaborativeFiltering",
+		"citationKey": "sarwarItemBasedCollaborativeFilteringa",
 		"collections": [
 			"U5GGZRY8"
 		],
